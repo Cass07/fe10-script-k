@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>새벽의 여신 스크립트 번역</title>
+    <meta name="description" content="새벽의 여신 한국어 번역 스크립트 뷰어">
+    <meta property="og:title" content="새벽의 여신 스크립트 번역">
+    <meta property="og:type" content="website">
+    <meta property="og:description" content="새벽의 여신 스크립트 번역">
+    <meta property="og:site_name" content="새벽의 여신 스크립트 번역">
+    <link rel="icon" href="image/icon/favicon_114.png">
+    <link rel="apple-touch-icon" href="image/icon/favicon_114.png">
+    <link rel="stylesheet" href="viewer.css">
+    <script>
+        // 화면이 그려지기 전에 저장된 테마를 적용한다
+        if (localStorage.getItem('theme') === 'dark') document.documentElement.dataset.theme = 'dark';
+    </script>
+</head>
+<body>
+<header>
+    <h1>새벽의 여신</h1>
+    <select id="chapter" aria-label="스크립트"></select>
+    <select id="jump" aria-label="장면으로 이동"></select>
+    <input id="search" type="search" placeholder="이 장에서 이름·대사 검색" aria-label="검색">
+    <button id="theme" type="button">
+        <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg>
+        <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+    </button>
+</header>
+<main>
+    <h2 id="title"></h2>
+    <p id="status" role="status"></p>
+    <div id="scenes"></div>
+    <nav>
+        <button id="prev" type="button">이전</button>
+        <button id="next" type="button">다음</button>
+    </nav>
+</main>
+<footer>
+    기그그그 님께서 번역 데이터를 제공해 주셨습니다.
+    <a href="https://blog.naver.com/hyunjun0803jun/222450436536">한글패치 링크</a>
+</footer>
+<script src="viewer.js"></script>
+</body>
+</html>

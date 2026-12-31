@@ -1,0 +1,3302 @@
+{
+ "id": "c0314",
+ "title": "제3부 13장 피의 대가",
+ "scenes": [
+  {
+   "id": "MS_0314_GMAP_01",
+   "group": "월드맵",
+   "title": "GMAP_01",
+   "lines": [
+    {
+     "name": "",
+     "text": "데인군이 황제군에게 끼친 피해는 막대했다"
+    },
+    {
+     "name": "",
+     "text": "살아남은 병사들은 복수에 불탔지만\n사나키는 애써 그들을 진정시켰다"
+    },
+    {
+     "name": "",
+     "text": "패배로 병사를 잃은 황제군은\n이 이상의 소모를 피할 필요가 있다"
+    },
+    {
+     "name": "",
+     "text": "그렇다고 해서, 배후에 위협을 떠안은 채\n진군을 계속할 수도 없다"
+    },
+    {
+     "name": "",
+     "text": "양립할 수 없는 상황에 황제군은 고심하고 있었다"
+    },
+    {
+     "name": "",
+     "text": "한편, 녹스성에 체류하는 데인군도\n대의 없는 싸움을 강요당하여"
+    },
+    {
+     "name": "",
+     "text": "미카야의 카리스마를 바탕으로 겨우 군의 통솔을\n유지하고 있는 듯한 상태였다"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_OP_01",
+   "group": "도입",
+   "title": "OP_01",
+   "lines": [
+    {
+     "name": "타우로니오",
+     "text": "제국에서 반란이라니!\n그게 사실인가!?",
+     "face": "TAURONEO"
+    },
+    {
+     "name": "소더",
+     "text": "토팍한테서 온 정보야.\n…포로로 잡혀 있던 페르시스 공작이\n제르기우스 장군에 의해 구출되었대.",
+     "face": "SOTHE"
+    },
+    {
+     "name": "소더",
+     "text": "두 사람은 길거리에 모습을 드러내\n민중들에게 물었던 모양이야.",
+     "face": "SOTHE"
+    },
+    {
+     "name": "소더",
+     "text": "『너희들이 믿어야 할 것은\n신사님과 원로원 중 어느 쪽인가』라고.",
+     "face": "SOTHE"
+    },
+    {
+     "name": "타우로니오",
+     "text": "민의는 신사에게 있었다……\n라는 거군?",
+     "face": "TAURONEO"
+    },
+    {
+     "name": "소더",
+     "text": "……맞아.\n제도에서는 매일 밤\n대신전 마나일에 민중이 몰려들고,",
+     "face": "SOTHE"
+    },
+    {
+     "name": "소더",
+     "text": "자신들의 진정한 지배자를\n되찾기 위해\n제국 각지에서 폭동이 일어났대.",
+     "face": "SOTHE"
+    },
+    {
+     "name": "소더",
+     "text": "사태 진압을 위해 원로원은\n대응에 쫓기고 있는 것 같고.",
+     "face": "SOTHE"
+    },
+    {
+     "name": "타우로니오",
+     "text": "이건…\n우리 나라에 있어서 희소식이 아닌가?",
+     "face": "TAURONEO"
+    },
+    {
+     "name": "타우로니오",
+     "text": "원로원이 쓰러지면,\n“피의 서약”도, 유야무야하게……",
+     "face": "TAURONEO"
+    },
+    {
+     "name": "???",
+     "text": "그렇게 되진 않을 거야.",
+     "face": "DUMMY1"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_OP_01_02AA",
+   "group": "도입",
+   "title": "OP_01_02AA",
+   "lines": [
+    {
+     "name": "",
+     "text": "소원을 들어준다"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_OP_01_02BB",
+   "group": "도입",
+   "title": "OP_01_02BB",
+   "lines": [
+    {
+     "name": "",
+     "text": "다른 사람에게 부탁한다"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_OP_01_02CC",
+   "group": "도입",
+   "title": "OP_01_02CC",
+   "lines": [
+    {
+     "name": "",
+     "text": "할 수 없다"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_OP_01_03",
+   "group": "도입",
+   "title": "OP_01_03",
+   "lines": [
+    {
+     "name": "타우로니오",
+     "text": "왕이시여…!?",
+     "face": "TAURONEO"
+    },
+    {
+     "name": "펠레아스",
+     "text": "가두스 공작은 그렇게\n만만한 사람이 아니야.",
+     "face": "PELLEAS"
+    },
+    {
+     "name": "펠레아스",
+     "text": "…원로원이 망한다면\n우리 나라를 길동무로……",
+     "face": "PELLEAS"
+    },
+    {
+     "name": "펠레아스",
+     "text": "아니, 우리 나라만 희생하고\n자신들이 살아날 길을\n찾지 않을까?",
+     "face": "PELLEAS"
+    },
+    {
+     "name": "소더",
+     "text": "어디까지나 데인을 희생양으로 바친다라.\n……놈들이 생각할 법한 일이야.",
+     "face": "SOTHE"
+    },
+    {
+     "name": "펠레아스",
+     "text": "미카야는…\n어디 있어?",
+     "face": "PELLEAS"
+    },
+    {
+     "name": "타우로니오",
+     "text": "별실에서 쉬고 있습니다.\n불러오는 편이 좋을까요?",
+     "face": "TAURONEO"
+    },
+    {
+     "name": "펠레아스",
+     "text": "부탁할게. 드디어…\n“피의 서약”에서 벗어날 방법을\n찾아냈어.",
+     "face": "PELLEAS"
+    },
+    {
+     "name": "소더",
+     "text": "! …알았어.\n금방 데려올게.",
+     "face": "SOTHE"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_OP_01_04",
+   "group": "도입",
+   "title": "OP_01_04",
+   "lines": [
+    {
+     "name": "미카야",
+     "text": "………",
+     "face": "MICAIAH"
+    },
+    {
+     "name": "펠레아스",
+     "text": "그 책에 기록되어 있는 대로야.\n이걸로 데인은 구원돼.",
+     "face": "PELLEAS"
+    },
+    {
+     "name": "타우로니오",
+     "text": "……이 책은 어디에서?\n믿을 만한 겁니까?",
+     "face": "TAURONEO"
+    },
+    {
+     "name": "펠레아스",
+     "text": "내 방에 있는 비밀의 방에서 찾았어.\n역대 데인 왕이\n소장하고 있던 거니까……",
+     "face": "PELLEAS"
+    },
+    {
+     "name": "펠레아스",
+     "text": "평범하게 나돌고 있는 것보다는\n신빙성이 높다고 생각해.",
+     "face": "PELLEAS"
+    },
+    {
+     "name": "소더",
+     "text": "즉, 이것이\n확실한 방법인지 아닌지는\n모른다는 얘기군.",
+     "face": "SOTHE"
+    },
+    {
+     "name": "펠레아스",
+     "text": "확실한 방법을 찾을 때까지…\n기다릴 수 있을 거 같은\n상황이 아니잖아?",
+     "face": "PELLEAS"
+    },
+    {
+     "name": "펠레아스",
+     "text": "데인의 멸망은 이제 눈앞까지 다가왔어.\n……다른 방책이 없다고.",
+     "face": "PELLEAS"
+    },
+    {
+     "name": "미카야",
+     "text": "…못 해요……",
+     "face": "MICAIAH"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_OP_01_05",
+   "group": "도입",
+   "title": "OP_01_05",
+   "lines": [
+    {
+     "name": "펠레아스",
+     "text": "데인 국민\n모두의 목숨이 걸려 있어!",
+     "face": "PELLEAS"
+    },
+    {
+     "name": "펠레아스",
+     "text": "성공하면…\n원로원의 굴레에서 벗어나\n데인은 자유로워질 거야!",
+     "face": "PELLEAS"
+    },
+    {
+     "name": "펠레아스",
+     "text": "이런 어처구니없는 싸움을\n끝낼 수 있다고.",
+     "face": "PELLEAS"
+    },
+    {
+     "name": "펠레아스",
+     "text": "괜찮아, 분명 잘될 거야.\n결의해 줘, 미카야!!",
+     "face": "PELLEAS"
+    },
+    {
+     "name": "미카야",
+     "text": "못 해요!\n저는… 약한 인간입니다.",
+     "face": "MICAIAH"
+    },
+    {
+     "name": "미카야",
+     "text": "데인을 위해서……\n어떤 일이라도 하겠다고\n각오를 다졌었죠.",
+     "face": "MICAIAH"
+    },
+    {
+     "name": "미카야",
+     "text": "……그런데… 저는,\n소더가 목숨을 빼앗길 뻔한 순간,\n움직이지 못했어요………",
+     "face": "MICAIAH"
+    },
+    {
+     "name": "미카야",
+     "text": "데인의 장수로서…\n병사들에게 희생을 강요해 놓고도!\n많은 목숨을 빼앗아 놓고도!",
+     "face": "MICAIAH"
+    },
+    {
+     "name": "미카야",
+     "text": "저는……\n소더를 잃고 싶지 않았어요……",
+     "face": "MICAIAH"
+    },
+    {
+     "name": "소더",
+     "text": "…………",
+     "face": "SOTHE"
+    },
+    {
+     "name": "펠레아스",
+     "text": "……비록…\n사로잡혔던 게 소더가 아니라\n일개 병사였어도……",
+     "face": "PELLEAS"
+    },
+    {
+     "name": "펠레아스",
+     "text": "너라면 분명\n버리지 못했을 거야.",
+     "face": "PELLEAS"
+    },
+    {
+     "name": "미카야",
+     "text": "……?",
+     "face": "MICAIAH"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_OP_01_06",
+   "group": "도입",
+   "title": "OP_01_06",
+   "lines": [
+    {
+     "name": "펠레아스",
+     "text": "사람들은 모두… 이기적이야.",
+     "face": "PELLEAS"
+    },
+    {
+     "name": "펠레아스",
+     "text": "전란으로 잃는 많은 목숨보다\n눈앞에서 빼앗기는\n단 하나의 목숨을 더 소중하게 느껴.",
+     "face": "PELLEAS"
+    },
+    {
+     "name": "펠레아스",
+     "text": "……그게 친한 사람이라면\n더욱더 깊이… 그런 거야.",
+     "face": "PELLEAS"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_OP_01_07",
+   "group": "도입",
+   "title": "OP_01_07",
+   "lines": [
+    {
+     "name": "펠레아스",
+     "text": "미카야……\n나는 그런 네가 좋아.\n그러니까… 너한테 부탁하고 싶어.",
+     "face": "PELLEAS"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_OP_01_08",
+   "group": "도입",
+   "title": "OP_01_08",
+   "lines": [
+    {
+     "name": "펠레아스",
+     "text": "날 죽여 줘.",
+     "face": "PELLEAS"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_OP_01_09",
+   "group": "도입",
+   "title": "OP_01_09",
+   "lines": [
+    {
+     "name": "미카야",
+     "text": "못 해요!\n못 한다구요!\n용서해 주세요…… !",
+     "face": "MICAIAH"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_OP_01_10",
+   "group": "도입",
+   "title": "OP_01_10",
+   "lines": [
+    {
+     "name": "펠레아스",
+     "text": "『“피의 서약”은,\n그걸 맺은 자가",
+     "face": "PELLEAS"
+    },
+    {
+     "name": "펠레아스",
+     "text": "서약과 관계없는 제3자의 손에 의해\n목숨을 잃으면, 그 효과를 잃는다』",
+     "face": "PELLEAS"
+    },
+    {
+     "name": "펠레아스",
+     "text": "……여신께 받은 생명을\n자신의 손으로 빼앗는 것은 최대의 금기야.",
+     "face": "PELLEAS"
+    },
+    {
+     "name": "펠레아스",
+     "text": "자살하라는 게 아니라서……\n조금, 안심했어.",
+     "face": "PELLEAS"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_OP_01_11",
+   "group": "도입",
+   "title": "OP_01_11",
+   "lines": [
+    {
+     "name": "미카야",
+     "text": "부탁이에요…\n저에게……\n그런 걸 바라지 말아 주세요……",
+     "face": "MICAIAH"
+    },
+    {
+     "name": "펠레아스",
+     "text": "국왕인 내 책임이야!",
+     "face": "PELLEAS"
+    },
+    {
+     "name": "펠레아스",
+     "text": "미카야…!!\n네가 안 된다고 하면\n다른 사람에게 부탁할 수밖에 없어!",
+     "face": "PELLEAS"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_OP_02_A",
+   "group": "도입",
+   "title": "OP_02_A",
+   "lines": [
+    {
+     "name": "미카야",
+     "text": "알겠…습니다……\n당신을…… 위해서……\n………제가………",
+     "face": "MICAIAH"
+    },
+    {
+     "name": "펠레아스",
+     "text": "고마워, 미카야…",
+     "face": "PELLEAS"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_OP_02_A_02",
+   "group": "도입",
+   "title": "OP_02_A_02",
+   "lines": [
+    {
+     "name": "펠레아스",
+     "text": "타우로니오 장군…\n데인을…… 부탁할게.",
+     "face": "PELLEAS"
+    },
+    {
+     "name": "타우로니오",
+     "text": "…국왕… 폐하……",
+     "face": "TAURONEO"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_OP_02_A_03",
+   "group": "도입",
+   "title": "OP_02_A_03",
+   "lines": [
+    {
+     "name": "펠레아스",
+     "text": "소더……\n잔뜩 폐를 끼쳤네.",
+     "face": "PELLEAS"
+    },
+    {
+     "name": "펠레아스",
+     "text": "이걸로 마지막이니까…\n부디 용서해 줘.",
+     "face": "PELLEAS"
+    },
+    {
+     "name": "소더",
+     "text": "……아니……",
+     "face": "SOTHE"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_OP_02_A_04",
+   "group": "도입",
+   "title": "OP_02_A_04",
+   "lines": [
+    {
+     "name": "펠레아스",
+     "text": "미카야…\n이 반지를 어머님께.",
+     "face": "PELLEAS"
+    },
+    {
+     "name": "펠레아스",
+     "text": "가능하면……\n진심으로 사랑했다고\n전해 줘.",
+     "face": "PELLEAS"
+    },
+    {
+     "name": "미카야",
+     "text": "……흑………\n…………………",
+     "face": "MICAIAH"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_OP_02_A_05",
+   "group": "도입",
+   "title": "OP_02_A_05",
+   "lines": [
+    {
+     "name": "펠레아스",
+     "text": "다들, 잘 있어.",
+     "face": "PELLEAS"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_OP_02_A_06",
+   "group": "도입",
+   "title": "OP_02_A_06",
+   "lines": [
+    {
+     "name": "미카야",
+     "text": "으…흑 ………\n…흑…… ……윽………",
+     "face": "MICAIAH"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_OP_02_B",
+   "group": "도입",
+   "title": "OP_02_B",
+   "lines": [
+    {
+     "name": "미카야",
+     "text": "……죄송…합니다……\n…저에게는……\n……………",
+     "face": "MICAIAH"
+    },
+    {
+     "name": "펠레아스",
+     "text": "……그렇구나………\n괜찮아, 미카야.\n심한 소릴 했네.",
+     "face": "PELLEAS"
+    },
+    {
+     "name": "펠레아스",
+     "text": "……타우로니오 장군, 부탁해도 될까?",
+     "face": "PELLEAS"
+    },
+    {
+     "name": "타우로니오",
+     "text": "왕이시여, 역시\n이런 일은……",
+     "face": "TAURONEO"
+    },
+    {
+     "name": "펠레아스",
+     "text": "이건 왕명이야.\n거역하는 건 용서치 않겠어.",
+     "face": "PELLEAS"
+    },
+    {
+     "name": "타우로니오",
+     "text": "!",
+     "face": "TAURONEO"
+    },
+    {
+     "name": "펠레아스",
+     "text": "………",
+     "face": "PELLEAS"
+    },
+    {
+     "name": "타우로니오",
+     "text": "……알겠습니다.",
+     "face": "TAURONEO"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_OP_02_B_02",
+   "group": "도입",
+   "title": "OP_02_B_02",
+   "lines": [
+    {
+     "name": "펠레아스",
+     "text": "타우로니오 장군…\n데인을…… 부탁할게.",
+     "face": "PELLEAS"
+    },
+    {
+     "name": "타우로니오",
+     "text": "…왕… 폐하……",
+     "face": "TAURONEO"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_OP_02_B_03",
+   "group": "도입",
+   "title": "OP_02_B_03",
+   "lines": [
+    {
+     "name": "펠레아스",
+     "text": "소더……\n잔뜩 폐를 끼쳤네.",
+     "face": "PELLEAS"
+    },
+    {
+     "name": "펠레아스",
+     "text": "이걸로 마지막이니까…\n부디 용서해 줘.",
+     "face": "PELLEAS"
+    },
+    {
+     "name": "소더",
+     "text": "……아니……",
+     "face": "SOTHE"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_OP_02_B_04",
+   "group": "도입",
+   "title": "OP_02_B_04",
+   "lines": [
+    {
+     "name": "펠레아스",
+     "text": "미카야…\n이 반지를 어머님께.",
+     "face": "PELLEAS"
+    },
+    {
+     "name": "펠레아스",
+     "text": "가능하면……\n진심으로 사랑했다고\n전해 줘.",
+     "face": "PELLEAS"
+    },
+    {
+     "name": "미카야",
+     "text": "……흑………\n…………………",
+     "face": "MICAIAH"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_OP_02_B_05",
+   "group": "도입",
+   "title": "OP_02_B_05",
+   "lines": [
+    {
+     "name": "펠레아스",
+     "text": "다들, 잘 있어.",
+     "face": "PELLEAS"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_OP_02_B_06",
+   "group": "도입",
+   "title": "OP_02_B_06",
+   "lines": [
+    {
+     "name": "타우로니오",
+     "text": "…………",
+     "face": "TAURONEO"
+    },
+    {
+     "name": "미카야",
+     "text": "으…흑 ………\n…흑…… ……윽………",
+     "face": "MICAIAH"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_OP_02_C",
+   "group": "도입",
+   "title": "OP_02_C",
+   "lines": [
+    {
+     "name": "미카야",
+     "text": "……못… 해요………",
+     "face": "MICAIAH"
+    },
+    {
+     "name": "펠레아스",
+     "text": "……그렇구나………\n괜찮아, 미카야.\n심한 소릴 했네.",
+     "face": "PELLEAS"
+    },
+    {
+     "name": "펠레아스",
+     "text": "……타우로니오 장군,\n부탁해도 될까?",
+     "face": "PELLEAS"
+    },
+    {
+     "name": "타우로니오",
+     "text": "왕이시여, 역시\n이런 일은……",
+     "face": "TAURONEO"
+    },
+    {
+     "name": "펠레아스",
+     "text": "이건 왕명이야.\n거역하는 건 용서치 않겠어.",
+     "face": "PELLEAS"
+    },
+    {
+     "name": "타우로니오",
+     "text": "!",
+     "face": "TAURONEO"
+    },
+    {
+     "name": "펠레아스",
+     "text": "………",
+     "face": "PELLEAS"
+    },
+    {
+     "name": "타우로니오",
+     "text": "……알겠습니다.",
+     "face": "TAURONEO"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_OP_02_C_02",
+   "group": "도입",
+   "title": "OP_02_C_02",
+   "lines": [
+    {
+     "name": "펠레아스",
+     "text": "타우로니오 장군…\n데인을…… 부탁할게.",
+     "face": "PELLEAS"
+    },
+    {
+     "name": "타우로니오",
+     "text": "…왕… 폐하……",
+     "face": "TAURONEO"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_OP_02_C_03",
+   "group": "도입",
+   "title": "OP_02_C_03",
+   "lines": [
+    {
+     "name": "펠레아스",
+     "text": "소더……\n잔뜩 폐를 끼쳤네.",
+     "face": "PELLEAS"
+    },
+    {
+     "name": "펠레아스",
+     "text": "이걸로 마지막이니까…\n부디 용서해 줘.",
+     "face": "PELLEAS"
+    },
+    {
+     "name": "소더",
+     "text": "……아니……",
+     "face": "SOTHE"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_OP_02_C_04",
+   "group": "도입",
+   "title": "OP_02_C_04",
+   "lines": [
+    {
+     "name": "펠레아스",
+     "text": "미카야…\n이 반지를 어머님께.",
+     "face": "PELLEAS"
+    },
+    {
+     "name": "펠레아스",
+     "text": "가능하면……\n진심으로 사랑했다고\n전해 줘.",
+     "face": "PELLEAS"
+    },
+    {
+     "name": "미카야",
+     "text": "……흑………\n…………………",
+     "face": "MICAIAH"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_OP_02_C_05",
+   "group": "도입",
+   "title": "OP_02_C_05",
+   "lines": [
+    {
+     "name": "펠레아스",
+     "text": "다들, 잘 있어.",
+     "face": "PELLEAS"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_OP_02_C_06",
+   "group": "도입",
+   "title": "OP_02_C_06",
+   "lines": [
+    {
+     "name": "미카야",
+     "text": "아니요……!\n안 됩니다!\n펠레아스 왕, 포기하시면 안 돼요!!",
+     "face": "MICAIAH"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_OP_02_C_07",
+   "group": "도입",
+   "title": "OP_02_C_07",
+   "lines": [
+    {
+     "name": "타우로니오",
+     "text": "!!",
+     "face": "TAURONEO"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_OP_02_C_08",
+   "group": "도입",
+   "title": "OP_02_C_08",
+   "lines": [
+    {
+     "name": "펠레아스",
+     "text": "미카야!?",
+     "face": "PELLEAS"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_OP_02_C_09",
+   "group": "도입",
+   "title": "OP_02_C_09",
+   "lines": [
+    {
+     "name": "타우로니오",
+     "text": "미카야 공…!",
+     "face": "TAURONEO"
+    },
+    {
+     "name": "펠레아스",
+     "text": "너, 무슨 짓을 하는 거야…!",
+     "face": "PELLEAS"
+    },
+    {
+     "name": "미카야",
+     "text": "……괜…찮아요…\n…저는……",
+     "face": "MICAIAH"
+    },
+    {
+     "name": "펠레아스",
+     "text": "즉시 치료를……",
+     "face": "PELLEAS"
+    },
+    {
+     "name": "미카야",
+     "text": "…필요 없어요!",
+     "face": "MICAIAH"
+    },
+    {
+     "name": "미카야",
+     "text": "……이런 상처는……… 괜찮아요…",
+     "face": "MICAIAH"
+    },
+    {
+     "name": "미카야",
+     "text": "당신을 희생하면서까지… 계속 살아가라고\n듣는 것에 비하면……\n고통 따윈… 없는 거나 마찬가지에요……",
+     "face": "MICAIAH"
+    },
+    {
+     "name": "펠레아스",
+     "text": "………미카야……",
+     "face": "PELLEAS"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_OP_02_C_10",
+   "group": "도입",
+   "title": "OP_02_C_10",
+   "lines": [
+    {
+     "name": "펠레아스",
+     "text": "……하지만!\n내 탓이야!!",
+     "face": "PELLEAS"
+    },
+    {
+     "name": "펠레아스",
+     "text": "그런 서약을 한 책임을……\n…적어도 이 목숨으로 지고 싶어……",
+     "face": "PELLEAS"
+    },
+    {
+     "name": "미카야",
+     "text": "……도망치지 마세요……",
+     "face": "MICAIAH"
+    },
+    {
+     "name": "펠레아스",
+     "text": "!",
+     "face": "PELLEAS"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_OP_02_C_11",
+   "group": "도입",
+   "title": "OP_02_C_11",
+   "lines": [
+    {
+     "name": "미카야",
+     "text": "싸워요.\n최후의 한순간까지……",
+     "face": "MICAIAH"
+    },
+    {
+     "name": "미카야",
+     "text": "…비록 적긴 하지만……\n우리에게는 가능성이 남아 있어요…\n……그러니까……… 살아서……",
+     "face": "MICAIAH"
+    },
+    {
+     "name": "소더",
+     "text": "미카야!\n야, 미카야!!",
+     "face": "SOTHE"
+    },
+    {
+     "name": "타우로니오",
+     "text": "바로 지팡이 사용자를 불러오겠습니다.",
+     "face": "TAURONEO"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_OP_02_C_12",
+   "group": "도입",
+   "title": "OP_02_C_12",
+   "lines": [
+    {
+     "name": "펠레아스",
+     "text": "………흑…\n…………으윽……",
+     "face": "PELLEAS"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_OP_03_A",
+   "group": "도입",
+   "title": "OP_03_A",
+   "lines": [
+    {
+     "name": "암리타",
+     "text": "펠레아스!\n펠레아스는 여기 있어!?",
+     "face": "AMLITA"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_OP_03_A_00",
+   "group": "도입",
+   "title": "OP_03_A_00",
+   "lines": [
+    {
+     "name": "암리타",
+     "text": "안 돼애애애애!",
+     "face": "AMLITA"
+    },
+    {
+     "name": "암리타",
+     "text": "펠레아스!\n펠레아스!!!",
+     "face": "AMLITA"
+    },
+    {
+     "name": "타우로니오",
+     "text": "황태후……",
+     "face": "TAURONEO"
+    },
+    {
+     "name": "암리타",
+     "text": "누구야!?\n누가 내 아들을 죽인 거야!",
+     "face": "AMLITA"
+    },
+    {
+     "name": "암리타",
+     "text": "너야?\n아니… 저 계집이겠지!\n저 계집이 펠레아스를……!!",
+     "face": "AMLITA"
+    },
+    {
+     "name": "미카야",
+     "text": "……",
+     "face": "MICAIAH"
+    },
+    {
+     "name": "소더",
+     "text": "왕 자신의 소원이었어!\n“피의 서약”에서 벗어나려고…\n그래서 미카야에게……",
+     "face": "SOTHE"
+    },
+    {
+     "name": "타우로니오",
+     "text": "폐하께서는 죽음으로써\n사명을 다하셨습니다.\n훌륭한 최후였지요.",
+     "face": "TAURONEO"
+    },
+    {
+     "name": "타우로니오",
+     "text": "왕의 고귀한 희생으로 인해\n데인은 구원받아………",
+     "face": "TAURONEO"
+    },
+    {
+     "name": "암리타",
+     "text": "……구원 따윈 없어.",
+     "face": "AMLITA"
+    },
+    {
+     "name": "타우로니오",
+     "text": "예!?",
+     "face": "TAURONEO"
+    },
+    {
+     "name": "암리타",
+     "text": "봐.",
+     "face": "AMLITA"
+    },
+    {
+     "name": "암리타",
+     "text": "“피의 서약”은 사라지지 않았어.\n아들의 죽음은… 헛수고였다고!",
+     "face": "AMLITA"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_OP_03_A_02",
+   "group": "도입",
+   "title": "OP_03_A_02",
+   "lines": [
+    {
+     "name": "미카야",
+     "text": "설…마……\n…싫어… …안 돼……",
+     "face": "MICAIAH"
+    },
+    {
+     "name": "암리타",
+     "text": "살인자!\n내 아들을 돌려줘!",
+     "face": "AMLITA"
+    },
+    {
+     "name": "암리타",
+     "text": "돌려줘!!",
+     "face": "AMLITA"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_OP_03_B",
+   "group": "도입",
+   "title": "OP_03_B",
+   "lines": [
+    {
+     "name": "암리타",
+     "text": "펠레아스!\n펠레아스는 여기 있어!?",
+     "face": "AMLITA"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_OP_03_B_00",
+   "group": "도입",
+   "title": "OP_03_B_00",
+   "lines": [
+    {
+     "name": "암리타",
+     "text": "안 돼애애애애!",
+     "face": "AMLITA"
+    },
+    {
+     "name": "암리타",
+     "text": "펠레아스!\n펠레아스!!!",
+     "face": "AMLITA"
+    },
+    {
+     "name": "타우로니오",
+     "text": "황태후……",
+     "face": "TAURONEO"
+    },
+    {
+     "name": "암리타",
+     "text": "누구야!?\n누가 내 아들을 죽인 거야!",
+     "face": "AMLITA"
+    },
+    {
+     "name": "암리타",
+     "text": "너냐?\n아니… 저 계집이겠지!\n저 계집이 펠레아스를……!!",
+     "face": "AMLITA"
+    },
+    {
+     "name": "미카야",
+     "text": "……",
+     "face": "MICAIAH"
+    },
+    {
+     "name": "타우로니오",
+     "text": "아니요, 암리타 황태후님.\n왕을 해친 것은… 바로 접니다.",
+     "face": "TAURONEO"
+    },
+    {
+     "name": "암리타",
+     "text": "그대가……아!!",
+     "face": "AMLITA"
+    },
+    {
+     "name": "소더",
+     "text": "왕 자신의 소원이었어!\n“피의 서약”에서 벗어나기 위해서,\n그래서 장군에게……",
+     "face": "SOTHE"
+    },
+    {
+     "name": "타우로니오",
+     "text": "폐하께서는 죽음으로써\n사명을 다하셨습니다.\n훌륭한 최후였지요.",
+     "face": "TAURONEO"
+    },
+    {
+     "name": "타우로니오",
+     "text": "왕의 고귀한 희생으로 인해\n데인은 구원받아………",
+     "face": "TAURONEO"
+    },
+    {
+     "name": "암리타",
+     "text": "……구원 따윈 없어.",
+     "face": "AMLITA"
+    },
+    {
+     "name": "타우로니오",
+     "text": "예!?",
+     "face": "TAURONEO"
+    },
+    {
+     "name": "암리타",
+     "text": "봐.",
+     "face": "AMLITA"
+    },
+    {
+     "name": "암리타",
+     "text": "“피의 서약”은 사라지지 않았어.\n아들의 죽음은… 헛수고였다고!",
+     "face": "AMLITA"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_OP_03_B_02",
+   "group": "도입",
+   "title": "OP_03_B_02",
+   "lines": [
+    {
+     "name": "미카야",
+     "text": "설…마……\n…싫어… …안 돼……",
+     "face": "MICAIAH"
+    },
+    {
+     "name": "암리타",
+     "text": "돌려줘!\n내 아들을……",
+     "face": "AMLITA"
+    },
+    {
+     "name": "암리타",
+     "text": "돌려달라고!!",
+     "face": "AMLITA"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_OP_04",
+   "group": "도입",
+   "title": "OP_04",
+   "lines": [
+    {
+     "name": "우르키",
+     "text": "…정찰을 완료했습니다.",
+     "face": "L_VULCI"
+    },
+    {
+     "name": "티반",
+     "text": "어때, 데인은?",
+     "face": "L_TIBARN"
+    },
+    {
+     "name": "야나프",
+     "text": "있어요.",
+     "face": "L_JANAFF"
+    },
+    {
+     "name": "야나프",
+     "text": "동쪽에 있는 성을 에워싸듯이\n그 주변 일대를……\n검은 갑옷으로 채웠습니다.",
+     "face": "L_JANAFF"
+    },
+    {
+     "name": "야나프",
+     "text": "수는 대략 1만.\n전면적으로 교전을 벌이려는 것 같은데요.",
+     "face": "L_JANAFF"
+    },
+    {
+     "name": "티반",
+     "text": "……동쪽인가.\n그렇다면 참모의 예측대로\n녹스가 다음 전장이 되겠군.",
+     "face": "L_TIBARN"
+    },
+    {
+     "name": "세네리오",
+     "text": "…………",
+     "face": "L_SENERIO"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_OP_04_2",
+   "group": "도입",
+   "title": "OP_04_2",
+   "lines": [
+    {
+     "name": "라이",
+     "text": "1만…\n그 수로 황제군에게 대항하는 건가.",
+     "face": "L_LAY"
+    },
+    {
+     "name": "스크리밀",
+     "text": "정말이지 제정신이라곤 생각 못 하겠군!\n병사의 수가 근소하다면\n승부를 가르는 건 병사의 힘이다.",
+     "face": "L_SKRIMIR"
+    },
+    {
+     "name": "스크리밀",
+     "text": "라구즈와 베오크…\n일 대 일은 말이 안 돼.",
+     "face": "L_SKRIMIR"
+    },
+    {
+     "name": "사나키",
+     "text": "…제도에서 반란이 있었다는 사실은\n데인 쪽에도 전해졌을 터인데!",
+     "face": "L_SANAKI"
+    },
+    {
+     "name": "사나키",
+     "text": "원로원에게 맡겨 봤자,\n이제 아무런 승산이 없다.\n…어째서 그것을 모르는 것인지!",
+     "face": "L_SANAKI"
+    },
+    {
+     "name": "아이크",
+     "text": "데인군의 사정이 어찌 됐든…\n이쪽은 베그니온에 들어가고 나서부터가\n진짜 싸움이야.",
+     "face": "L_IKE"
+    },
+    {
+     "name": "아이크",
+     "text": "민중의 반란에 호응해\n단숨에 쳐들어가 제도를 함락시켜야 해.",
+     "face": "L_IKE"
+    },
+    {
+     "name": "아이크",
+     "text": "그러기 위해서라도 여기서 더 이상\n병력을 낭비할 순 없어.",
+     "face": "L_IKE"
+    },
+    {
+     "name": "사나키",
+     "text": "그렇다.",
+     "face": "L_SANAKI"
+    },
+    {
+     "name": "사나키",
+     "text": "꾸물거리다간…\n세페란이 일으켜 준\n움직임이 허사가 될 게야.",
+     "face": "L_SANAKI"
+    },
+    {
+     "name": "사나키",
+     "text": "물러설 수 없는 것은\n우리도 마찬가지다.\n이 전투, 질 수는 없다…!",
+     "face": "L_SANAKI"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_OP_05",
+   "group": "도입",
+   "title": "OP_05",
+   "lines": [
+    {
+     "name": "라피엘",
+     "text": "……아이크 장군…!\n저도… 오늘 전투에\n데려가 주시면 안 되겠습니까?",
+     "face": "L_RAFIEL"
+    },
+    {
+     "name": "아이크",
+     "text": "너희 세 남매는\n교대로 메달리온을 진정시키기로\n하지 않았어?",
+     "face": "L_IKE"
+    },
+    {
+     "name": "니케",
+     "text": "나도 부탁하지. …라기보단\n라피엘을 혼자서\n전장에 내보낼 순 없어.",
+     "face": "L_NIKE"
+    },
+    {
+     "name": "니케",
+     "text": "우리 2명을 출진시켜 주었으면 한다.",
+     "face": "L_NIKE"
+    },
+    {
+     "name": "아이크",
+     "text": "그건 상관없지만…\n왜?",
+     "face": "L_IKE"
+    },
+    {
+     "name": "라피엘",
+     "text": "……데인군에는\n미카야가 있어요………\n그녀를… 구하고 싶습니다.",
+     "face": "L_RAFIEL"
+    },
+    {
+     "name": "아이크",
+     "text": "이쪽은 그럴 생각이지만,\n저쪽이 그걸 원하지 않는 이상\n어쩔 수 없어.",
+     "face": "L_IKE"
+    },
+    {
+     "name": "라피엘",
+     "text": "…얘기하게 해 주세요.\n부탁합니다……",
+     "face": "L_RAFIEL"
+    },
+    {
+     "name": "니케",
+     "text": "직접 말을 나누면…\n전해질지도 모른다.",
+     "face": "L_NIKE"
+    },
+    {
+     "name": "니케",
+     "text": "무엇보다 이대로는\n우리에게 죄책감이 생겨.",
+     "face": "L_NIKE"
+    },
+    {
+     "name": "아이크",
+     "text": "……알았어.\n어차피 우리한테 유리한 싸움이니까.",
+     "face": "L_IKE"
+    },
+    {
+     "name": "아이크",
+     "text": "대장은 되도록 노리지 않게\n전군에 철저히 지시해 둘게. 그러면 되지?",
+     "face": "L_IKE"
+    },
+    {
+     "name": "라피엘",
+     "text": "감사합니다…!",
+     "face": "L_RAFIEL"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_OP_05_1",
+   "group": "도입",
+   "title": "OP_05_1",
+   "lines": [
+    {
+     "name": "데인병",
+     "text": "외문이 돌파당했습니다!\n황제군이 돌입해 옵니다!!",
+     "face": "DAYNE1"
+    },
+    {
+     "name": "소더",
+     "text": "드디어인가……",
+     "face": "SOTHE"
+    },
+    {
+     "name": "미카야",
+     "text": "……그래…",
+     "face": "MICAIAH"
+    }
+   ]
+  },
+  {
+   "id": "MID_0314_仲間たち２会話",
+   "group": "거점",
+   "title": "동료들2",
+   "lines": [
+    {
+     "name": "브래드",
+     "text": "야, 로라!\n지팡이 떨어뜨렸어.",
+     "face": "L_BRAD"
+    },
+    {
+     "name": "로라",
+     "text": "!",
+     "face": "L_LAURA"
+    },
+    {
+     "name": "로라",
+     "text": "어머, 고마워요\n브래드.",
+     "face": "L_LAURA"
+    },
+    {
+     "name": "브래드",
+     "text": "엄청 다양한\n지팡이를 들고 있네?",
+     "face": "L_BRAD"
+    },
+    {
+     "name": "로라",
+     "text": "부상을 입은 사람이\n많이 늘었으니까요.",
+     "face": "L_LAURA"
+    },
+    {
+     "name": "로라",
+     "text": "가능한 만큼 많이\n낫게 해 드리고 싶었거든요.",
+     "face": "L_LAURA"
+    },
+    {
+     "name": "브래드",
+     "text": "그렇구나…\n뭔가 내가\n도울 일이 있을까?",
+     "face": "L_BRAD"
+    },
+    {
+     "name": "로라",
+     "text": "네, 물론 있죠!",
+     "face": "L_LAURA"
+    },
+    {
+     "name": "브래드",
+     "text": "우선 짐을 옮기자.\n들어 줄게.",
+     "face": "L_BRAD"
+    },
+    {
+     "name": "로라",
+     "text": "감사합니다.\n영차",
+     "face": "L_LAURA"
+    },
+    {
+     "name": "로라",
+     "text": "어머…?",
+     "face": "L_LAURA"
+    },
+    {
+     "name": "브래드",
+     "text": "무슨 일 있어?",
+     "face": "L_BRAD"
+    },
+    {
+     "name": "로라",
+     "text": "아까 브래드가\n주워 준 지팡이……\n제 것이 아니에요.",
+     "face": "L_LAURA"
+    },
+    {
+     "name": "브래드",
+     "text": "그래?\n네 발밑에 있었으니까\n틀림없이 네 것인 줄 알고……",
+     "face": "L_BRAD"
+    },
+    {
+     "name": "로라",
+     "text": "이런 지팡이는… 본 적이 없어요.\n어떤 효과가 있을까요?",
+     "face": "L_LAURA"
+    },
+    {
+     "name": "브래드",
+     "text": "야 잠깐……\n수상한 건\n빨리 버리는 편이……",
+     "face": "L_BRAD"
+    },
+    {
+     "name": "로라",
+     "text": "에잇!",
+     "face": "L_LAURA"
+    },
+    {
+     "name": "브래드",
+     "text": "!?",
+     "face": "L_BRAD"
+    },
+    {
+     "name": "로라",
+     "text": "어때요?",
+     "face": "L_LAURA"
+    },
+    {
+     "name": "브래드",
+     "text": "…… …… ……",
+     "face": "L_BRAD"
+    },
+    {
+     "name": "로라",
+     "text": "어머, 브래드도 참.\n선 채도 자다니 재주도 좋네.",
+     "face": "L_LAURA"
+    },
+    {
+     "name": "로라",
+     "text": "분명 피곤했던 거겠지……\n그냥 놔두자.",
+     "face": "L_LAURA"
+    },
+    {
+     "name": "로라",
+     "text": "영차",
+     "face": "L_LAURA"
+    },
+    {
+     "name": "브래드",
+     "text": "…… …… ……",
+     "face": "L_BRAD"
+    }
+   ]
+  },
+  {
+   "id": "MID_0314_仲間たち会話",
+   "group": "거점",
+   "title": "동료들",
+   "lines": [
+    {
+     "name": "레오나르도",
+     "text": "에디……\n우리 여태까지\n잘도 싸워 왔었지?",
+     "face": "L_LEONARDO"
+    },
+    {
+     "name": "에디",
+     "text": "해방 전쟁부터\n어째서인지 라구즈 연합에다가\n황제군까지……",
+     "face": "L_EDDIE"
+    },
+    {
+     "name": "에디",
+     "text": "생각해 보면 말도 안 된다니까.",
+     "face": "L_EDDIE"
+    },
+    {
+     "name": "레오나르도",
+     "text": "어째서 일이\n이렇게 된 걸까?",
+     "face": "L_LEONARDO"
+    },
+    {
+     "name": "레오나르도",
+     "text": "데인에서\n평화롭게 살 수만 있다면……\n그 이상은 바라지도 않는데.",
+     "face": "L_LEONARDO"
+    },
+    {
+     "name": "에디",
+     "text": "군이라는 건\n성가시지.",
+     "face": "L_EDDIE"
+    },
+    {
+     "name": "에디",
+     "text": "정했어!\n나, 이 전쟁이 끝나면\n이제 군에서 나갈 거야.",
+     "face": "L_EDDIE"
+    },
+    {
+     "name": "레오나르도",
+     "text": "미카야네는?\n버리고 갈 수 있어?",
+     "face": "L_LEONARDO"
+    },
+    {
+     "name": "에디",
+     "text": "그럴 리가 없잖아!\n모두를 설득해서\n군을 나가자고 할 거야.",
+     "face": "L_EDDIE"
+    },
+    {
+     "name": "에디",
+     "text": "군에서 사람이 없어진다면\n전쟁도 할 수 없겠지.\n그러면 데인은 평화로워질 거라구!",
+     "face": "L_EDDIE"
+    },
+    {
+     "name": "레오나르도",
+     "text": "그렇게 간단한 일은\n아니라고 생각하는데……\n하지만 그것도 괜찮네.",
+     "face": "L_LEONARDO"
+    },
+    {
+     "name": "에디",
+     "text": "그래!\n우선은 나랑 너야.\n둘이서 있으면 어떻게든 돼.",
+     "face": "L_EDDIE"
+    },
+    {
+     "name": "레오나르도",
+     "text": "그럼 어쨌든\n이 전쟁에서 살아남아야 되겠네.",
+     "face": "L_LEONARDO"
+    },
+    {
+     "name": "레오나르도",
+     "text": "그러니까 여기.",
+     "face": "L_LEONARDO"
+    },
+    {
+     "name": "에디",
+     "text": "우왓!\n엄청난 검인데!!\n어떻게 얻은 거야, 이거!?",
+     "face": "L_EDDIE"
+    },
+    {
+     "name": "레오나르도",
+     "text": "계속 모으고 있었던 보수랑…",
+     "face": "L_LEONARDO"
+    },
+    {
+     "name": "레오나르도",
+     "text": "미카야네한테도\n꽤나 도움을 받아서\n손에 넣었어.",
+     "face": "L_LEONARDO"
+    },
+    {
+     "name": "에디",
+     "text": "너……\n나를 위해서?",
+     "face": "L_EDDIE"
+    },
+    {
+     "name": "레오나르도",
+     "text": "무리한 싸움만 하니까.\n내 생각엔 이런 검이\n에디에게 잘 맞을 것 같았거든.",
+     "face": "L_LEONARDO"
+    },
+    {
+     "name": "에디",
+     "text": "고마워, 레오나르도!\n넌 내 최고의 친구야!!",
+     "face": "L_EDDIE"
+    },
+    {
+     "name": "레오나르도",
+     "text": "응, 알고 있어.\n최고의 친구이자… 가족이니까.",
+     "face": "L_LEONARDO"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_OP5_2",
+   "group": "맵 오프닝",
+   "title": "OP5_2",
+   "lines": [
+    {
+     "name": "아이크",
+     "text": "이대로 몰아붙인다!\n전군, 돌격!!",
+     "face": "IKE"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_OP5_3",
+   "group": "맵 오프닝",
+   "title": "OP5_3",
+   "lines": [
+    {
+     "name": "미카야",
+     "text": "지지 않아…\n상대가 누구든지 간에,\n우리는 지지 않을 거야!",
+     "face": "MICAIAH"
+    },
+    {
+     "name": "미카야",
+     "text": "모두, 최대한 힘을 발휘해 줘!\n데인을 위해서!\n우리의 미래를 위해서!!",
+     "face": "MICAIAH"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_EV_01",
+   "group": "이벤트",
+   "title": "EV_01",
+   "lines": [
+    {
+     "name": "데인병",
+     "text": "무녀님,\n이걸 받아 주세요.",
+     "face": "DAYNE1"
+    },
+    {
+     "name": "미카야",
+     "text": "이건……?",
+     "face": "MICAIAH"
+    },
+    {
+     "name": "데인병",
+     "text": "무녀님은 데인군의 총대장,\n이 자리에서\n전군을 지휘하시는 몸입니다.",
+     "face": "DAYNE1"
+    },
+    {
+     "name": "데인병",
+     "text": "하지만 이 마도서라면,\n먼 곳에서 싸움을\n도울 수 있습니다.",
+     "face": "DAYNE1"
+    },
+    {
+     "name": "미카야",
+     "text": "고마워요.",
+     "face": "MICAIAH"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_EV_02",
+   "group": "이벤트",
+   "title": "EV_02",
+   "lines": [
+    {
+     "name": "데인병",
+     "text": "무, 무녀님,\n기다려 주십시오!",
+     "face": "DAYNE1"
+    },
+    {
+     "name": "데인병",
+     "text": "무녀님께서 여기 안 계시면\n지금, 다른 곳에서 싸우고 있는 각 부대가\n모두 무너질 겁니다……",
+     "face": "DAYNE1"
+    },
+    {
+     "name": "데인병",
+     "text": "부디, 부디 무녀님은\n이 자리에서 전군의 지휘를……",
+     "face": "DAYNE1"
+    },
+    {
+     "name": "미카야",
+     "text": "……알겠습니다.",
+     "face": "MICAIAH"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_EV_03",
+   "group": "이벤트",
+   "title": "EV_03",
+   "lines": [
+    {
+     "name": "데인병",
+     "text": "무, 무녀님,\n기다려 주십시오!",
+     "face": "DAYNE1"
+    },
+    {
+     "name": "데인병",
+     "text": "무녀님께서 여기 안 계시면\n지금, 다른 곳에서 싸우고 있는 각 부대가\n모두 무너질 겁니다……",
+     "face": "DAYNE1"
+    },
+    {
+     "name": "데인병",
+     "text": "부디, 부디 무녀님은\n이 자리에서 전군의 지휘를……",
+     "face": "DAYNE1"
+    },
+    {
+     "name": "미카야",
+     "text": "……알겠습니다.",
+     "face": "MICAIAH"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_EV_10TURN_01",
+   "group": "이벤트",
+   "title": "EV_10TURN_01",
+   "lines": [
+    {
+     "name": "라이",
+     "text": "아이크, 무사해?\n……라고 물을 필요도 없나.",
+     "face": "LAY"
+    },
+    {
+     "name": "아이크",
+     "text": "그쪽은 끝났어?",
+     "face": "IKE"
+    },
+    {
+     "name": "라이",
+     "text": "어.\n나머지 녀석들도 이쪽으로 오고 있어.\n이제 곧 도착하겠지.",
+     "face": "LAY"
+    },
+    {
+     "name": "아이크",
+     "text": "알았어.\n합류하는 대로 우리도 준비할게.",
+     "face": "IKE"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_EV_10TURN_02",
+   "group": "이벤트",
+   "title": "EV_10TURN_02",
+   "lines": [
+    {
+     "name": "니케",
+     "text": "자 그럼…… 라피엘,\n미카야가 있는 곳으로 가자.\n나한테서 떨어지지 마라.",
+     "face": "NIKE"
+    },
+    {
+     "name": "라피엘",
+     "text": "네, 여왕님……",
+     "face": "RAFIEL"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_TK_Olu_Nic",
+   "group": "대화",
+   "title": "TK_Olu_Nic",
+   "lines": [
+    {
+     "name": "오르그",
+     "text": "……Yeowangnim…",
+     "face": "OLUGH",
+     "ancient": [
+      [
+       0,
+       13
+      ]
+     ]
+    },
+    {
+     "name": "니케",
+     "text": "…확인해 두지.\n데인은……\n예전과 달라졌나?",
+     "face": "NIKE"
+    },
+    {
+     "name": "오르그",
+     "text": "Ye.kingi Begnionui hamjeonge\nGeollin moyangimnida.",
+     "face": "OLUGH",
+     "ancient": [
+      [
+       0,
+       28
+      ],
+      [
+       29,
+       50
+      ]
+     ]
+    },
+    {
+     "name": "니케",
+     "text": "미카야는?\n소더는 어떻지?",
+     "face": "NIKE"
+    },
+    {
+     "name": "오르그",
+     "text": "Ttokgatseumnida.\nSalgi wihae, yeolsimhi ssaugo itseumnida...",
+     "face": "OLUGH",
+     "ancient": [
+      [
+       0,
+       16
+      ],
+      [
+       17,
+       60
+      ]
+     ]
+    },
+    {
+     "name": "니케",
+     "text": "좋아, 그렇다면\n그들은 아직 우리의 친구…\n죽게 둘 수는 없지.",
+     "face": "NIKE"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_TK_Olu_Raf",
+   "group": "대화",
+   "title": "TK_Olu_Raf",
+   "lines": [
+    {
+     "name": "오르그",
+     "text": "………",
+     "face": "OLUGH"
+    },
+    {
+     "name": "라피엘",
+     "text": "…오르그.\n……미카야는?\n그녀는 무사한가요?",
+     "face": "RAFIEL"
+    },
+    {
+     "name": "오르그",
+     "text": "Ye,Musahamnida.",
+     "face": "OLUGH",
+     "ancient": [
+      [
+       0,
+       15
+      ]
+     ]
+    },
+    {
+     "name": "라피엘",
+     "text": "…만나서 얘기하고 싶습니다.\n저를 미카야 곁으로\n데려다 주실 수 있을까요?",
+     "face": "RAFIEL"
+    },
+    {
+     "name": "오르그",
+     "text": "Mot hamnida.\nJeogeodo\nJigeum, i sanghwangeseoneun...",
+     "face": "OLUGH",
+     "ancient": [
+      [
+       0,
+       12
+      ],
+      [
+       13,
+       21
+      ],
+      [
+       22,
+       52
+      ]
+     ]
+    },
+    {
+     "name": "라피엘",
+     "text": "그렇습니까……\n그럼, 여기서 기도하며 기다릴게요.",
+     "face": "RAFIEL"
+    },
+    {
+     "name": "라피엘",
+     "text": "이 싸움이 빨리 끝나기를……\n어느 쪽 군도 피해가 적도록……",
+     "face": "RAFIEL"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_TK_Sot_Nic",
+   "group": "대화",
+   "title": "TK_Sot_Nic",
+   "lines": [
+    {
+     "name": "소더",
+     "text": "여왕!\n…당신까지\n미카야를 쓰러뜨리러 온 거야?",
+     "face": "SOTHE"
+    },
+    {
+     "name": "니케",
+     "text": "그런 건 아니다.\n미카야와 얘기하러 왔지.",
+     "face": "NIKE"
+    },
+    {
+     "name": "니케",
+     "text": "마침 잘됐군, 네가 안내해라.\n이렇게 적과 아군이 뒤섞여선 무리야.",
+     "face": "NIKE"
+    },
+    {
+     "name": "소더",
+     "text": "지금은 안 돼.\n지휘를 하는 미카야 근처에\n라구즈를 가까이 가게 둘 순 없어.",
+     "face": "SOTHE"
+    },
+    {
+     "name": "니케",
+     "text": "우리는 적이 아니다만?",
+     "face": "NIKE"
+    },
+    {
+     "name": "소더",
+     "text": "당신을 모르는 병사들도 많아.\n헷갈리게 하고 싶지 않거든.",
+     "face": "SOTHE"
+    },
+    {
+     "name": "니케",
+     "text": "………알았다.",
+     "face": "NIKE"
+    },
+    {
+     "name": "소더",
+     "text": "…미안해.",
+     "face": "SOTHE"
+    },
+    {
+     "name": "니케",
+     "text": "신경 쓰지 마라.\n그것보다… 죽으면 안 된다.\n미카야뿐만이 아니라…… 그대도.",
+     "face": "NIKE"
+    },
+    {
+     "name": "소더",
+     "text": "그럴 생각이야.\n우리는… 살아남기 위해서\n싸우고 있으니까.",
+     "face": "SOTHE"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_TK_Sot_Raf",
+   "group": "대화",
+   "title": "TK_Sot_Raf",
+   "lines": [
+    {
+     "name": "소더",
+     "text": "라피엘…!\n왜 이런 곳에 있는 거야!?",
+     "face": "SOTHE"
+    },
+    {
+     "name": "라피엘",
+     "text": "미카야는 어디 있습니까?\n저는 그녀를 만나야 해요……",
+     "face": "RAFIEL"
+    },
+    {
+     "name": "소더",
+     "text": "지금은 안 돼.\n군의 지휘를 떠날 수 없어.",
+     "face": "SOTHE"
+    },
+    {
+     "name": "라피엘",
+     "text": "그렇…습니까……",
+     "face": "RAFIEL"
+    },
+    {
+     "name": "소더",
+     "text": "이 공격만 견디면……\n말할 기회도 생기겠지.",
+     "face": "SOTHE"
+    },
+    {
+     "name": "소더",
+     "text": "나는 전투로 돌아갈게.\n당신은 말려들지 않도록\n물러나 있어 줘!",
+     "face": "SOTHE"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_BT",
+   "group": "전투",
+   "title": "BT",
+   "lines": [
+    {
+     "name": "아이크",
+     "text": "……왜 내 앞을 막았지.\n적으로서 상대할 자에게 용서는 없어.\n미안하지만… 너는 여기까지다.",
+     "face": "IKE"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_BT_JILL_MIST",
+   "group": "전투",
+   "title": "BT_JILL_MIST",
+   "lines": [
+    {
+     "name": "미스트",
+     "text": "질……!\n저기, 어째서야!\n어째서…… 이런 싸움을……",
+     "face": "MIST"
+    },
+    {
+     "name": "질",
+     "text": "미안해…… 미스트.\n그치만 나는 이제,\n되돌릴 수 없어……",
+     "face": "JILL"
+    },
+    {
+     "name": "미스트",
+     "text": "질……!",
+     "face": "MIST"
+    },
+    {
+     "name": "질",
+     "text": "미스트……\n목숨까지 빼앗지는 않을게……\n그러니까…… 물러서!",
+     "face": "JILL"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_BT_MICAIAH",
+   "group": "전투",
+   "title": "BT_MICAIAH",
+   "lines": [
+    {
+     "name": "아이크",
+     "text": "………",
+     "face": "IKE"
+    },
+    {
+     "name": "미카야",
+     "text": "…………",
+     "face": "MICAIAH"
+    },
+    {
+     "name": "아이크",
+     "text": "우리가 할 수 있는 일은 없을까?",
+     "face": "IKE"
+    },
+    {
+     "name": "미카야",
+     "text": "!?",
+     "face": "MICAIAH"
+    },
+    {
+     "name": "아이크",
+     "text": "스스로 원해서 하는 싸움이 아니라는 건…\n내가 봐도 분명해 보여.\n피할 수 있는 방법은 이제 없는 거야?",
+     "face": "IKE"
+    },
+    {
+     "name": "미카야",
+     "text": "……네…",
+     "face": "MICAIAH"
+    },
+    {
+     "name": "아이크",
+     "text": "말하고 싶은 게 있으면 해.\n뭔가 실마리가 풀릴지도 몰라.",
+     "face": "IKE"
+    },
+    {
+     "name": "미카야",
+     "text": "…………아뇨…",
+     "face": "MICAIAH"
+    },
+    {
+     "name": "아이크",
+     "text": "……그렇군.\n어쩔 수 없는 거구나.",
+     "face": "IKE"
+    },
+    {
+     "name": "미카야",
+     "text": "……………\n……고마워요.",
+     "face": "MICAIAH"
+    },
+    {
+     "name": "아이크",
+     "text": "응?",
+     "face": "IKE"
+    },
+    {
+     "name": "미카야",
+     "text": "……소더가…\n어째서 당신을 그리워했는지\n지금 알았어요………",
+     "face": "MICAIAH"
+    },
+    {
+     "name": "아이크",
+     "text": "……",
+     "face": "IKE"
+    },
+    {
+     "name": "미카야",
+     "text": "………자세를 잡아 주세요……\n결착을 지읍시다.",
+     "face": "MICAIAH"
+    },
+    {
+     "name": "아이크",
+     "text": "……그래.",
+     "face": "IKE"
+    },
+    {
+     "name": "미카야",
+     "text": "Bichiyeo yongsoseumchyeo\nNae gireul mangneun jareul chyeora!",
+     "face": "MICAIAH",
+     "ancient": [
+      [
+       0,
+       24
+      ],
+      [
+       25,
+       60
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_BT_SOTHE_IKE",
+   "group": "전투",
+   "title": "BT_SOTHE_IKE",
+   "lines": [
+    {
+     "name": "소더",
+     "text": "………",
+     "face": "SOTHE"
+    },
+    {
+     "name": "아이크",
+     "text": "…각오는 됐나?",
+     "face": "IKE"
+    },
+    {
+     "name": "소더",
+     "text": "그래……",
+     "face": "SOTHE"
+    },
+    {
+     "name": "소더",
+     "text": "우리들의 싸움에,\n정의는 없어. 승리도 없지.\n있는 건 무의미한 죽음뿐이야.",
+     "face": "SOTHE"
+    },
+    {
+     "name": "소더",
+     "text": "……하지만, 그걸로 됐어.",
+     "face": "SOTHE"
+    },
+    {
+     "name": "아이크",
+     "text": "그렇다면, 그 신념을 가진 채 죽어라.\n적어도 일격에… 가게 해 주지.",
+     "face": "IKE"
+    },
+    {
+     "name": "소더",
+     "text": "………고마워, 단장.",
+     "face": "SOTHE"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_BT_Sen",
+   "group": "전투",
+   "title": "BT_Sen",
+   "lines": [
+    {
+     "name": "세네리오",
+     "text": "………그 계곡에서의 책략은\n당신이 생각한 겁니까?",
+     "face": "SENERIO"
+    },
+    {
+     "name": "미카야",
+     "text": "…………",
+     "face": "MICAIAH"
+    },
+    {
+     "name": "세네리오",
+     "text": "훌륭했어요.\n덕분에 이쪽은…\n대부분의 베오크병을 잃었습니다.",
+     "face": "SENERIO"
+    },
+    {
+     "name": "미카야",
+     "text": "………",
+     "face": "MICAIAH"
+    },
+    {
+     "name": "세네리오",
+     "text": "【새벽의 무녀】……\n당신은 대체 누구입니까?",
+     "face": "SENERIO"
+    },
+    {
+     "name": "세네리오",
+     "text": "【인붙이】인 것은 틀림없어요.\n하지만… 그것뿐만이 아닙니다.",
+     "face": "SENERIO"
+    },
+    {
+     "name": "세네리오",
+     "text": "당신에게는 또 다른… 뭔가가 있어요.\n뭔가 말도 안 되는…… 커다란 힘이……",
+     "face": "SENERIO"
+    },
+    {
+     "name": "미카야",
+     "text": "! ……당신도……\n당신도… 뭔가 달라요.",
+     "face": "MICAIAH"
+    },
+    {
+     "name": "미카야",
+     "text": "당신도 무척……\n……무척… 제게 가깝…죠?",
+     "face": "MICAIAH"
+    },
+    {
+     "name": "세네리오",
+     "text": "어쨌든, 당신을\n이대로 놔두는 건\n득책이 아닙니다……",
+     "face": "SENERIO"
+    },
+    {
+     "name": "세네리오",
+     "text": "아이크가 가는 길을 막는 장애물은…\n제 손으로 없애 드리죠.",
+     "face": "SENERIO"
+    },
+    {
+     "name": "미카야",
+     "text": "……소중한 사람을 위해서……",
+     "face": "MICAIAH"
+    },
+    {
+     "name": "미카야",
+     "text": "그래… 역시 우리들은\n많이 닮았어.",
+     "face": "MICAIAH"
+    },
+    {
+     "name": "미카야",
+     "text": "나도… 내가 사랑하는 사람들을 위해\n당신이라는 장애물을 쓰러뜨려야 해…!",
+     "face": "MICAIAH"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_BT_Sothe_A",
+   "group": "전투",
+   "title": "BT_Sothe_A",
+   "lines": [
+    {
+     "name": "소더",
+     "text": "나는 싸울 거야.\n당신들 모두를 적으로 돌리게 되더라도\n끝까지 싸워 보이겠어.",
+     "face": "SOTHE"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_DIE",
+   "group": "패배",
+   "title": "DIE",
+   "lines": [
+    {
+     "name": "아이크",
+     "text": "! 제법 하는, 군……",
+     "face": "IKE"
+    },
+    {
+     "name": "티아마트",
+     "text": "아이크!\n별동대가 문을 파괴했어!\n집결해서 돌파를 시도하라는 소식이야!",
+     "face": "TIAMAT"
+    },
+    {
+     "name": "티아마트",
+     "text": "우리도 증원하러 가자.\n여기서의 역할은 끝났어,\n무리하지 말고 철수해!",
+     "face": "TIAMAT"
+    },
+    {
+     "name": "아이크",
+     "text": "알았어.\n여기선 내가 졌어. 철수하지.",
+     "face": "IKE"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_DIE_BOLE",
+   "group": "패배",
+   "title": "DIE_BOLE",
+   "lines": [
+    {
+     "name": "보레",
+     "text": "제, 제법\n하잖아……",
+     "face": "BOLE"
+    },
+    {
+     "name": "보레",
+     "text": "어쩔 수 없지,\n일단 물러났다가 다시 나올게!",
+     "face": "BOLE"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_DIE_CHINON",
+   "group": "패배",
+   "title": "DIE_CHINON",
+   "lines": [
+    {
+     "name": "시논",
+     "text": "발악하기는……\n이 전쟁, 네놈들에게 승산은\n없다니까……",
+     "face": "CHINON"
+    },
+    {
+     "name": "시논",
+     "text": "칫,\n여기서 물러나 주지……",
+     "face": "CHINON"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_DIE_GATRIE",
+   "group": "패배",
+   "title": "DIE_GATRIE",
+   "lines": [
+    {
+     "name": "가트리",
+     "text": "어이쿠…! 생각했던 것보다\n너희들도 제법 하는구나.\n어쩔 수 없지, 일단 물러날까.",
+     "face": "GATRIE"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_DIE_KILROY",
+   "group": "패배",
+   "title": "DIE_KILROY",
+   "lines": [
+    {
+     "name": "킬로이",
+     "text": "……윽……\n더 이상은……\n미안해… 후방으로 물러나 있을게……",
+     "face": "KILROY"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_DIE_LOFA",
+   "group": "패배",
+   "title": "DIE_LOFA",
+   "lines": [
+    {
+     "name": "요파",
+     "text": "필사적이구나, 적도……\n그 마음의 강함에서 지고 있어……",
+     "face": "LOFA"
+    },
+    {
+     "name": "요파",
+     "text": "나… 이탈할게.",
+     "face": "LOFA"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_DIE_MICAIAH",
+   "group": "패배",
+   "title": "DIE_MICAIAH",
+   "lines": [
+    {
+     "name": "미카야",
+     "text": "……윽……\n더 이상은… 안 돼………\n데인은… 데인…은………",
+     "face": "MICAIAH"
+    },
+    {
+     "name": "미카야",
+     "text": "…아아… 소…더…… …………",
+     "face": "MICAIAH"
+    },
+    {
+     "name": "아이크",
+     "text": "………………\n…미안, 라피엘.\n네 소원… 들어주지 못했어.",
+     "face": "IKE"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_DIE_MIST",
+   "group": "패배",
+   "title": "DIE_MIST",
+   "lines": [
+    {
+     "name": "미스트",
+     "text": "아… 으윽……",
+     "face": "MIST"
+    },
+    {
+     "name": "미스트",
+     "text": "미안해, 오빠……\n일단 물러날게.",
+     "face": "MIST"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_DIE_OSCAR",
+   "group": "패배",
+   "title": "DIE_OSCAR",
+   "lines": [
+    {
+     "name": "오스카",
+     "text": "적의 용병술… 제법인걸……",
+     "face": "OSCAR"
+    },
+    {
+     "name": "오스카",
+     "text": "미안해 아이크……\n일단 이탈할게.",
+     "face": "OSCAR"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_DIE_WAYU",
+   "group": "패배",
+   "title": "DIE_WAYU",
+   "lines": [
+    {
+     "name": "와유",
+     "text": "강하다……\n지금의 나로는 이길 수 없어……",
+     "face": "WAYU"
+    },
+    {
+     "name": "와유",
+     "text": "하지만 내일의 나는 지지 않아!\n그때까지 결착은 미뤄 둘게!",
+     "face": "WAYU"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_ED_00",
+   "group": "엔딩",
+   "title": "ED_00",
+   "lines": [
+    {
+     "name": "데인병",
+     "text": "무녀님! 적이 눈앞에 다가와 있습니다!\n부디 성 안으로!",
+     "face": "L_DAYNE1"
+    },
+    {
+     "name": "미카야",
+     "text": "……여기 방위선도 돌파당했어…\n이번에야말로… 더는……",
+     "face": "L_MICAIAH"
+    },
+    {
+     "name": "소더",
+     "text": "【새벽의 무녀】!",
+     "face": "L_SOTHE"
+    },
+    {
+     "name": "미카야",
+     "text": "뭐…?",
+     "face": "L_MICAIAH"
+    },
+    {
+     "name": "소더",
+     "text": "꾸물거리지 마!\n남은 병사를 데리고 성으로\n들어간 후 농성하는 거야!",
+     "face": "L_SOTHE"
+    },
+    {
+     "name": "미카야",
+     "text": "소더!?",
+     "face": "L_MICAIAH"
+    },
+    {
+     "name": "소더",
+     "text": "네가 서 있는 한\n병사들은 희망을 버리지 않아.\n데인은… 아직 싸울 수 있어.",
+     "face": "L_SOTHE"
+    },
+    {
+     "name": "소더",
+     "text": "……그렇지?",
+     "face": "L_SOTHE"
+    },
+    {
+     "name": "미카야",
+     "text": "…그래!",
+     "face": "L_MICAIAH"
+    },
+    {
+     "name": "미카야",
+     "text": "전군, 성 안으로 철퇴!",
+     "face": "L_MICAIAH"
+    },
+    {
+     "name": "미카야",
+     "text": "반복합니다!\n데인병들이여!\n이곳을 버리고 성 안으로 가세요!!",
+     "face": "L_MICAIAH"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_ED_01_01",
+   "group": "엔딩",
+   "title": "ED_01_01",
+   "lines": [
+    {
+     "name": "데인병",
+     "text": "정문이 돌파당했습니다!\n게다가… 적 병력은 아직도 기세가 꺾히지 않아……\n내성벽이 파괴되는 건 시간문제인 듯합니다!!",
+     "face": "L_DAYNE1"
+    },
+    {
+     "name": "미카야",
+     "text": "병력을 내성벽에 집중시키세요!\n저도 곧 가겠습니다!",
+     "face": "L_MICAIAH"
+    },
+    {
+     "name": "데인병",
+     "text": "넵!",
+     "face": "L_DAYNE1"
+    },
+    {
+     "name": "소더",
+     "text": "과연 아이크 장군이 이끄는 황제군……\n농성조차 못하게 하겠다…라는 건가.",
+     "face": "L_SOTHE"
+    },
+    {
+     "name": "미카야",
+     "text": "여기까지인가 봐……",
+     "face": "L_MICAIAH"
+    },
+    {
+     "name": "소더",
+     "text": "…………",
+     "face": "L_SOTHE"
+    },
+    {
+     "name": "미카야",
+     "text": "이상하지.\n왠지 무척 고요한 기분이야……",
+     "face": "L_MICAIAH"
+    },
+    {
+     "name": "소더",
+     "text": "미카야……",
+     "face": "L_SOTHE"
+    },
+    {
+     "name": "미카야",
+     "text": "윤느, 이리 와.",
+     "face": "L_MICAIAH"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_ED_01_02",
+   "group": "엔딩",
+   "title": "ED_01_02",
+   "lines": [
+    {
+     "name": "미카야",
+     "text": "데인은…… 멸망해.",
+     "face": "L_MICAIAH2_B"
+    },
+    {
+     "name": "미카야",
+     "text": "타국과의 충돌에 의해 사라져 가……\n분명 그게,\n이 나라의 운명이었던 거야.",
+     "face": "L_MICAIAH2_B"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_ED_01_02B",
+   "group": "엔딩",
+   "title": "ED_01_02B",
+   "lines": [
+    {
+     "name": "미카야",
+     "text": "데인은…… 멸망해.",
+     "face": "L_MICAIAH2_B"
+    },
+    {
+     "name": "미카야",
+     "text": "타국과의 충돌에 의해 사라져 가……\n분명 그게,\n이 나라의 운명이었던 거야.",
+     "face": "L_MICAIAH2_B"
+    },
+    {
+     "name": "미카야",
+     "text": "그래도… 그래도,\n펠레아스 왕 1명을 희생시키거나",
+     "face": "L_MICAIAH2_B"
+    },
+    {
+     "name": "미카야",
+     "text": "서약 같은 거에 서서히\n목숨을 빼앗기는 것보단 나아.",
+     "face": "L_MICAIAH2_B"
+    },
+    {
+     "name": "미카야",
+     "text": "싸우고 싸워서……\n숨이 다하는 그 순간까지,\n삶을 실감할 수 있으니까.",
+     "face": "L_MICAIAH2_B"
+    },
+    {
+     "name": "미카야",
+     "text": "……우릴 상대하는 황제군에게는\n귀찮은 일이겠지만……",
+     "face": "L_MICAIAH2_B"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_ED_01_03A",
+   "group": "엔딩",
+   "title": "ED_01_03A",
+   "lines": [
+    {
+     "name": "미카야",
+     "text": "그래도… 그래도,\n서약 같은 거에 서서히\n목숨을 빼앗기는 것보단 나아.",
+     "face": "MICAIAH2_B"
+    },
+    {
+     "name": "미카야",
+     "text": "싸우고 싸워서……\n숨이 다하는 그 순간까지,\n삶을 실감할 수 있으니까.",
+     "face": "MICAIAH2_B"
+    },
+    {
+     "name": "미카야",
+     "text": "……우릴 상대하는 황제군에게는\n귀찮은 일이겠지만……",
+     "face": "MICAIAH2_B"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_ED_01_04",
+   "group": "엔딩",
+   "title": "ED_01_04",
+   "lines": [
+    {
+     "name": "소더",
+     "text": "원인을 따지자면……\n애초에 그 녀석들이 원로원을\n놔뒀던 게 잘못이야.",
+     "face": "L_SOTHE"
+    },
+    {
+     "name": "소더",
+     "text": "그 보답이라 생각하고\n상대해 주면 돼.",
+     "face": "L_SOTHE"
+    },
+    {
+     "name": "미카야",
+     "text": "소더도 참……",
+     "face": "L_MICAIAH2_B"
+    },
+    {
+     "name": "미카야",
+     "text": "윤느…\n너는 도망가.",
+     "face": "L_MICAIAH2_B"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_ED_01_05",
+   "group": "엔딩",
+   "title": "ED_01_05",
+   "lines": [
+    {
+     "name": "미카야",
+     "text": "지금까지…… 고마웠어.",
+     "face": "L_MICAIAH"
+    },
+    {
+     "name": "소더",
+     "text": "뭐야… 꽤나\n시원하게 떠나는걸.",
+     "face": "L_SOTHE"
+    },
+    {
+     "name": "소더",
+     "text": "평소에는 쫓아 버려도\n곧바로 미카야한테 돌아와서\n안 떨어졌었는데.",
+     "face": "L_SOTHE"
+    },
+    {
+     "name": "미카야",
+     "text": "똑똑한 아이니까…\n알아 준 걸 거야.",
+     "face": "L_MICAIAH"
+    },
+    {
+     "name": "소더",
+     "text": "그건 그렇고, 매정한 거 아니야?",
+     "face": "L_SOTHE"
+    },
+    {
+     "name": "미카야",
+     "text": "나한테는 소더가 있어.\n그것만으로도 충분해……",
+     "face": "L_MICAIAH"
+    },
+    {
+     "name": "소더",
+     "text": "……그래.\n그걸로 충분하지.",
+     "face": "L_SOTHE"
+    },
+    {
+     "name": "미카야",
+     "text": "그럼… 가자.",
+     "face": "L_MICAIAH"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_ED_02",
+   "group": "엔딩",
+   "title": "ED_02",
+   "lines": [
+    {
+     "name": "아이크",
+     "text": "문을 파괴해라!\n농성에 어울릴 시간은 없어!\n여기서 결판을 내는 거다!!",
+     "face": "L_IKE"
+    },
+    {
+     "name": "라이",
+     "text": "………아이크!\n위험해…",
+     "face": "L_LAY"
+    },
+    {
+     "name": "아이크",
+     "text": "무슨 일이야!?",
+     "face": "L_IKE"
+    },
+    {
+     "name": "라이",
+     "text": "전장에 소용돌이치는\n【부】의 기운이 너무 강해서……\n라구즈 병사들에게 영향을 끼치고 있어.",
+     "face": "L_LAY"
+    },
+    {
+     "name": "아이크",
+     "text": "너, 안색이……",
+     "face": "L_IKE"
+    },
+    {
+     "name": "라이",
+     "text": "어, 내가 생각해도…\n쓰러지지 않는 게 신기할 정도로\n기분이 안 좋아.",
+     "face": "L_LAY"
+    },
+    {
+     "name": "라이",
+     "text": "하지만, 이건 내가 특이한 것뿐이고……\n다른 녀석들은 대부분\n폭주하는 쪽으로 나아가고 있어.",
+     "face": "L_LAY"
+    },
+    {
+     "name": "아이크",
+     "text": "그렇다고 여기서\n그만둘 수도 없잖아?",
+     "face": "L_IKE"
+    },
+    {
+     "name": "라이",
+     "text": "알고 있어.\n다만… 적장에게 손대지 말라는 명령은\n더 이상 의미가 없을 거야.",
+     "face": "L_LAY"
+    },
+    {
+     "name": "라이",
+     "text": "라구즈 병사들에게 발견되면 확실히 죽겠지.\n그걸 전해 주고 싶었어.",
+     "face": "L_LAY"
+    },
+    {
+     "name": "아이크",
+     "text": "……돕고 싶다면\n스스로 찾아낼 수밖에 없다는 건가.",
+     "face": "L_IKE"
+    },
+    {
+     "name": "라이",
+     "text": "그래……",
+     "face": "L_LAY"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_ED_03",
+   "group": "엔딩",
+   "title": "ED_03",
+   "lines": [
+    {
+     "name": "야나프",
+     "text": "야, 우르키…\n저건 도대체 뭐야?",
+     "face": "JANAFF"
+    },
+    {
+     "name": "우르키",
+     "text": "비룡치고는……\n바람을 가르는 날갯소리가 너무 무겁다……",
+     "face": "VULCI"
+    },
+    {
+     "name": "티반",
+     "text": "무슨 소리지?",
+     "face": "TIBARN"
+    },
+    {
+     "name": "야나프",
+     "text": "저쪽 방향에\n수상한 비행 물체가……",
+     "face": "JANAFF"
+    },
+    {
+     "name": "티반",
+     "text": "!!",
+     "face": "TIBARN"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_ED_04",
+   "group": "엔딩",
+   "title": "ED_04",
+   "lines": [
+    {
+     "name": "이나",
+     "text": "양군 모두…\n싸움을 멈춰 주세요!\n우리들은 고르드아의 용린족!",
+     "face": "ENA"
+    },
+    {
+     "name": "이나",
+     "text": "양군의 전투 정지를 원합니다!\n우리의 요청에 응하여,\n양군 모두 병사를 철수시켜 주세요!!",
+     "face": "ENA"
+    },
+    {
+     "name": "엘린시아",
+     "text": "아이크님!\n황제군 여러분!\n부디 일단 병사를 철수시켜 주세요!",
+     "face": "ERINCIA"
+    },
+    {
+     "name": "엘린시아",
+     "text": "이나님의 요청에 따라 주세요!",
+     "face": "ERINCIA"
+    },
+    {
+     "name": "아이크",
+     "text": "이나, 엘린시아…!\n……도대체 어떻게 된 거야?",
+     "face": "IKE"
+    },
+    {
+     "name": "라이",
+     "text": "고르드아의… 흑룡……",
+     "face": "LAY"
+    },
+    {
+     "name": "티반",
+     "text": "너희들, 무사했구만?",
+     "face": "TIBARN"
+    },
+    {
+     "name": "아이크",
+     "text": "응왕…\n대체 무슨 일이 일어나고 있는 거야?",
+     "face": "IKE"
+    },
+    {
+     "name": "티반",
+     "text": "글쎄. 한 가지 말해 두자면……\n책략도 없이 흑룡을 상대하지 마라.\n아까 그 브레스는 위협에 불과해.",
+     "face": "TIBARN"
+    },
+    {
+     "name": "아이크",
+     "text": "알았어.\n전군 퇴각!\n부대장은 병사를 정리해! 퇴각한다!!",
+     "face": "IKE"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_ED_05",
+   "group": "엔딩",
+   "title": "ED_05",
+   "lines": [
+    {
+     "name": "미카야",
+     "text": "무슨 일이… 일어난 거야?\n어째서 황제군은\n철수를………",
+     "face": "MICAIAH"
+    },
+    {
+     "name": "???",
+     "text": "미카야…!",
+     "face": "DUMMY1"
+    },
+    {
+     "name": "미카야",
+     "text": "당신은… 쿠르트!?\n어째서 네가\n이런 곳에 있는 거야?",
+     "face": "MICAIAH"
+    },
+    {
+     "name": "쿠르트나가",
+     "text": "무사했나 보네.\n다행이다……\n상처는 없어?",
+     "face": "KURTHNAGA"
+    },
+    {
+     "name": "미카야",
+     "text": "어? 어어…",
+     "face": "MICAIAH"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_ED_05_02",
+   "group": "엔딩",
+   "title": "ED_05_02",
+   "lines": [
+    {
+     "name": "데인병",
+     "text": "반수다!\n무녀님을 지켜라!!",
+     "face": "DAYNE1"
+    },
+    {
+     "name": "미카야",
+     "text": "멈추세요!",
+     "face": "MICAIAH"
+    },
+    {
+     "name": "미카야",
+     "text": "니케님…\n라피엘씨……",
+     "face": "MICAIAH"
+    },
+    {
+     "name": "라피엘",
+     "text": "미카야……",
+     "face": "RAFIEL"
+    },
+    {
+     "name": "미카야",
+     "text": "…아…아……\n으흑… 으흐흑……",
+     "face": "MICAIAH"
+    },
+    {
+     "name": "라피엘",
+     "text": "괜찮아요… 이제 괜찮으니까……",
+     "face": "RAFIEL"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_ED_06",
+   "group": "엔딩",
+   "title": "ED_06",
+   "lines": [
+    {
+     "name": "아이크",
+     "text": "그 흑룡이…\n쿠르트나가 왕자……",
+     "face": "L_IKE"
+    },
+    {
+     "name": "이나",
+     "text": "…네.",
+     "face": "L_ENA"
+    },
+    {
+     "name": "티반",
+     "text": "흑룡왕치고는\n작다고 생각했는데……\n과연, 아들 쪽이었던 건가.",
+     "face": "L_TIBARN"
+    },
+    {
+     "name": "스크리밀",
+     "text": "모두 고르드아 왕의 아들과\n만난 적이 있나?",
+     "face": "L_SKRIMIR"
+    },
+    {
+     "name": "라이",
+     "text": "지난번…이라고 해도 3년 전이지만,",
+     "face": "L_LAY"
+    },
+    {
+     "name": "라이",
+     "text": "그 전쟁 때 고르드아에서\n라구즈 왕족 모임이 있었거든.\n응왕님이나 나는 그때……",
+     "face": "L_LAY"
+    },
+    {
+     "name": "라이",
+     "text": "잠깐, 아이크.\n방금 그 말은 너도\n왕자님과 만난 적이 있다는 뜻이야?",
+     "face": "L_LAY"
+    },
+    {
+     "name": "아이크",
+     "text": "그래, 나와 엘린시아도\n비슷한 시기에… 조금 인연이 있었어.",
+     "face": "L_IKE"
+    },
+    {
+     "name": "엘린시아",
+     "text": "맞아요.",
+     "face": "L_ERINCIA"
+    },
+    {
+     "name": "사나키",
+     "text": "고르드아 왕국의 용왕자라니……",
+     "face": "L_SANAKI"
+    },
+    {
+     "name": "사나키",
+     "text": "무엇을 위해 그런 자가\n이 자리에 나타나서……\n우리의 싸움에 끼어든 게냐?",
+     "face": "L_SANAKI"
+    },
+    {
+     "name": "이나",
+     "text": "왕자님께서는… 데인이 멸망을\n피하길 바라고 계십니다.",
+     "face": "L_ENA"
+    },
+    {
+     "name": "이나",
+     "text": "그러니 일단 싸움을 멈추고……\n양쪽이 대화의 장을\n가져 주었으면 좋겠다고……",
+     "face": "L_ENA"
+    },
+    {
+     "name": "사나키",
+     "text": "우리도 몇 번이고\n그건 시도해 봤다!",
+     "face": "L_SANAKI"
+    },
+    {
+     "name": "사나키",
+     "text": "허나 그자들은……\n완강히 거기에 응하지 않았지.",
+     "face": "L_SANAKI"
+    },
+    {
+     "name": "사나키",
+     "text": "용린족의 중재 아래 대화가\n가능하다면, 그렇게 해도 상관없다.\n하지만…… 이제 시간이 얼마 남지 않았어.",
+     "face": "L_SANAKI"
+    },
+    {
+     "name": "이나",
+     "text": "베그니온에서 기다리는\n당신의 백성들을 위해서… 말이죠?",
+     "face": "L_ENA"
+    },
+    {
+     "name": "아이크",
+     "text": "그것뿐만이 아니야.\n메달리온의 일렁임이…\n나날이 강해지고 있어.",
+     "face": "L_IKE"
+    },
+    {
+     "name": "엘린시아",
+     "text": "저, 정말인가요!?",
+     "face": "L_ERINCIA"
+    },
+    {
+     "name": "아이크",
+     "text": "3년 전에 【광왕】이\n일으켰던 전쟁 때에도 그랬었지.",
+     "face": "L_IKE"
+    },
+    {
+     "name": "아이크",
+     "text": "싸움의 【부】의 기운이\n메달리온에 모여 있어.\n그때랑 똑같이… 아니, 그 이상이야.",
+     "face": "L_IKE"
+    },
+    {
+     "name": "이나",
+     "text": "창염이… 또……",
+     "face": "L_ENA"
+    },
+    {
+     "name": "아이크",
+     "text": "창염?",
+     "face": "L_IKE"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_ED_06_02",
+   "group": "엔딩",
+   "title": "ED_06_02",
+   "lines": [
+    {
+     "name": "이나",
+     "text": "메달리온에서 생기는 빛이,\n푸른 불꽃처럼 보인다고 하여…\n학자들 사이에서는 그렇게 불리는 듯합니다.",
+     "face": "ENA"
+    },
+    {
+     "name": "이나",
+     "text": "창염을 두른 메달리온……\n속칭으로는 【불꽃의 문장】이라고도.",
+     "face": "ENA"
+    },
+    {
+     "name": "사나키",
+     "text": "불꽃의 문장……",
+     "face": "SANAKI"
+    },
+    {
+     "name": "이나",
+     "text": "【불꽃의 문장】은\n사신 부활의 전조…",
+     "face": "ENA"
+    },
+    {
+     "name": "이나",
+     "text": "이 이상 전쟁이 확산된다면\n사신이 깨어나게 될 거예요.\n역시 싸움을 멈춰야만 합니다.",
+     "face": "ENA"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_ED_06_03",
+   "group": "엔딩",
+   "title": "ED_06_03",
+   "lines": [
+    {
+     "name": "아이크",
+     "text": "하지만 어떻게?",
+     "face": "L_IKE"
+    },
+    {
+     "name": "이나",
+     "text": "우선 황제군과 데인군을.\n그다음 제국의 반란을 수습하죠.",
+     "face": "L_ENA"
+    },
+    {
+     "name": "이나",
+     "text": "그러려면… 베그니온 황제,\n당신의 힘이 필요합니다.",
+     "face": "L_ENA"
+    },
+    {
+     "name": "사나키",
+     "text": "싸움을 피할 수만 있다면\n협력을 아끼지 않으마.",
+     "face": "L_SANAKI"
+    },
+    {
+     "name": "이나",
+     "text": "쿠르트님의 연락을 기다리겠습니다.\n이쪽과 마찬가지로 데인 측도\n설득을 당하고 있을 테니까요.",
+     "face": "L_ENA"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_ED_07_01",
+   "group": "엔딩",
+   "title": "ED_07_01",
+   "lines": [
+    {
+     "name": "아이크",
+     "text": "엘린시아…\n크리미아에서 맡은 병사 5천 명은……\n대부분 잃고 말았어.",
+     "face": "L_IKE"
+    },
+    {
+     "name": "아이크",
+     "text": "……………미안해.",
+     "face": "L_IKE"
+    },
+    {
+     "name": "엘린시아",
+     "text": "방금 전 신사님께도\n사과의 말씀을 들었습니다.",
+     "face": "L_ERINCIA"
+    },
+    {
+     "name": "엘린시아",
+     "text": "……병사들의 시신은…\n사제들의 손에 의해\n제대로 조의를 받았다고.",
+     "face": "L_ERINCIA"
+    },
+    {
+     "name": "엘린시아",
+     "text": "제가 할 수 있는 건……\n그들의 혼을… 함께 데리고 돌아가……\n가족의 품으로 보내는 것뿐이에요.",
+     "face": "L_ERINCIA"
+    },
+    {
+     "name": "아이크",
+     "text": "…………",
+     "face": "L_IKE"
+    },
+    {
+     "name": "엘린시아",
+     "text": "아이크님……\n부디 얼굴을 들어 주세요.",
+     "face": "L_ERINCIA"
+    },
+    {
+     "name": "엘린시아",
+     "text": "…전쟁입니다……\n………저도 각오는 하고 있었어요.",
+     "face": "L_ERINCIA"
+    },
+    {
+     "name": "아이크",
+     "text": "…엘린시아.",
+     "face": "L_IKE"
+    },
+    {
+     "name": "엘린시아",
+     "text": "여왕이니까요.\n저는 언제나 강하게 있을 거예요……",
+     "face": "L_ERINCIA"
+    },
+    {
+     "name": "아이크",
+     "text": "……크리미아는\n좋은 통치자를 만난 것 같군.",
+     "face": "L_IKE"
+    },
+    {
+     "name": "엘린시아",
+     "text": "…그런가요?",
+     "face": "L_ERINCIA"
+    },
+    {
+     "name": "아이크",
+     "text": "그나저나…\n네가 여기에 온 이유를\n아직 듣지 못했어.",
+     "face": "L_IKE"
+    },
+    {
+     "name": "아이크",
+     "text": "이나한테 부탁받은 거야?",
+     "face": "L_IKE"
+    },
+    {
+     "name": "엘린시아",
+     "text": "아뇨, 그건 아닙니다.\n쿠르트나가님 일행과는…",
+     "face": "L_ERINCIA"
+    },
+    {
+     "name": "엘린시아",
+     "text": "데인령에 들어갔을 때에\n만났어요.\n그래서 같이 온 겁니다.",
+     "face": "L_ERINCIA"
+    },
+    {
+     "name": "아이크",
+     "text": "네가 나라를 비웠다는 건…\n중요한 사정이 있었던 거야?",
+     "face": "L_IKE"
+    },
+    {
+     "name": "루키노",
+     "text": "……페일 백작으로부터의 연락이\n끊겼습니다.",
+     "face": "L_LUCHINO"
+    },
+    {
+     "name": "아이크",
+     "text": "루키노.\n너도 왔었구나.",
+     "face": "L_IKE"
+    },
+    {
+     "name": "루키노",
+     "text": "네.\n엘린시아님을\n혼자 둘 순 없으니까요.",
+     "face": "L_LUCHINO"
+    },
+    {
+     "name": "엘린시아",
+     "text": "율리시스는……\n여태까지 정기적으로\n보고를 보내고 있었습니다……",
+     "face": "L_ERINCIA"
+    },
+    {
+     "name": "아이크",
+     "text": "칠흑의 기사에 대해\n조사하고 있었던 거야?",
+     "face": "L_IKE"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_ED_07_02",
+   "group": "엔딩",
+   "title": "ED_07_02",
+   "lines": [
+    {
+     "name": "아이크",
+     "text": "뭔가 알아낸 건 있어?",
+     "face": "IKE"
+    },
+    {
+     "name": "엘린시아",
+     "text": "율리시스가 파악한 정보에 의하면,",
+     "face": "ERINCIA"
+    },
+    {
+     "name": "엘린시아",
+     "text": "칠흑의 기사는\n제국 시찰단이 도착하기 전에\n이미 자취를 감췄던 것 같아요.",
+     "face": "ERINCIA"
+    },
+    {
+     "name": "엘린시아",
+     "text": "그리고 그 행방은 여전히 묘연합니다.",
+     "face": "ERINCIA"
+    },
+    {
+     "name": "아이크",
+     "text": "페일 백작은,\n줄곧 그 소문을 쫓고 있었던 건가……",
+     "face": "IKE"
+    },
+    {
+     "name": "엘린시아",
+     "text": "아뇨, 그게…",
+     "face": "ERINCIA"
+    },
+    {
+     "name": "엘린시아",
+     "text": "칠흑의 기사에 대해서는 거기서 잠시 중단하고\n다른 조사로 넘어가겠다는\n보고가 있었습니다.",
+     "face": "ERINCIA"
+    },
+    {
+     "name": "아이크",
+     "text": "다른 조사?",
+     "face": "IKE"
+    },
+    {
+     "name": "엘린시아",
+     "text": "모르겠습니다. 그저\n『크리미아에게 있어 중요한 용건입니다』라고…",
+     "face": "ERINCIA"
+    },
+    {
+     "name": "엘린시아",
+     "text": "마지막으로 받은 보고서에는\n그렇게 적혀 있더군요.",
+     "face": "ERINCIA"
+    }
+   ]
+  },
+  {
+   "id": "MS_0314_ED_07_03",
+   "group": "엔딩",
+   "title": "ED_07_03",
+   "lines": [
+    {
+     "name": "아이크",
+     "text": "변함없이 비밀주의구나.\n그 아저씨는.",
+     "face": "L_IKE"
+    },
+    {
+     "name": "루키노",
+     "text": "무슨 일이 생긴 것 같습니다.\n……간과할 수 없는,\n뭔가 굉장히… 중요한 일이.",
+     "face": "L_LUCHINO"
+    },
+    {
+     "name": "아이크",
+     "text": "연락이 두절되고 나서\n얼마나 지났어?",
+     "face": "L_IKE"
+    },
+    {
+     "name": "엘린시아",
+     "text": "…4개월 정도입니다.\n그래서 나라의 수호는 제프리에게 맡기고,\n저와 루키노는 둘이서 이렇게……",
+     "face": "L_ERINCIA"
+    },
+    {
+     "name": "아이크",
+     "text": "그렇군…\n하지만 너희들끼리만\n섣불리 움직이는 건 위험해.",
+     "face": "L_IKE"
+    },
+    {
+     "name": "아이크",
+     "text": "이쪽에서 어떻게든 찾아볼 테니까\n당분간은 이 군에 머물러 줘.",
+     "face": "L_IKE"
+    },
+    {
+     "name": "엘린시아",
+     "text": "알겠습니다…\n부디, 부탁드릴게요.",
+     "face": "L_ERINCIA"
+    },
+    {
+     "name": "아이크",
+     "text": "할 수 있는 데까지 해 볼게.",
+     "face": "L_IKE"
+    }
+   ]
+  }
+ ]
+}

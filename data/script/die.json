@@ -1,0 +1,2749 @@
+{
+ "id": "die",
+ "title": "부록 사망 대사",
+ "scenes": [
+  {
+   "id": "MDIE_BOLE",
+   "group": "패배",
+   "title": "보레",
+   "lines": [
+    {
+     "name": "보레",
+     "text": "젠장!",
+     "face": "BOLE"
+    },
+    {
+     "name": "보레",
+     "text": "나는…… 이 정도가 아냐……!\n형…… 요파……\n미안……해……",
+     "face": "BOLE"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_BRAD",
+   "group": "패배",
+   "title": "브래드",
+   "lines": [
+    {
+     "name": "브래드",
+     "text": "나는……\n누군가를 구하는……\n영웅이 아니야……",
+     "face": "BRAD"
+    },
+    {
+     "name": "브래드",
+     "text": "그런 건…… 알고 있었어……\n하지만, 나는……",
+     "face": "BRAD"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_CAINEGHIS",
+   "group": "패배",
+   "title": "카이네기스",
+   "lines": [
+    {
+     "name": "카이네기스",
+     "text": "……나도 늙었는가……\n이 정도 상처를… 견딜 수 없다니………",
+     "face": "CAINEGHIS"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_CAINEGHIS_7e",
+   "group": "패배",
+   "title": "카이네기스 7e",
+   "lines": [
+    {
+     "name": "카이네기스",
+     "text": "……나도 늙었는가……\n이 정도 상처를… 견딜 수 없다니………",
+     "face": "CAINEGHIS"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_CALILL",
+   "group": "패배",
+   "title": "카릴",
+   "lines": [
+    {
+     "name": "카릴",
+     "text": "아아 진짜!\n엄청 분해……",
+     "face": "CALILL"
+    },
+    {
+     "name": "카릴",
+     "text": "미안해… 당신………\n…그 애를…… 잘 부탁…해………",
+     "face": "CALILL"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_CALILL_0311",
+   "group": "패배",
+   "title": "카릴 0311",
+   "lines": [
+    {
+     "name": "카릴",
+     "text": "아아 진짜!\n엄청 분해.",
+     "face": "CALILL"
+    },
+    {
+     "name": "카릴",
+     "text": "여기서 물러나는 건\n꼴불견인데……",
+     "face": "CALILL"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_CEPHERAN",
+   "group": "패배",
+   "title": "세페란",
+   "lines": [
+    {
+     "name": "세페란",
+     "text": "……아아… 드디어……\n…………………",
+     "face": "CEPHERAN"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_CHAP",
+   "group": "패배",
+   "title": "채프",
+   "lines": [
+    {
+     "name": "채프",
+     "text": "………아빠는…\n모두를 위해서… 마지막까지……\n열심히 했데…이…",
+     "face": "CHAP"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_CHINON",
+   "group": "패배",
+   "title": "시논",
+   "lines": [
+    {
+     "name": "시논",
+     "text": "큭… ……\n헷 …정말이지……\n재미없는… 인생이었…어……",
+     "face": "CHINON"
+    },
+    {
+     "name": "시논",
+     "text": "……그…일…단…………\n…저어……는…… …………………",
+     "face": "CHINON"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_DARKKNIGHT_0404",
+   "group": "패배",
+   "title": "칠흑의 기사 0404",
+   "lines": [
+    {
+     "name": "칠흑의 기사",
+     "text": "……훌륭하군……\n잘도… 나를…………",
+     "face": "DARKKNIGHT"
+    },
+    {
+     "name": "미카야",
+     "text": "서, 설마……\n칠흑의 기사님이 패배하시다니…",
+     "face": "MICAIAH"
+    },
+    {
+     "name": "미카야",
+     "text": "이길 수 있을 리가 없어……\n그런 상대에게… 이길 수 있을 리가………",
+     "face": "MICAIAH"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_DARKKNIGHT_0_GAMEOVER",
+   "group": "패배",
+   "title": "칠흑의 기사 0 GAMEOVER",
+   "lines": [
+    {
+     "name": "칠흑의 기사",
+     "text": "……훌륭하군……\n잘도… 나를…………",
+     "face": "DARKKNIGHT"
+    },
+    {
+     "name": "미카야",
+     "text": "서, 설마……\n칠흑의 기사님이 패배하시다니…",
+     "face": "MICAIAH"
+    },
+    {
+     "name": "미카야",
+     "text": "이길 수 있을 리가 없어……\n그런 상대에게… 이길 수 있을 리가………",
+     "face": "MICAIAH"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_EDDIE",
+   "group": "패배",
+   "title": "에디",
+   "lines": [
+    {
+     "name": "에디",
+     "text": "나도……\n제대로……\n할 수 있었…는데……",
+     "face": "EDDIE"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_ELAICE",
+   "group": "패배",
+   "title": "이레이스",
+   "lines": [
+    {
+     "name": "이레이스",
+     "text": "……아……",
+     "face": "ELAICE"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_ENA",
+   "group": "패배",
+   "title": "이나",
+   "lines": [
+    {
+     "name": "이나",
+     "text": "…큭……\n저는… 더 이상………\n…………………",
+     "face": "ENA"
+    },
+    {
+     "name": "이나",
+     "text": "……? 왜…\n몸 안쪽에서…… 뭔가가……\n………………………",
+     "face": "ENA"
+    },
+    {
+     "name": "이나",
+     "text": "………이유는 모르겠지만\n저는 아직 죽으면 안 될 것 같습니다.",
+     "face": "ENA"
+    },
+    {
+     "name": "이나",
+     "text": "하지만 싸우지 못하는 이상,\n발목만 붙잡는 처지가 되겠지요.\n이 자리에서 철수하도록 하겠습니다.",
+     "face": "ENA"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_ERINCIA",
+   "group": "패배",
+   "title": "엘린시아",
+   "lines": [
+    {
+     "name": "엘린시아",
+     "text": "으…윽……\n죄송합니다… 저는 더 이상………",
+     "face": "ERINCIA"
+    },
+    {
+     "name": "아이크",
+     "text": "엘린시아!\n무리하지 않아도 돼.\n그대로 물러나!",
+     "face": "IKE"
+    },
+    {
+     "name": "엘린시아",
+     "text": "아이크님……\n부디… 희망을……",
+     "face": "ERINCIA"
+    },
+    {
+     "name": "아이크",
+     "text": "알고 있어.",
+     "face": "IKE"
+    },
+    {
+     "name": "아이크",
+     "text": "모두 나한테 맡기고\n너는 살아남는 것에만\n전력을 다해.",
+     "face": "IKE"
+    },
+    {
+     "name": "아이크",
+     "text": "크리미아에서 기다리는 백성들을 위해서.",
+     "face": "IKE"
+    },
+    {
+     "name": "엘린시아",
+     "text": "네, 아이크님.\n…당신을 믿고\n기다리고 있을게요.",
+     "face": "ERINCIA"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_ERINCIA_0205b",
+   "group": "패배",
+   "title": "엘린시아 0205b",
+   "lines": [
+    {
+     "name": "엘린시아",
+     "text": "아버님……\n용서해 주세요……\n저는…… 약한 왕이었나 봅니다……",
+     "face": "ERINCIA"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_ERLAN",
+   "group": "패배",
+   "title": "에를란",
+   "lines": [
+    {
+     "name": "에를란",
+     "text": "여신이시여……\n저는…………",
+     "face": "ERLAN"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_FRIEDA",
+   "group": "패배",
+   "title": "프리다",
+   "lines": [
+    {
+     "name": "프리다",
+     "text": "미카야님…\n데인의 희망의 빛……\n당신에게 …모든 것을…………",
+     "face": "FRIEDA"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_GATRIE",
+   "group": "패배",
+   "title": "가트리",
+   "lines": [
+    {
+     "name": "가트리",
+     "text": "아아…… 왠지……\n힘이 안 들어가……\n왜지… 곤…란한…걸……",
+     "face": "GATRIE"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_GEOFFRAY",
+   "group": "패배",
+   "title": "제프리",
+   "lines": [
+    {
+     "name": "제프리",
+     "text": "크…윽 불찰을……",
+     "face": "GEOFFRAY"
+    },
+    {
+     "name": "엘린시아",
+     "text": "…제프리!\n무리하지 말고 물러나세요!",
+     "face": "ERINCIA"
+    },
+    {
+     "name": "제프리",
+     "text": "무슨 말씀이십니까.\n이런 상처는\n별거 아닌……",
+     "face": "GEOFFRAY"
+    },
+    {
+     "name": "엘린시아",
+     "text": "물러나세요…!\n여왕으로서 명합니다.",
+     "face": "ERINCIA"
+    },
+    {
+     "name": "제프리",
+     "text": "! 당신의 뜻대로 하겠습니다.\n여왕 폐하.",
+     "face": "GEOFFRAY"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_GEOFFRAY_47",
+   "group": "패배",
+   "title": "제프리 47",
+   "lines": [
+    {
+     "name": "제프리",
+     "text": "엘린시아님……\n저는… 폐하의 기사로 살았습니다.",
+     "face": "GEOFFRAY"
+    },
+    {
+     "name": "제프리",
+     "text": "죽은 후에도…… 할 수 있다면…\n폐하를 지켜………드………………",
+     "face": "GEOFFRAY"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_GEOFFRAY_GAMEOVER",
+   "group": "패배",
+   "title": "제프리 GAMEOVER",
+   "lines": [
+    {
+     "name": "제프리",
+     "text": "엘린시아님…!\n엘린시아님은 어디 계시지!?",
+     "face": "GEOFFRAY"
+    },
+    {
+     "name": "제프리",
+     "text": "……안 보여… 피로 앞이……\n…엘린시아…님……………\n제가…… 바로 가겠……습……………",
+     "face": "GEOFFRAY"
+    },
+    {
+     "name": "엘린시아",
+     "text": "제프리… 제프리!\n…죽지 마세요……\n당신까지 저를 두고 가지 마세요………",
+     "face": "ERINCIA"
+    },
+    {
+     "name": "엘린시아",
+     "text": "부탁이에요…… 제…프리………",
+     "face": "ERINCIA"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_GIFFCA",
+   "group": "패배",
+   "title": "지프카",
+   "lines": [
+    {
+     "name": "지프카",
+     "text": "나의 역할도… 여기까진가……\n카이네기스라는 남자를……\n모셨던 것을… 자…랑스럽게…………",
+     "face": "GIFFCA"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_GORT",
+   "group": "패배",
+   "title": "고트",
+   "lines": [
+    {
+     "name": "고트",
+     "text": "윽……",
+     "face": "GORT"
+    },
+    {
+     "name": "고트",
+     "text": "왕자님……\n부디 무사히……",
+     "face": "GORT"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_HAAR",
+   "group": "패배",
+   "title": "하알",
+   "lines": [
+    {
+     "name": "하알",
+     "text": "저기… 파트너……\n꽤나 고생을… 시켰지만……\n…이걸로 너도… 자유야……",
+     "face": "HAAR"
+    },
+    {
+     "name": "하알",
+     "text": "드디어…… 시하람 대장님께………",
+     "face": "HAAR"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_HEATHER",
+   "group": "패배",
+   "title": "헤더",
+   "lines": [
+    {
+     "name": "헤더",
+     "text": "엄마…… 미안해……\n나… 거짓말했어……",
+     "face": "HEATHER"
+    },
+    {
+     "name": "헤더",
+     "text": "도둑질을 했어……\n천벌을 받은 걸…까……",
+     "face": "HEATHER"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_IKE",
+   "group": "패배",
+   "title": "아이크",
+   "lines": [
+    {
+     "name": "아이크",
+     "text": "큭…… 미안……",
+     "face": "IKE"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_IKE_0315",
+   "group": "패배",
+   "title": "아이크 0315",
+   "lines": [
+    {
+     "name": "아이크",
+     "text": "……말도 안 돼, 나는……",
+     "face": "IKE"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_JANAFF",
+   "group": "패배",
+   "title": "야나프",
+   "lines": [
+    {
+     "name": "야나프",
+     "text": "우와앗……\n당해 버렸네.",
+     "face": "JANAFF"
+    },
+    {
+     "name": "야나프",
+     "text": "이거 조금\n위험한 거 같으니까 이탈할게……\n미안해, 정말.",
+     "face": "JANAFF"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_JANAFF_4",
+   "group": "패배",
+   "title": "야나프 4",
+   "lines": [
+    {
+     "name": "야나프",
+     "text": "…젠…장………\n난 절대로……\n젊은 것들에게… 웃음거리가…………",
+     "face": "JANAFF"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_JILL",
+   "group": "패배",
+   "title": "질",
+   "lines": [
+    {
+     "name": "질",
+     "text": "……여기까진…가……\n…아버님…… 저는……\n마지막까지… 자신의… 신념을…………",
+     "face": "JILL"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_JILL_GAMEOVER",
+   "group": "패배",
+   "title": "질 GAMEOVER",
+   "lines": [
+    {
+     "name": "질",
+     "text": "아버님……\n저… 당신의 딸로 태어나서……\n……기뻤어…요………",
+     "face": "JILL"
+    },
+    {
+     "name": "미카야",
+     "text": "……안 돼!\n당신은 죽으면 안 돼……\n운명의 실이 끊어져 버려…",
+     "face": "MICAIAH"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_KEVIN",
+   "group": "패배",
+   "title": "케빈",
+   "lines": [
+    {
+     "name": "케빈",
+     "text": "크리미아 만세…!\n엘린시아님…… 무운을…!!",
+     "face": "KEVIN"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_KEVIN_0311",
+   "group": "패배",
+   "title": "케빈 0311",
+   "lines": [
+    {
+     "name": "케빈",
+     "text": "큭……\n엘린시아님 앞에서 추태를……!",
+     "face": "KEVIN"
+    },
+    {
+     "name": "엘린시아",
+     "text": "케빈, 물러나세요!\n목숨을 낭비해선 안 됩니다.",
+     "face": "ERINCIA"
+    },
+    {
+     "name": "케빈",
+     "text": "아……알겠습니다!",
+     "face": "KEVIN"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_KILROY",
+   "group": "패배",
+   "title": "킬로이",
+   "lines": [
+    {
+     "name": "킬로이",
+     "text": "여신이시여……\n……용병단 모두에게……\n가호…를………",
+     "face": "KILROY"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_KISA",
+   "group": "패배",
+   "title": "키사",
+   "lines": [
+    {
+     "name": "키사",
+     "text": "……라이 대장님……\n…진심으로… 흠모했…………\n부디…… 갈리아…를…… ……………",
+     "face": "KISA"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_KURTHNAGA",
+   "group": "패배",
+   "title": "쿠르트나가",
+   "lines": [
+    {
+     "name": "쿠르트나가",
+     "text": "으…윽……",
+     "face": "KURTHNAGA"
+    },
+    {
+     "name": "쿠르트나가",
+     "text": "죄, 죄송합니다……\n역시 저는……",
+     "face": "KURTHNAGA"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_KURTHNAGA_7abc",
+   "group": "패배",
+   "title": "쿠르트나가 7abc",
+   "lines": [
+    {
+     "name": "쿠르트나가",
+     "text": "으…윽!",
+     "face": "KURTHNAGA"
+    },
+    {
+     "name": "아이크",
+     "text": "쿠르트나가 왕자!\n무리하지 말고 물러나!",
+     "face": "IKE"
+    },
+    {
+     "name": "쿠르트나가",
+     "text": "죄, 죄송합니다……\n역시 저는……",
+     "face": "KURTHNAGA"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_KURTHNAGA_7d7e",
+   "group": "패배",
+   "title": "쿠르트나가 7d7e",
+   "lines": [
+    {
+     "name": "쿠르트나가",
+     "text": "나는… 흑룡왕을 잇는 자.\n무슨 일이 있어도 죽을 순 없어.\n무슨 일이 있어도… 살아남아 보이겠어!",
+     "face": "KURTHNAGA"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_LAURA",
+   "group": "패배",
+   "title": "로라",
+   "lines": [
+    {
+     "name": "로라",
+     "text": "……이 죽음이\n여신님의 뜻이라면…\n저는 기꺼이 따르겠어요………",
+     "face": "LAURA"
+    },
+    {
+     "name": "로라",
+     "text": "안녕히 계세요…… 여러분…………\n…사제…님……………",
+     "face": "LAURA"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_LAY",
+   "group": "패배",
+   "title": "라이",
+   "lines": [
+    {
+     "name": "라이",
+     "text": "큭……\n다른 사람도 아닌 내가………\n방심…을……………",
+     "face": "LAY"
+    },
+    {
+     "name": "티반",
+     "text": "라이! 됐으니까 물러나라.",
+     "face": "TIBARN"
+    },
+    {
+     "name": "티반",
+     "text": "너를 죽게 하면\n사자왕과 스크리밀을\n볼 면목이 없어지니까.",
+     "face": "TIBARN"
+    },
+    {
+     "name": "라이",
+     "text": "……죄, 죄송합니다… 응왕님……",
+     "face": "LAY"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_LAY_31",
+   "group": "패배",
+   "title": "라이 31",
+   "lines": [
+    {
+     "name": "라이",
+     "text": "큭……\n나라는 녀석이………\n……방심…을………………",
+     "face": "LAY"
+    },
+    {
+     "name": "스크리밀",
+     "text": "라이, 이 자식…!",
+     "face": "SKRIMIR"
+    },
+    {
+     "name": "스크리밀",
+     "text": "싸움은 이제부터라고!?\n내 부관이 그래서야 되겠나!\n정신 차려라! 눈을 떠!!",
+     "face": "SKRIMIR"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_LAY_47",
+   "group": "패배",
+   "title": "라이 47",
+   "lines": [
+    {
+     "name": "라이",
+     "text": "아이크……\n이것도 저것도 다 포함해서\n네게 맡길게…!",
+     "face": "LAY"
+    },
+    {
+     "name": "라이",
+     "text": "네가… 있으니까……\n나는 안심……하고… …………",
+     "face": "LAY"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_LAY_GAMEOVER",
+   "group": "패배",
+   "title": "라이 GAMEOVER",
+   "lines": [
+    {
+     "name": "라이",
+     "text": "응왕님……\n뒤는… 맡길게요………\n아이크에게…… 안부… 전…해……………",
+     "face": "LAY"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_LEARNE",
+   "group": "패배",
+   "title": "리아네",
+   "lines": [
+    {
+     "name": "리아네",
+     "text": "aa... Ireon sangcheoreul ibeumyeon\nOrabeonikke, honnal tende.",
+     "face": "LEARNE",
+     "ancient": [
+      [
+       0,
+       34
+      ],
+      [
+       35,
+       61
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "MDIE_LEARNE_47",
+   "group": "패배",
+   "title": "리아네 47",
+   "lines": [
+    {
+     "name": "리아네",
+     "text": "aa......",
+     "face": "LEARNE",
+     "ancient": [
+      [
+       0,
+       8
+      ]
+     ]
+    },
+    {
+     "name": "아이크",
+     "text": "리아네……!",
+     "face": "IKE"
+    },
+    {
+     "name": "아이크",
+     "text": "됐으니까 물러나 있어.",
+     "face": "IKE"
+    },
+    {
+     "name": "아이크",
+     "text": "주가가 없어도 어떻게든 될 거야.\n그러니까 목숨을 소중히 해 줘.",
+     "face": "IKE"
+    },
+    {
+     "name": "리아네",
+     "text": "Joesonghaeyo, Ikenim...",
+     "face": "LEARNE",
+     "ancient": [
+      [
+       0,
+       23
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "MDIE_LEARNE_GAMEOVER",
+   "group": "패배",
+   "title": "리아네 GAMEOVER",
+   "lines": [
+    {
+     "name": "리아네",
+     "text": "aa......\nOrabeoni... abeo...nim......",
+     "face": "LEARNE",
+     "ancient": [
+      [
+       0,
+       8
+      ],
+      [
+       9,
+       37
+      ]
+     ]
+    },
+    {
+     "name": "니알루치",
+     "text": "리, 리아네 아가씨…!?\n아가씨! 아가씨이이!!",
+     "face": "NEALUCHI"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_LENING",
+   "group": "패배",
+   "title": "레닝",
+   "lines": [
+    {
+     "name": "레닝",
+     "text": "한 번은 죽은 몸……\n두 번은 두렵지 않다……",
+     "face": "LENING"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_LEONARDO",
+   "group": "패배",
+   "title": "레오나르도",
+   "lines": [
+    {
+     "name": "레오나르도",
+     "text": "……사람은… 어째서 태어나고…\n무엇을 위해 죽어 가는 걸까……\n………좀 더 살고 싶었는…데…………",
+     "face": "LEONARDO"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_LIRE",
+   "group": "패배",
+   "title": "리레",
+   "lines": [
+    {
+     "name": "리레",
+     "text": "싫어…… 나…\n죽는 거…야……?\n살려 주세요 라이 대장님…… 레…테………",
+     "face": "LIRE"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_LIRE_0302",
+   "group": "패배",
+   "title": "리레 0302",
+   "lines": [
+    {
+     "name": "리레",
+     "text": "진짜…… 최악이야~……",
+     "face": "LIRE"
+    },
+    {
+     "name": "리레",
+     "text": "나는 이제 물러날 거지만\n너희들은 좀 더\n정신 차려야 돼?",
+     "face": "LIRE"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_LOFA",
+   "group": "패배",
+   "title": "요파",
+   "lines": [
+    {
+     "name": "요파",
+     "text": "……그렇…구나……\n이게… 나…의…… 한계……\n미숙……했…어……",
+     "face": "LOFA"
+    },
+    {
+     "name": "요파",
+     "text": "형……… 보…레…………\n시논…씨…이…… ………………",
+     "face": "LOFA"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_LUCHINO",
+   "group": "패배",
+   "title": "루키노",
+   "lines": [
+    {
+     "name": "루키노",
+     "text": "크…윽 불찰을……",
+     "face": "LUCHINO"
+    },
+    {
+     "name": "엘린시아",
+     "text": "…루키노!\n무리하지 말고 물러나세요!",
+     "face": "ERINCIA"
+    },
+    {
+     "name": "루키노",
+     "text": "엘린시아님,\n저는 아직……",
+     "face": "LUCHINO"
+    },
+    {
+     "name": "엘린시아",
+     "text": "물러나세요…!\n여왕으로서 명합니다.",
+     "face": "ERINCIA"
+    },
+    {
+     "name": "루키노",
+     "text": "알겠습니다.\n여왕 폐하.",
+     "face": "LUCHINO"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_LUCHINO_47",
+   "group": "패배",
+   "title": "루키노 47",
+   "lines": [
+    {
+     "name": "루키노",
+     "text": "나는… 죽을 수 없어……\n엘린시아님을……\n슬프게 할… 수…는…………",
+     "face": "LUCHINO"
+    },
+    {
+     "name": "루키노",
+     "text": "제프리…… 율리…시……스………………",
+     "face": "LUCHINO"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_MAKAROV",
+   "group": "패배",
+   "title": "마카로프",
+   "lines": [
+    {
+     "name": "마카로프",
+     "text": "역시나……",
+     "face": "MAKAROV"
+    },
+    {
+     "name": "마카로프",
+     "text": "이런 …예감만… 잘 맞는구만…\n미안해… 마샤……\n……나쁜… 오빠……라서………",
+     "face": "MAKAROV"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_MAKAROV_0311",
+   "group": "패배",
+   "title": "마카로프 0311",
+   "lines": [
+    {
+     "name": "마카로프",
+     "text": "우와~……\n이, 이젠 무리야…… 죽을 것 같아……",
+     "face": "MAKAROV"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_MARCIA",
+   "group": "패배",
+   "title": "마샤",
+   "lines": [
+    {
+     "name": "마샤",
+     "text": "죄…죄송합니다……",
+     "face": "MARCIA"
+    },
+    {
+     "name": "마샤",
+     "text": "조금… 무리를……\n했나… 봐…요……",
+     "face": "MARCIA"
+    },
+    {
+     "name": "마샤",
+     "text": "…………오……빠…아…… ……",
+     "face": "MARCIA"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_MARCIA_0311",
+   "group": "패배",
+   "title": "마샤 0311",
+   "lines": [
+    {
+     "name": "마샤",
+     "text": "윽!\n엘린시아님을……\n지켜야……",
+     "face": "MARCIA"
+    },
+    {
+     "name": "엘린시아",
+     "text": "마샤, 물러나세요!\n목숨을 낭비해선 안 됩니다.",
+     "face": "ERINCIA"
+    },
+    {
+     "name": "마샤",
+     "text": "죄…죄송합니다……!",
+     "face": "MARCIA"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_MEG",
+   "group": "패배",
+   "title": "메그",
+   "lines": [
+    {
+     "name": "메그",
+     "text": "으으…… 행복한… 신부가……\n되고 싶었…는…디………",
+     "face": "MEG"
+    },
+    {
+     "name": "메그",
+     "text": "아빠… 여러분들……\n………죄송…해유………",
+     "face": "MEG"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_MICAIAH",
+   "group": "패배",
+   "title": "미카야",
+   "lines": [
+    {
+     "name": "미카야",
+     "text": "모두들, 미안해……\n…소……더…………",
+     "face": "MICAIAH"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_MIST",
+   "group": "패배",
+   "title": "미스트",
+   "lines": [
+    {
+     "name": "미스트",
+     "text": "어…어라……\n몸이…… 왠지………",
+     "face": "MIST"
+    },
+    {
+     "name": "아이크",
+     "text": "미스트!?",
+     "face": "IKE"
+    },
+    {
+     "name": "미스트",
+     "text": "오…빠……\n…왠지……\n……추……워………",
+     "face": "MIST"
+    },
+    {
+     "name": "아이크",
+     "text": "후방으로 물러나서 쉬고 있어.\n넌 아무 걱정하지 마…\n내가 다 잘할 테니까.",
+     "face": "IKE"
+    },
+    {
+     "name": "미스트",
+     "text": "응……\n…미…안해………",
+     "face": "MIST"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_MIST_47",
+   "group": "패배",
+   "title": "미스트 47",
+   "lines": [
+    {
+     "name": "미스트",
+     "text": "미안…해…… 오…빠……\n나…… 더는……\n…함…께…………",
+     "face": "MIST"
+    },
+    {
+     "name": "미스트",
+     "text": "……아빠… 엄……마………\n………………………",
+     "face": "MIST"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_MORDY",
+   "group": "패배",
+   "title": "모우디",
+   "lines": [
+    {
+     "name": "모우디",
+     "text": "미안하다……\n모우디는… 더는 못 싸운다……\n…갈리아로 돌아간다… 갈리아…로…………",
+     "face": "MORDY"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_MORDY_2",
+   "group": "패배",
+   "title": "모우디 2",
+   "lines": [
+    {
+     "name": "모우디",
+     "text": "미안하다……\n모우디는… 더는 못 싸운다……\n…갈리아로 돌아간다… 미안하다…",
+     "face": "MORDY"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_MWARIM",
+   "group": "패배",
+   "title": "무와림",
+   "lines": [
+    {
+     "name": "무와림",
+     "text": "……큭……",
+     "face": "MWARIM"
+    },
+    {
+     "name": "토팍",
+     "text": "물러나, 무와림!\n그 이상 무리하면\n내가 용서하지 않을 거야!!",
+     "face": "TOPUCK"
+    },
+    {
+     "name": "무와림",
+     "text": "죄송합니다…… 도련님.",
+     "face": "MWARIM"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_MWARIM_47",
+   "group": "패배",
+   "title": "무와림 47",
+   "lines": [
+    {
+     "name": "무와림",
+     "text": "…………………\n……이 몸은… 아깝지 않다……\n단 하나…의… 미련은……",
+     "face": "MWARIM"
+    },
+    {
+     "name": "무와림",
+     "text": "……………도련…님…\n강하게…… 살아…가………\n………………………",
+     "face": "MWARIM"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_MWARIM_47_2",
+   "group": "패배",
+   "title": "무와림 47 2",
+   "lines": [
+    {
+     "name": "무와림",
+     "text": "……도련님… 지금……\n곁으…로……\n………………………",
+     "face": "MWARIM"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_NAESALA",
+   "group": "패배",
+   "title": "네사라",
+   "lines": [
+    {
+     "name": "네사라",
+     "text": "…윽!\n마무리가 어설프구만, 나도.",
+     "face": "NAESALA"
+    },
+    {
+     "name": "네사라",
+     "text": "역시 무상으로 싸우는 건\n안 맞는다니까.\n그~럼, 철수하도록 할까……",
+     "face": "NAESALA"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_NAESALA_7abcd",
+   "group": "패배",
+   "title": "네사라 7abcd",
+   "lines": [
+    {
+     "name": "네사라",
+     "text": "…윽!\n마무리가 어설프구만, 나도.\n……나 참……………",
+     "face": "NAESALA"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_NAESALA_7e",
+   "group": "패배",
+   "title": "네사라 7e",
+   "lines": [
+    {
+     "name": "네사라",
+     "text": "…잘 알았다고.\n신을 화나게 하면………\n이렇…게…… 된다는… 거구만…?",
+     "face": "NAESALA"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_NASIR",
+   "group": "패배",
+   "title": "나시르",
+   "lines": [
+    {
+     "name": "나시르",
+     "text": "……이나……\n너…는……\n너의 길을……………",
+     "face": "NASIR"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_NEALUCHI",
+   "group": "패배",
+   "title": "니알루치",
+   "lines": [
+    {
+     "name": "니알루치",
+     "text": "아, 안 돼! 내가 쓰러지면\n도련님을 돌볼 사람이……",
+     "face": "NEALUCHI"
+    },
+    {
+     "name": "니알루치",
+     "text": "죄송하지만, 먼저 실례하겠습니다!",
+     "face": "NEALUCHI"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_NEALUCHI_47",
+   "group": "패배",
+   "title": "니알루치 47",
+   "lines": [
+    {
+     "name": "니알루치",
+     "text": "긴… 삶이었구만…",
+     "face": "NEALUCHI"
+    },
+    {
+     "name": "니알루치",
+     "text": "생각해 보면 지난 수십 년은\n도련님의 시중을 들 수 있어서……\n아주 행복했었지.",
+     "face": "NEALUCHI"
+    },
+    {
+     "name": "니알루치",
+     "text": "아아…… 정말 즐거웠어…………",
+     "face": "NEALUCHI"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_NEALUCHI_GAMEOVER",
+   "group": "패배",
+   "title": "니알루치 GAMEOVER",
+   "lines": [
+    {
+     "name": "니알루치",
+     "text": "베오크 따위에게 당하다니……\n이 무슨… 한심한 추태를………",
+     "face": "NEALUCHI"
+    },
+    {
+     "name": "니알루치",
+     "text": "리아네 아가씨……\n…도련님…께………………",
+     "face": "NEALUCHI"
+    },
+    {
+     "name": "리아네",
+     "text": "An dwae!\nJukji ma, Nealuchi…!",
+     "face": "LEARNE",
+     "ancient": [
+      [
+       0,
+       8
+      ],
+      [
+       9,
+       29
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "MDIE_NEPHENEE",
+   "group": "패배",
+   "title": "네페니",
+   "lines": [
+    {
+     "name": "네페니",
+     "text": "…눈앞이…… 깜깜해……\n………더…는……",
+     "face": "NEPHENEE"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_NIKE",
+   "group": "패배",
+   "title": "니케",
+   "lines": [
+    {
+     "name": "니케",
+     "text": "……조금, 장난이 지나쳤나……",
+     "face": "NIKE"
+    },
+    {
+     "name": "라피엘",
+     "text": "여왕님……!?",
+     "face": "RAFIEL"
+    },
+    {
+     "name": "니케",
+     "text": "당황하지 마라 라피엘,\n목숨을 잃을 정도의 상처는 아니다.",
+     "face": "NIKE"
+    },
+    {
+     "name": "니케",
+     "text": "……뭐,\n네게 걱정받는 건\n기쁘기야 하다만.",
+     "face": "NIKE"
+    },
+    {
+     "name": "니케",
+     "text": "어쨌든,\n여기선 일단 물러날까……",
+     "face": "NIKE"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_NIKE_7abcd",
+   "group": "패배",
+   "title": "니케 7abcd",
+   "lines": [
+    {
+     "name": "니케",
+     "text": "………내가… 패배하다니……\n……라피…엘……… 용서해라…………",
+     "face": "NIKE"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_NIKE_7e",
+   "group": "패배",
+   "title": "니케 7e",
+   "lines": [
+    {
+     "name": "니케",
+     "text": "신을 거스르는 건 어리석다는 걸……\n…알고 있었는데.\n이것도…… 천성 때문………………",
+     "face": "NIKE"
+    },
+    {
+     "name": "니케",
+     "text": "……라피…엘……… 용서해라…………",
+     "face": "NIKE"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_NIKE_GAMEOVER",
+   "group": "패배",
+   "title": "니케 GAMEOVER",
+   "lines": [
+    {
+     "name": "니케",
+     "text": "여기서 패하는가……\n정말이지,\n전쟁이란 알 수 없는 것이로군……",
+     "face": "NIKE"
+    },
+    {
+     "name": "니케",
+     "text": "라피엘…… 미안하다.\n약속…을…… 지키지 못하고………………",
+     "face": "NIKE"
+    },
+    {
+     "name": "라피엘",
+     "text": "……여왕…님……",
+     "face": "RAFIEL"
+    },
+    {
+     "name": "라피엘",
+     "text": "기다려 주세요……\n부디 저도……\n당신과…… 함께……",
+     "face": "RAFIEL"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_NOYCE",
+   "group": "패배",
+   "title": "노이스",
+   "lines": [
+    {
+     "name": "노이스",
+     "text": "우리들은 틀리지 않았어,\n그렇게 믿지 않으면……\n싸울 수…… 없다고……",
+     "face": "NOYCE"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_Nae_0401",
+   "group": "패배",
+   "title": "네사라 0401",
+   "lines": [
+    {
+     "name": "네사라",
+     "text": "뭐, 이것도……\n당연한 업보란 건…가……",
+     "face": "NAESALA"
+    },
+    {
+     "name": "스크리밀",
+     "text": "아왕!?\n네 이놈… 눈을 떠라!",
+     "face": "SKRIMIR"
+    },
+    {
+     "name": "스크리밀",
+     "text": "네놈을 갈가리 찢어 놓겠다고\n말했던 것을 잊었나!?",
+     "face": "SKRIMIR"
+    },
+    {
+     "name": "네사라",
+     "text": "칫,\n큰소리로 말하지 좀 마…!\n내 섬세한 고막이 찢어진다고……",
+     "face": "NAESALA"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_OLIVER",
+   "group": "패배",
+   "title": "올리버",
+   "lines": [
+    {
+     "name": "올리버",
+     "text": "아름다움이란……\n이 얼마나 덧…없…는……\n………커헉………………",
+     "face": "OLIVER"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_OLUGH",
+   "group": "패배",
+   "title": "오르그",
+   "lines": [
+    {
+     "name": "오르그",
+     "text": "Danghaenna, yeogiseon mulleonaji.",
+     "face": "OLUGH",
+     "ancient": [
+      [
+       0,
+       33
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "MDIE_OLUGH_47",
+   "group": "패배",
+   "title": "오르그 47",
+   "lines": [
+    {
+     "name": "오르그",
+     "text": "Nae samyeong mot dahaenneunde.\nNae soul eojji Hatariro doragari.",
+     "face": "OLUGH",
+     "ancient": [
+      [
+       0,
+       30
+      ],
+      [
+       31,
+       64
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "MDIE_OLUGH_GAMEOVER",
+   "group": "패배",
+   "title": "오르그 GAMEOVER",
+   "lines": [
+    {
+     "name": "오르그",
+     "text": "Samyeongeul\niruji mothaneunga.\nQueenisiyeo, yongseoreul.",
+     "face": "OLUGH",
+     "ancient": [
+      [
+       0,
+       11
+      ],
+      [
+       12,
+       30
+      ],
+      [
+       31,
+       56
+      ]
+     ]
+    },
+    {
+     "name": "미카야",
+     "text": "오르그씨!?\n그럴 수가… 저희를 위해서……\n오르그씨…!!",
+     "face": "MICAIAH"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_OSCAR",
+   "group": "패배",
+   "title": "오스카",
+   "lines": [
+    {
+     "name": "오스카",
+     "text": "적이 나보다\n한 수 위였던 건, 가……",
+     "face": "OSCAR"
+    },
+    {
+     "name": "오스카",
+     "text": "…………보레……\n요……파……",
+     "face": "OSCAR"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_PELLEAS",
+   "group": "패배",
+   "title": "펠레아스",
+   "lines": [
+    {
+     "name": "펠레아스",
+     "text": "으……으…윽",
+     "face": "PELLEAS"
+    },
+    {
+     "name": "티반",
+     "text": "지금까지 잘했다.\n괜찮으니까 이제 물러나.\n모친을 울게 하고 싶진 않겠지?",
+     "face": "TIBARN"
+    },
+    {
+     "name": "펠레아스",
+     "text": "……네, 네에……",
+     "face": "PELLEAS"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_PELLEAS_0315",
+   "group": "패배",
+   "title": "펠레아스 0315",
+   "lines": [
+    {
+     "name": "펠레아스",
+     "text": "여기서 죽는 편이……\n차라리……\n그치만……",
+     "face": "PELLEAS"
+    },
+    {
+     "name": "펠레아스",
+     "text": "알고 있어…… 미카야.\n나는…… 살아야만 해……",
+     "face": "PELLEAS"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_PELLEAS_47",
+   "group": "패배",
+   "title": "펠레아스 47",
+   "lines": [
+    {
+     "name": "펠레아스",
+     "text": "이미 그때……\n없어져야 했을 목숨……\n…이제 와서…… 두려워할 건 없어……",
+     "face": "PELLEAS"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_RAFIEL",
+   "group": "패배",
+   "title": "라피엘",
+   "lines": [
+    {
+     "name": "라피엘",
+     "text": "……윽…",
+     "face": "RAFIEL"
+    },
+    {
+     "name": "니케",
+     "text": "라피엘……!",
+     "face": "NIKE"
+    },
+    {
+     "name": "니케",
+     "text": "그 이상은 무리다.\n당장 거기서 물러나라.",
+     "face": "NIKE"
+    },
+    {
+     "name": "니케",
+     "text": "나를 남겨 두고\n먼저 죽는 것은 용서하지 않겠다.",
+     "face": "NIKE"
+    },
+    {
+     "name": "라피엘",
+     "text": "…네…… 여왕님……\n여러분들…\n죄송합니다…………",
+     "face": "RAFIEL"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_RAFIEL_47",
+   "group": "패배",
+   "title": "라피엘 47",
+   "lines": [
+    {
+     "name": "라피엘",
+     "text": "…아………",
+     "face": "RAFIEL"
+    },
+    {
+     "name": "아이크",
+     "text": "라피엘……!",
+     "face": "IKE"
+    },
+    {
+     "name": "아이크",
+     "text": "너는 물러나 있어라.",
+     "face": "IKE"
+    },
+    {
+     "name": "아이크",
+     "text": "주가가 없어도 어떻게든 할 테니.\n그러니, 목숨을 소중히 해라.",
+     "face": "IKE"
+    },
+    {
+     "name": "라피엘",
+     "text": "네, 네에……\n죄송합니다………",
+     "face": "RAFIEL"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_RETHE",
+   "group": "패배",
+   "title": "레테",
+   "lines": [
+    {
+     "name": "레테",
+     "text": "크…윽! 불찰이다……\n여기선 물러나겠다…\n모두들…… 죽지 마라…!",
+     "face": "RETHE"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_RETHE_47",
+   "group": "패배",
+   "title": "레테 47",
+   "lines": [
+    {
+     "name": "레테",
+     "text": "아직이다……!\n아직 나는…… 싸울 수… 있……\n……………리…레…………",
+     "face": "RETHE"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_RIEUSION",
+   "group": "패배",
+   "title": "뤼시온",
+   "lines": [
+    {
+     "name": "뤼시온",
+     "text": "……크윽……\n도움이 되는 것도,\n여기까진가……",
+     "face": "RIEUSION"
+    },
+    {
+     "name": "뤼시온",
+     "text": "…미안하지만……\n전장에서 철수하지……",
+     "face": "RIEUSION"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_RIEUSION_47",
+   "group": "패배",
+   "title": "뤼시온 47",
+   "lines": [
+    {
+     "name": "뤼시온",
+     "text": "……크…으윽……",
+     "face": "RIEUSION"
+    },
+    {
+     "name": "뤼시온",
+     "text": "미안하다…… 난 더는……\n싸울 수 없다………",
+     "face": "RIEUSION"
+    },
+    {
+     "name": "아이크",
+     "text": "뤼시온……!",
+     "face": "IKE"
+    },
+    {
+     "name": "아이크",
+     "text": "이제 물러나.",
+     "face": "IKE"
+    },
+    {
+     "name": "아이크",
+     "text": "주가가 없어도 어떻게든 할 테니까.\n그러니까, 목숨을 소중히 해 줘.",
+     "face": "IKE"
+    },
+    {
+     "name": "뤼시온",
+     "text": "알았다……\n뒤는 맡기지……",
+     "face": "RIEUSION"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_SANAKI",
+   "group": "패배",
+   "title": "사나키",
+   "lines": [
+    {
+     "name": "사나키",
+     "text": "크…윽!",
+     "face": "SANAKI"
+    },
+    {
+     "name": "아이크",
+     "text": "신사! 무리하지 말고 물러나!!",
+     "face": "IKE"
+    },
+    {
+     "name": "사나키",
+     "text": "……미안하구나.\n자신이 원망스럽도다……\n도망칠 수밖에 없다니……",
+     "face": "SANAKI"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_SANAKI_GAMEOVER",
+   "group": "패배",
+   "title": "사나키 GAMEOVER",
+   "lines": [
+    {
+     "name": "사나키",
+     "text": "모두… 미안하구나………",
+     "face": "SANAKI"
+    },
+    {
+     "name": "시그룬",
+     "text": "……그럴…… 수가……",
+     "face": "SIGRUN"
+    },
+    {
+     "name": "시그룬",
+     "text": "당신을 지키지 않으면……\n저는…… 뭘 위해……",
+     "face": "SIGRUN"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_SENERIO",
+   "group": "패배",
+   "title": "세네리오",
+   "lines": [
+    {
+     "name": "세네리오",
+     "text": "……큭…!\n이런… 곳에서……",
+     "face": "SENERIO"
+    },
+    {
+     "name": "아이크",
+     "text": "세네리오, 물러나!",
+     "face": "IKE"
+    },
+    {
+     "name": "세네리오",
+     "text": "하지만, 아이크……",
+     "face": "SENERIO"
+    },
+    {
+     "name": "아이크",
+     "text": "너는 내 참모야.\n그 두뇌를 가지고\n나를 도와주는 걸로 충분해.",
+     "face": "IKE"
+    },
+    {
+     "name": "세네리오",
+     "text": "………알겠습니다.\n당신이 원하는 대로………",
+     "face": "SENERIO"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_SENERIO_47",
+   "group": "패배",
+   "title": "세네리오 47",
+   "lines": [
+    {
+     "name": "세네리오",
+     "text": "살아 주세요……\n세상 모든 것이 죽더라도…\n당신만큼은… 부디……",
+     "face": "SENERIO"
+    },
+    {
+     "name": "세네리오",
+     "text": "……아이크…………",
+     "face": "SENERIO"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_SIGRUN",
+   "group": "패배",
+   "title": "시그룬",
+   "lines": [
+    {
+     "name": "시그룬",
+     "text": "큭, 사나키님의 적을…\n쓰러뜨리지 못하고 물러나는 건………",
+     "face": "SIGRUN"
+    },
+    {
+     "name": "사나키",
+     "text": "시그룬!",
+     "face": "SANAKI"
+    },
+    {
+     "name": "사나키",
+     "text": "그대는 이제 됐다……\n물러나 있거라.\n제멋대로 죽으면 내가 용서치 않겠다……",
+     "face": "SANAKI"
+    },
+    {
+     "name": "시그룬",
+     "text": "……죄, 죄송합니다.",
+     "face": "SIGRUN"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_SIGRUN_47",
+   "group": "패배",
+   "title": "시그룬 47",
+   "lines": [
+    {
+     "name": "시그룬",
+     "text": "사나키님……\n……앞으로도……\n부디… 그대로………",
+     "face": "SIGRUN"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_SIGRUN_GAMEOVER",
+   "group": "패배",
+   "title": "시그룬 GAMEOVER",
+   "lines": [
+    {
+     "name": "시그룬",
+     "text": "신사님……\n지금까지 당신을 섬길 수 있어서……\n저는…… 행복했어요……",
+     "face": "SIGRUN"
+    },
+    {
+     "name": "타니스",
+     "text": "시그룬 대장님!\n이제부터가 신사 친위대의\n중요한 고비입니다!",
+     "face": "TANIS"
+    },
+    {
+     "name": "타니스",
+     "text": "대장님! 눈을 떠 주십시오!!",
+     "face": "TANIS"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_SIGRUN_GAMEOVER_2",
+   "group": "패배",
+   "title": "시그룬 GAMEOVER 2",
+   "lines": [
+    {
+     "name": "시그룬",
+     "text": "신사님……\n지금까지 당신을 섬길 수 있어서……\n저는…… 행복했어요……",
+     "face": "SIGRUN"
+    },
+    {
+     "name": "아이크",
+     "text": "시그룬!?",
+     "face": "IKE"
+    },
+    {
+     "name": "아이크",
+     "text": "신사를 놔두고 가지 마!\n네 임무는 어쩌고!?\n죽지 마, 시그룬!!",
+     "face": "IKE"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_SKRIMIR",
+   "group": "패배",
+   "title": "스크리밀",
+   "lines": [
+    {
+     "name": "스크리밀",
+     "text": "젠장! 내 패배인가……\n하지만 다음에는 반드시 이겨 주마!\n두고 봐라!",
+     "face": "SKRIMIR"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_SKRIMIR_31",
+   "group": "패배",
+   "title": "스크리밀 31",
+   "lines": [
+    {
+     "name": "스크리밀",
+     "text": "젠장!\n난 쓰러질 수 없다……\n…무슨 일이 있어도 쓰러지지… 않을…………",
+     "face": "SKRIMIR"
+    },
+    {
+     "name": "라이",
+     "text": "스크리밀…!",
+     "face": "LAY"
+    },
+    {
+     "name": "라이",
+     "text": "거짓말이야……\n너 정도의 전사가… 설마……",
+     "face": "LAY"
+    },
+    {
+     "name": "라이",
+     "text": "스크리밀! 눈을 떠 줘!\n부탁이야…… 부탁이니까…………",
+     "face": "LAY"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_SKRIMIR_47",
+   "group": "패배",
+   "title": "스크리밀 47",
+   "lines": [
+    {
+     "name": "스크리밀",
+     "text": "여신 아스타르테여……!\n……원래는… 당신이 만든 생명이다.\n자… 가져가라.",
+     "face": "SKRIMIR"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_SKRIMIR_7abcd",
+   "group": "패배",
+   "title": "스크리밀 7abcd",
+   "lines": [
+    {
+     "name": "스크리밀",
+     "text": "젠장!\n나는 쓰러지지 않는다……\n…무슨 일이 있어도 쓰러…지지…………",
+     "face": "SKRIMIR"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_SOANEVALCKE",
+   "group": "패배",
+   "title": "손바르케",
+   "lines": [
+    {
+     "name": "손바르케",
+     "text": "……나를 격파하다니… 훌륭하군.",
+     "face": "SOANEVALCKE"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_SOTHE",
+   "group": "패배",
+   "title": "소더",
+   "lines": [
+    {
+     "name": "소더",
+     "text": "윽……!?\n큭…………",
+     "face": "SOTHE"
+    },
+    {
+     "name": "미카야",
+     "text": "소더!?\n안 돼, 그럴 수가…… 소더!\n정신 차려!",
+     "face": "MICAIAH"
+    },
+    {
+     "name": "소더",
+     "text": "그런 얼굴 하지 않아도……\n죽을 생각은 없어……",
+     "face": "SOTHE"
+    },
+    {
+     "name": "미카야",
+     "text": "다행이다……",
+     "face": "MICAIAH"
+    },
+    {
+     "name": "미카야",
+     "text": "소더, 너는 쉬고 있어.\n그런 심한 상처로는\n싸울 수 없으니까……",
+     "face": "MICAIAH"
+    },
+    {
+     "name": "미카야",
+     "text": "더 이상 무리하지 않겠다고……\n나랑 약속해 줘.",
+     "face": "MICAIAH"
+    },
+    {
+     "name": "소더",
+     "text": "……알았어.",
+     "face": "SOTHE"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_SOTHE_47",
+   "group": "패배",
+   "title": "소더 47",
+   "lines": [
+    {
+     "name": "소더",
+     "text": "윽……!?\n큭…………",
+     "face": "SOTHE"
+    },
+    {
+     "name": "미카야",
+     "text": "소더!?",
+     "face": "MICAIAH"
+    },
+    {
+     "name": "미카야",
+     "text": "안 돼, 그럴 수가…… 소더!\n정신 차려!",
+     "face": "MICAIAH"
+    },
+    {
+     "name": "소더",
+     "text": "그런 얼굴 안 해도……\n죽을 생각은 없거든……",
+     "face": "SOTHE"
+    },
+    {
+     "name": "미카야",
+     "text": "다행이다……",
+     "face": "MICAIAH"
+    },
+    {
+     "name": "미카야",
+     "text": "소더, 너는 쉬고 있어.\n그렇게 심한 상처로는\n싸울 수 없잖아……",
+     "face": "MICAIAH"
+    },
+    {
+     "name": "미카야",
+     "text": "더 이상 무리하지 않겠다고……\n나랑 약속해 줘.",
+     "face": "MICAIAH"
+    },
+    {
+     "name": "소더",
+     "text": "……알았어.",
+     "face": "SOTHE"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_SOTHE_GAMEOVER",
+   "group": "패배",
+   "title": "소더 GAMEOVER",
+   "lines": [
+    {
+     "name": "소더",
+     "text": "미카야……\n…미안해……\n끝까지 지켜 주지 못해서……",
+     "face": "SOTHE"
+    },
+    {
+     "name": "미카야",
+     "text": "소더…!?\n무슨 말 하는 거야!",
+     "face": "MICAIAH"
+    },
+    {
+     "name": "미카야",
+     "text": "너는 죽지 않아… 내가\n죽게 하지 않을 테니까!",
+     "face": "MICAIAH"
+    },
+    {
+     "name": "소더",
+     "text": "치명상…이라는 것쯤은……\n알아…… 그러니까………\n그런 건… 무리야.",
+     "face": "SOTHE"
+    },
+    {
+     "name": "미카야",
+     "text": "부탁이야, 그런 말 하지 마.\n소더… 네가 없으면\n난 살아갈 수 없어……",
+     "face": "MICAIAH"
+    },
+    {
+     "name": "소더",
+     "text": "안 돼… 미카야는 살아 줘…\n내가… 지켜… 줄………………",
+     "face": "SOTHE"
+    },
+    {
+     "name": "미카야",
+     "text": "소더!? 소더!",
+     "face": "MICAIAH"
+    },
+    {
+     "name": "미카야",
+     "text": "싫어, 안 돼……\n안 돼………\n소더! 소더어어어어어!!!",
+     "face": "MICAIAH"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_STELLA",
+   "group": "패배",
+   "title": "스텔라",
+   "lines": [
+    {
+     "name": "스텔라",
+     "text": "후회하진 않아요……\n제가… 스스로……\n선택한 길이…니까…………",
+     "face": "STELLA"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_STELLA_0311",
+   "group": "패배",
+   "title": "스텔라 0311",
+   "lines": [
+    {
+     "name": "스텔라",
+     "text": "아직……\n꺾일 수는……",
+     "face": "STELLA"
+    },
+    {
+     "name": "엘린시아",
+     "text": "스텔라, 철수하세요!\n목숨을 낭비해서는 안 됩니다.",
+     "face": "ERINCIA"
+    },
+    {
+     "name": "스텔라",
+     "text": "죄송합니다……",
+     "face": "STELLA"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_Skr_0401",
+   "group": "패배",
+   "title": "스크리밀 0401",
+   "lines": [
+    {
+     "name": "스크리밀",
+     "text": "크윽……!\n허나, 이런 상처 따윈\n그 패배에 비하면……!",
+     "face": "SKRIMIR"
+    },
+    {
+     "name": "미카야",
+     "text": "스크리밀 장군님!\n물러나 주세요,\n목숨을 낭비하면 안 돼요……",
+     "face": "MICAIAH"
+    },
+    {
+     "name": "미카야",
+     "text": "당신이 죽으면\n슬퍼할 사람이 많을 테니까요!",
+     "face": "MICAIAH"
+    },
+    {
+     "name": "스크리밀",
+     "text": "으음……\n무녀의 말이니……\n따르도록 하지.",
+     "face": "SKRIMIR"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_TANIS",
+   "group": "패배",
+   "title": "타니스",
+   "lines": [
+    {
+     "name": "타니스",
+     "text": "큭…… 말도 안 돼……",
+     "face": "TANIS"
+    },
+    {
+     "name": "아이크",
+     "text": "타니스, 물러나!",
+     "face": "IKE"
+    },
+    {
+     "name": "아이크",
+     "text": "신사를 지키는 게\n네 역할이잖아.\n그걸 다할 때까지 죽지 마!",
+     "face": "IKE"
+    },
+    {
+     "name": "타니스",
+     "text": "미안하다… 아이크 장군.\n이 추태는, 반드시 만회하지……",
+     "face": "TANIS"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_TANIS_47",
+   "group": "패배",
+   "title": "타니스 47",
+   "lines": [
+    {
+     "name": "타니스",
+     "text": "죽음 따윈 두렵지 않다.\n단지 약함을…… 후회할 뿐……",
+     "face": "TANIS"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_TANIS_GAMEOVER",
+   "group": "패배",
+   "title": "타니스 GAMEOVER",
+   "lines": [
+    {
+     "name": "타니스",
+     "text": "자신의 힘을… 과신한 모양이군.\n……신사님… 부디 무운을…………",
+     "face": "TANIS"
+    },
+    {
+     "name": "시그룬",
+     "text": "……타니스…!\n안 돼요……\n당신은 죽으면 안 됩니다………",
+     "face": "SIGRUN"
+    },
+    {
+     "name": "시그룬",
+     "text": "타니스!!",
+     "face": "SIGRUN"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_TAURONEO",
+   "group": "패배",
+   "title": "타우로니오",
+   "lines": [
+    {
+     "name": "타우로니오",
+     "text": "역시…… 버겁군.\n간단하게 되진 않나……",
+     "face": "TAURONEO"
+    },
+    {
+     "name": "엘린시아",
+     "text": "타우로니오 장군님!\n부디 물러나 주세요.\n뒤는 우리가……",
+     "face": "ERINCIA"
+    },
+    {
+     "name": "타우로니오",
+     "text": "허……나……",
+     "face": "TAURONEO"
+    },
+    {
+     "name": "엘린시아",
+     "text": "살아 주세요.\n데인의 미래를 위해서.",
+     "face": "ERINCIA"
+    },
+    {
+     "name": "타우로니오",
+     "text": "……알았다. 미안하군……",
+     "face": "TAURONEO"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_TAURONEO_0315",
+   "group": "패배",
+   "title": "타우로니오 0315",
+   "lines": [
+    {
+     "name": "타우로니오",
+     "text": "역시…… 버겁군.\n간단하게 되진 않나……",
+     "face": "TAURONEO"
+    },
+    {
+     "name": "타우로니오",
+     "text": "이 상처로는……\n일단 후퇴하는 수밖에……",
+     "face": "TAURONEO"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_TAURONEO_47",
+   "group": "패배",
+   "title": "타우로니오 47",
+   "lines": [
+    {
+     "name": "타우로니오",
+     "text": "……아내여… 아들들이여……\n부디………\n원래…… 모습…으로………………",
+     "face": "TAURONEO"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_TAURONEO_GAMEOVER",
+   "group": "패배",
+   "title": "타우로니오 GAMEOVER",
+   "lines": [
+    {
+     "name": "타우로니오",
+     "text": "무념……\n데인의 부흥…은……",
+     "face": "TAURONEO"
+    },
+    {
+     "name": "타우로니오",
+     "text": "……아내여… 아들들이여……\n강하게…… 살거라………",
+     "face": "TAURONEO"
+    },
+    {
+     "name": "미카야",
+     "text": "……안 돼!\n당신까지 죽으면 안 돼요……\n운명의 실이 끊어져 버릴 텐데…",
+     "face": "MICAIAH"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_TAURONEO_GAMEOVER_2",
+   "group": "패배",
+   "title": "타우로니오 GAMEOVER 2",
+   "lines": [
+    {
+     "name": "타우로니오",
+     "text": "미카야 공……\n데인을… 펠레아스 왕자님을……\n…………………부탁한다.",
+     "face": "TAURONEO"
+    },
+    {
+     "name": "미카야",
+     "text": "타우로니오 장군님!\n……안 돼요!!",
+     "face": "MICAIAH"
+    },
+    {
+     "name": "미카야",
+     "text": "당신이 죽으면……\n운명의 실이 끊어져 버릴 텐데…",
+     "face": "MICAIAH"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_TAURONEO_GAMEOVER_3",
+   "group": "패배",
+   "title": "타우로니오 GAMEOVER 3",
+   "lines": [
+    {
+     "name": "타우로니오",
+     "text": "미카야 공……\n한심한 나를… 용서해 주게.\n데인을……… 부탁한다.",
+     "face": "TAURONEO"
+    },
+    {
+     "name": "미카야",
+     "text": "타우로니오 장군님!\n……안 돼요!!",
+     "face": "MICAIAH"
+    },
+    {
+     "name": "미카야",
+     "text": "당신이 죽으면……\n운명의 실이 끊어져 버릴 텐데…",
+     "face": "MICAIAH"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_TIAMAT",
+   "group": "패배",
+   "title": "티아마트",
+   "lines": [
+    {
+     "name": "티아마트",
+     "text": "큭……\n당했어……",
+     "face": "TIAMAT"
+    },
+    {
+     "name": "아이크",
+     "text": "티아마트!\n무리하지 말고 물러나 줘.",
+     "face": "IKE"
+    },
+    {
+     "name": "아이크",
+     "text": "네가 없는\n용병단은 의미가 없어.\n우린 네가 필요해.",
+     "face": "IKE"
+    },
+    {
+     "name": "티아마트",
+     "text": "그래, 알았어 아이크.",
+     "face": "TIAMAT"
+    },
+    {
+     "name": "티아마트",
+     "text": "……너는 이제\n훌륭하게 성장했구나.",
+     "face": "TIAMAT"
+    },
+    {
+     "name": "티아마트",
+     "text": "그레일 단장님… 보고 계세요?\n저게 당신의 아들이에요.",
+     "face": "TIAMAT"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_TIAMAT_47",
+   "group": "패배",
+   "title": "티아마트 47",
+   "lines": [
+    {
+     "name": "티아마트",
+     "text": "아이크…… 지금까지\n너를 지켜볼 수 있어서\n다행이야……",
+     "face": "TIAMAT"
+    },
+    {
+     "name": "티아마트",
+     "text": "이젠 내가 없어도……\n너는… 괜찮겠지……\n나는…… 안심하고……",
+     "face": "TIAMAT"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_TIBARN",
+   "group": "패배",
+   "title": "티반",
+   "lines": [
+    {
+     "name": "티반",
+     "text": "빌어먹을……!\n물러날 수밖에 없나!?\n…………미안하다!",
+     "face": "TIBARN"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_TIBARN_7abcd",
+   "group": "패배",
+   "title": "티반 7abcd",
+   "lines": [
+    {
+     "name": "티반",
+     "text": "빌어먹을……!\n물러날 수밖에 없나!?\n…………미안하다!",
+     "face": "TIBARN"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_TIBARN_7e",
+   "group": "패배",
+   "title": "티반 7e",
+   "lines": [
+    {
+     "name": "티반",
+     "text": "빌어먹을……!\n물러날 수밖에 없나!?\n…………미안하다!",
+     "face": "TIBARN"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_TIBARN_GAMEOVER",
+   "group": "패배",
+   "title": "티반 GAMEOVER",
+   "lines": [
+    {
+     "name": "티반",
+     "text": "뜻대로 살았다……\n후회는 없어.",
+     "face": "TIBARN"
+    },
+    {
+     "name": "아이크",
+     "text": "응왕이… 당하다니……\n믿기지 않아.",
+     "face": "IKE"
+    },
+    {
+     "name": "아이크",
+     "text": "이 싸움은……\n어떻게 되어 가는 거지?",
+     "face": "IKE"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_TOPUCK",
+   "group": "패배",
+   "title": "토팍",
+   "lines": [
+    {
+     "name": "토팍",
+     "text": "아, 아직이야!",
+     "face": "TOPUCK"
+    },
+    {
+     "name": "무와림",
+     "text": "도련님!",
+     "face": "MWARIM"
+    },
+    {
+     "name": "무와림",
+     "text": "물러나 주십시오.\n그 이상은 싸우실 수 없습니다.",
+     "face": "MWARIM"
+    },
+    {
+     "name": "토팍",
+     "text": "뭐야,\n이런 상처가 뭐 어떻……\n아야……",
+     "face": "TOPUCK"
+    },
+    {
+     "name": "무와림",
+     "text": "자, 이제 아셨죠.\n무리하지 마시고 바로 물러나십시오.",
+     "face": "MWARIM"
+    },
+    {
+     "name": "토팍",
+     "text": "아, 알았다고……\n젠장~!",
+     "face": "TOPUCK"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_TOPUCK_47",
+   "group": "패배",
+   "title": "토팍 47",
+   "lines": [
+    {
+     "name": "토팍",
+     "text": "제길… 움직여……\n아직이야…… 아직… 움직일 수 있어……",
+     "face": "TOPUCK"
+    },
+    {
+     "name": "토팍",
+     "text": "…무와림…… 어디……야…?\n나… 더는…… ………",
+     "face": "TOPUCK"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_ULYSSES",
+   "group": "패배",
+   "title": "율리시스",
+   "lines": [
+    {
+     "name": "율리시스",
+     "text": "……큭……!",
+     "face": "ULYSSES"
+    },
+    {
+     "name": "엘린시아",
+     "text": "율리시스…!",
+     "face": "ERINCIA"
+    },
+    {
+     "name": "율리시스",
+     "text": "안심하시길.\n아리따운 우리 여왕 폐하.",
+     "face": "ULYSSES"
+    },
+    {
+     "name": "율리시스",
+     "text": "이 율리시스를\n죽음에 이르게 하려면\n이런 상처로는 어림도 없습니다……",
+     "face": "ULYSSES"
+    },
+    {
+     "name": "율리시스",
+     "text": "허나, 저의 육체는\n소소한 휴식을 원하는 듯하니,\n잠시 용서를.",
+     "face": "ULYSSES"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_ULYSSES_47",
+   "group": "패배",
+   "title": "율리시스 47",
+   "lines": [
+    {
+     "name": "율리시스",
+     "text": "………이것이\n내 삶의…\n끝인가………",
+     "face": "ULYSSES"
+    },
+    {
+     "name": "율리시스",
+     "text": "대충…… 이러한……\n것…이었군……………",
+     "face": "ULYSSES"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_VIZE",
+   "group": "패배",
+   "title": "비제",
+   "lines": [
+    {
+     "name": "비제",
+     "text": "……결국… 꿈은……\n이룰 수 없는 채로……………",
+     "face": "VIZE"
+    },
+    {
+     "name": "비제",
+     "text": "…사막의… 모두는……\n부디……… 자…유를……………",
+     "face": "VIZE"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_VIZE_1",
+   "group": "패배",
+   "title": "비제 1",
+   "lines": [
+    {
+     "name": "비제",
+     "text": "큭… 이럴 리가……",
+     "face": "VIZE"
+    },
+    {
+     "name": "토팍",
+     "text": "비제! 이제 됐어!\n더 이상 무리하지 마!!",
+     "face": "TOPUCK"
+    },
+    {
+     "name": "비제",
+     "text": "죄송합니다… 두목님……\n……저…… 한발 앞서……\n그라느로 돌아가 있을게요………",
+     "face": "VIZE"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_VOLKE",
+   "group": "패배",
+   "title": "폴카",
+   "lines": [
+    {
+     "name": "폴카",
+     "text": "………………\n남이 보는 곳에서 죽는\n추태를 보일 순 없지……",
+     "face": "VOLKE"
+    },
+    {
+     "name": "폴카",
+     "text": "……미안하지만\n어울리는 건 여기까지다.",
+     "face": "VOLKE"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_VULCI",
+   "group": "패배",
+   "title": "우르키",
+   "lines": [
+    {
+     "name": "우르키",
+     "text": "……부상당했다……\n…이탈하지……\n……미안하다…………",
+     "face": "VULCI"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_VULCI_47",
+   "group": "패배",
+   "title": "우르키 47",
+   "lines": [
+    {
+     "name": "우르키",
+     "text": "………야나프… 티반……\n오랜… 인연이었습니…다………",
+     "face": "VULCI"
+    },
+    {
+     "name": "우르키",
+     "text": "만약…… 다시 태어난다면…\n다…시………………",
+     "face": "VULCI"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_WAYU",
+   "group": "패배",
+   "title": "와유",
+   "lines": [
+    {
+     "name": "와유",
+     "text": "……닿지… 않은 거구나……\n아직 더……\n수행을…… 해야겠네……",
+     "face": "WAYU"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_WUHALADA",
+   "group": "패배",
+   "title": "우하라다",
+   "lines": [
+    {
+     "name": "우하라다",
+     "text": "이런 세상 그대로라면……\n모두…… 웃지 않을 텐데……",
+     "face": "WUHALADA"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_WUHALADA_0311",
+   "group": "패배",
+   "title": "우하라다 0311",
+   "lines": [
+    {
+     "name": "우하라다",
+     "text": "아야야야야야……\n당해 버렸네~……\n여기선 일단 물러날게~",
+     "face": "WUHALADA"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_ZIHARK",
+   "group": "패배",
+   "title": "치하크",
+   "lines": [
+    {
+     "name": "치하크",
+     "text": "아무래도… 나는……\n여기까지인 것 같…군………\n……고맙다.",
+     "face": "ZIHARK"
+    },
+    {
+     "name": "치하크",
+     "text": "……지금… 거기로 갈게……\n………………",
+     "face": "ZIHARK"
+    }
+   ]
+  },
+  {
+   "id": "MDIE_ZIHARK_GAMEOVER",
+   "group": "패배",
+   "title": "치하크 GAMEOVER",
+   "lines": [
+    {
+     "name": "치하크",
+     "text": "여기까지인 것 같……군.\n……지금, 거기로 갈게……\n………………",
+     "face": "ZIHARK"
+    },
+    {
+     "name": "미카야",
+     "text": "……안 돼!\n당신이 죽으면 안 돼……\n운명의 실이 끊어져 버려…",
+     "face": "MICAIAH"
+    }
+   ]
+  }
+ ]
+}

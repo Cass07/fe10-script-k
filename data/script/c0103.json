@@ -1,0 +1,595 @@
+{
+ "id": "c0103",
+ "title": "제1부 2장 빼앗긴 것",
+ "scenes": [
+  {
+   "id": "MS_0103_OP_01",
+   "group": "도입",
+   "title": "OP_01",
+   "lines": [
+    {
+     "name": "노이스",
+     "text": "앞으로 반 시간만 더 걸으면 키스카 마을이다.\n식량을\n조달해 두고 싶지만……",
+     "face": "NOYCE"
+    },
+    {
+     "name": "소더",
+     "text": "벌써 군의 손이 미쳤겠지.\n당분간 사람이 사는 곳에는 접근할 수 없어.",
+     "face": "SOTHE"
+    },
+    {
+     "name": "에디",
+     "text": "아~아…\n오늘 밤도 노숙인가.",
+     "face": "EDDIE"
+    },
+    {
+     "name": "레오나르도",
+     "text": "불평 좀 하지 마.\n여자애인 미카야도\n참고 있는데.",
+     "face": "LEONARDO"
+    },
+    {
+     "name": "미카야",
+     "text": "나는 괜찮아.\n시내보다 숲속에 있는 게\n더 기분이 좋은걸.",
+     "face": "MICAIAH_B"
+    },
+    {
+     "name": "미카야",
+     "text": "그치, 윤느.",
+     "face": "MICAIAH_B"
+    },
+    {
+     "name": "에디",
+     "text": "의외로 야성적이네.\n미카야는.",
+     "face": "EDDIE"
+    },
+    {
+     "name": "레오나르도",
+     "text": "조금은 본받지 그래?",
+     "face": "LEONARDO"
+    }
+   ]
+  },
+  {
+   "id": "MS_0103_OP_01_02",
+   "group": "도입",
+   "title": "OP_01_02",
+   "lines": [
+    {
+     "name": "로라",
+     "text": "저기…",
+     "face": "LAURA"
+    },
+    {
+     "name": "로라",
+     "text": "혹시 여러분은\n마을로 향하고 계신 건가요?",
+     "face": "LAURA"
+    },
+    {
+     "name": "미카야",
+     "text": "당신은…?",
+     "face": "MICAIAH_B"
+    }
+   ]
+  },
+  {
+   "id": "MS_0103_OP_06",
+   "group": "도입",
+   "title": "OP_06",
+   "lines": [
+    {
+     "name": "미카야",
+     "text": "건물 안은 어때?",
+     "face": "L_MICAIAH_B"
+    },
+    {
+     "name": "소더",
+     "text": "안쪽에 큰 창고가 있어.\n보이는 범위에서는\n경비가 그렇게 많지 않은 것 같은데……",
+     "face": "L_SOTHE"
+    },
+    {
+     "name": "미카야",
+     "text": "희귀한 물건, 비싼 물건은\n모두 영주관에 모여――\n주둔군에게 관리되고 있다고 했지.",
+     "face": "L_MICAIAH_B"
+    },
+    {
+     "name": "소더",
+     "text": "약도 물론 예외가 아니야.",
+     "face": "L_SOTHE"
+    },
+    {
+     "name": "에디",
+     "text": "돈이 되는 걸 모아 두고\n베그니온으로 귀환할 때\n가져갈 셈이겠지. 빌어먹을 놈들.",
+     "face": "L_EDDIE"
+    },
+    {
+     "name": "레오나르도",
+     "text": "정말… 너무한걸.",
+     "face": "L_LEONARDO"
+    },
+    {
+     "name": "노이스",
+     "text": "그런 놈들을 막기 위해서\n【새벽단】이 있는 거잖아.",
+     "face": "L_NOYCE"
+    },
+    {
+     "name": "로라",
+     "text": "저기… 정말로 괜찮으신 건가요?",
+     "face": "L_LAURA"
+    },
+    {
+     "name": "미카야",
+     "text": "위험한 건 알고 있어.",
+     "face": "L_MICAIAH_B"
+    },
+    {
+     "name": "소더",
+     "text": "하지만 병든 사제님을 위해서\n어떻게든 약을 구해야 하는 거잖아?",
+     "face": "L_SOTHE"
+    },
+    {
+     "name": "로라",
+     "text": "가, 감사합니다!\n잘 부탁드릴게요!!",
+     "face": "L_LAURA"
+    }
+   ]
+  },
+  {
+   "id": "MS_0103_EV_01",
+   "group": "이벤트",
+   "title": "EV_01",
+   "lines": [
+    {
+     "name": "자이탄",
+     "text": "……침입자라고!?\n우리 주둔군이 있는 것을 알고도 말이냐?\n우릴 얕보다니!",
+     "face": "ZAITAN"
+    },
+    {
+     "name": "자이탄",
+     "text": "알겠나, 한 명도\n놓치지 마라!",
+     "face": "ZAITAN"
+    }
+   ]
+  },
+  {
+   "id": "MS_0103_EV_02",
+   "group": "이벤트",
+   "title": "EV_02",
+   "lines": [
+    {
+     "name": "소더",
+     "text": "자 그럼, 이걸로 열쇠는 됐고.\n문제는 이제 시스터를 어떻게\n여기까지 데리고 오냐인데…",
+     "face": "SOTHE"
+    }
+   ]
+  },
+  {
+   "id": "MS_0103_EV_03",
+   "group": "이벤트",
+   "title": "EV_03",
+   "lines": [
+    {
+     "name": "제국병",
+     "text": "네, 네놈!\n어느새 여기까지!?",
+     "face": "BEGNION1"
+    },
+    {
+     "name": "소더",
+     "text": "우리들은 【새벽단】…",
+     "face": "SOTHE"
+    },
+    {
+     "name": "소더",
+     "text": "모든 데인 백성을 대신하여\n너희가 부당하게 빼앗은 것들을\n되찾으러 왔다.",
+     "face": "SOTHE"
+    }
+   ]
+  },
+  {
+   "id": "MS_0103_EV_04",
+   "group": "이벤트",
+   "title": "EV_04",
+   "lines": [
+    {
+     "name": "제국병",
+     "text": "영주관에 괴한들이 나타났습니다!",
+     "face": "L_BEGNION1"
+    },
+    {
+     "name": "제국병",
+     "text": "뭐라고!?\n어떤 자들이지!?",
+     "face": "L_BEGNION3"
+    },
+    {
+     "name": "제국병",
+     "text": "젊은 남자 여러 명과…\n여자도 있다고 합니다.",
+     "face": "L_BEGNION1"
+    },
+    {
+     "name": "제국병",
+     "text": "여자…?\n설마……!",
+     "face": "L_BEGNION3"
+    },
+    {
+     "name": "젤드",
+     "text": "이봐, 그 여자의 머리카락…\n무슨 색이었는지 봤나?",
+     "face": "L_JELD"
+    },
+    {
+     "name": "제국병",
+     "text": "넵!\n둘 중 한쪽은\n희귀한 은색이었다고 합니다.",
+     "face": "L_BEGNION1"
+    },
+    {
+     "name": "제국병",
+     "text": "그럼, 【은발의 소녀】인가……\n알았다.",
+     "face": "L_BEGNION3"
+    },
+    {
+     "name": "제국병",
+     "text": "그렇다면 여기 있는 병사들도\n데리고 가도록.\n놈들을 놓쳐서는 안 된다!",
+     "face": "L_BEGNION3"
+    },
+    {
+     "name": "제국병",
+     "text": "넵!",
+     "face": "L_BEGNION1"
+    },
+    {
+     "name": "젤드",
+     "text": "이봐, 하나만 더.",
+     "face": "L_JELD"
+    },
+    {
+     "name": "젤드",
+     "text": "여자는 반드시 생포해라.\n알겠나?",
+     "face": "L_JELD"
+    },
+    {
+     "name": "제국병",
+     "text": "아… 넵!!",
+     "face": "L_BEGNION1"
+    }
+   ]
+  },
+  {
+   "id": "MS_0103_BT",
+   "group": "전투",
+   "title": "BT",
+   "lines": [
+    {
+     "name": "자이탄",
+     "text": "거기서 움직이지 마라, 이 도둑놈들!\n이 창으로 단번에 꿰뚫어 주마!",
+     "face": "ZAITAN"
+    }
+   ]
+  },
+  {
+   "id": "MS_0103_BT_Lau",
+   "group": "전투",
+   "title": "BT_Lau",
+   "lines": [
+    {
+     "name": "자이탄",
+     "text": "이건… 뭐냐.\n어째서 이런 자가 서성이고 있지?",
+     "face": "ZAITAN"
+    },
+    {
+     "name": "로라",
+     "text": "……당신들은\n여신님의 마음에 거스르고 있습니다.\n회개해 주세요.",
+     "face": "LAURA"
+    },
+    {
+     "name": "자이탄",
+     "text": "이 내게 설교를 하다니…\n분수도 모르는 계집 같으니라고!\n내 창의 녹으로 만들어 주마.",
+     "face": "ZAITAN"
+    }
+   ]
+  },
+  {
+   "id": "MS_0103_BT_MICAIAH",
+   "group": "전투",
+   "title": "BT_MICAIAH",
+   "lines": [
+    {
+     "name": "자이탄",
+     "text": "은발의 여자!\n너는 생포하라는\n명령을 받았다.",
+     "face": "ZAITAN"
+    },
+    {
+     "name": "미카야",
+     "text": "…!",
+     "face": "MICAIAH"
+    },
+    {
+     "name": "자이탄",
+     "text": "하지만 저항한다면……\n팔 한두 곳 정도는\n부러뜨려도 되겠지!",
+     "face": "ZAITAN"
+    }
+   ]
+  },
+  {
+   "id": "MS_0103_DIE",
+   "group": "패배",
+   "title": "DIE",
+   "lines": [
+    {
+     "name": "자이탄",
+     "text": "…이 수로는……\n버틸 수 없다………\n증원… 증…원을……",
+     "face": "ZAITAN"
+    }
+   ]
+  },
+  {
+   "id": "MS_0103_DIE_LAURA",
+   "group": "패배",
+   "title": "DIE_LAURA",
+   "lines": [
+    {
+     "name": "로라",
+     "text": "여신님……\n부디… 사제님…을………",
+     "face": "LAURA"
+    }
+   ]
+  },
+  {
+   "id": "MS_0103_DIE_MICAIAH",
+   "group": "패배",
+   "title": "DIE_MICAIAH",
+   "lines": [
+    {
+     "name": "미카야",
+     "text": "…아아……\n더는… 몸에……\n…힘이… 소…더……",
+     "face": "MICAIAH"
+    },
+    {
+     "name": "노이스",
+     "text": "기다려, 미카야…!\n제길… 어떻게 된 거야.\n어째서 이런 일이……!",
+     "face": "NOYCE"
+    }
+   ]
+  },
+  {
+   "id": "MS_0103_ED_00",
+   "group": "엔딩",
+   "title": "ED_00",
+   "lines": [
+    {
+     "name": "로라",
+     "text": "아… 다행이다!\n드디어 창고에 도착했어요!",
+     "face": "LAURA"
+    },
+    {
+     "name": "미카야",
+     "text": "필요한 약은……\n아마도 왼쪽 선반에 있을 거야.",
+     "face": "MICAIAH"
+    },
+    {
+     "name": "로라",
+     "text": "어… 아, 네!\n금방 가지고 올게요.",
+     "face": "LAURA"
+    },
+    {
+     "name": "미카야",
+     "text": "서둘러!",
+     "face": "MICAIAH"
+    }
+   ]
+  },
+  {
+   "id": "MS_0103_ED_02",
+   "group": "엔딩",
+   "title": "ED_02",
+   "lines": [
+    {
+     "name": "에디",
+     "text": "요즘 들어서 계속\n도망만 다니는 거 아냐?\n우리……",
+     "face": "L_EDDIE"
+    },
+    {
+     "name": "레오나르도",
+     "text": "……도망다니는 동안에\n아직 무사하다고 좋아하지는 못할 망정…",
+     "face": "L_LEONARDO"
+    },
+    {
+     "name": "소더",
+     "text": "다들 여기 있었구나?",
+     "face": "L_SOTHE"
+    },
+    {
+     "name": "미카야",
+     "text": "로라가 없어!",
+     "face": "L_MICAIAH_B"
+    },
+    {
+     "name": "미카야",
+     "text": "방금 전까지\n같이 있었는데……",
+     "face": "L_MICAIAH_B"
+    },
+    {
+     "name": "노이스",
+     "text": "뭐라고!?",
+     "face": "L_NOYCE"
+    },
+    {
+     "name": "소더",
+     "text": "나눠져서 찾자.",
+     "face": "L_SOTHE"
+    },
+    {
+     "name": "소더",
+     "text": "미카야는\n나하고 같이 가.",
+     "face": "L_SOTHE"
+    },
+    {
+     "name": "미카야",
+     "text": "…숲은 넓어.\n따로따로 찾자.",
+     "face": "L_MICAIAH_B"
+    },
+    {
+     "name": "소더",
+     "text": "하지만…",
+     "face": "L_SOTHE"
+    },
+    {
+     "name": "노이스",
+     "text": "하핫, 차였구만?",
+     "face": "L_NOYCE"
+    },
+    {
+     "name": "노이스",
+     "text": "집합 장소는 쿠누 숲 주변으로 할까.\n그곳이라면 이 주변 사람 말고는\n장소를 알 수 없을 거다.",
+     "face": "L_NOYCE"
+    },
+    {
+     "name": "미카야",
+     "text": "그럼 3시간 후에 쿠누 숲에서 보자.",
+     "face": "L_MICAIAH_B"
+    }
+   ]
+  },
+  {
+   "id": "MS_0103_ED_03",
+   "group": "엔딩",
+   "title": "ED_03",
+   "lines": [
+    {
+     "name": "미카야",
+     "text": "!!",
+     "face": "MICAIAH_B"
+    },
+    {
+     "name": "???",
+     "text": "호오, 눈치챘나.",
+     "face": "DUMMY1"
+    },
+    {
+     "name": "미카야",
+     "text": "…………",
+     "face": "MICAIAH_B"
+    }
+   ]
+  },
+  {
+   "id": "MS_0103_ED_03_02",
+   "group": "엔딩",
+   "title": "ED_03_02",
+   "lines": [
+    {
+     "name": "미카야",
+     "text": "……시스터는 어디 있어?",
+     "face": "L_MICAIAH_B"
+    },
+    {
+     "name": "젤드",
+     "text": "모르는 게 없으시다는 건가.\n소문대로 눈치가 빠른 아가씨군.",
+     "face": "L_JELD"
+    },
+    {
+     "name": "젤드",
+     "text": "일부러 혼자가 된 것도…\n다른 동료들이 도망칠\n시간을 벌기 위해서겠지?",
+     "face": "L_JELD"
+    },
+    {
+     "name": "젤드",
+     "text": "일망타진의 즐거움을\n맛보려고 했는데…… 정말이지\n건방진 짓을 하는군.",
+     "face": "L_JELD"
+    },
+    {
+     "name": "미카야",
+     "text": "……대답해.\n시스터는…",
+     "face": "L_MICAIAH_B"
+    },
+    {
+     "name": "젤드",
+     "text": "훗, 여기 있다.",
+     "face": "L_JELD"
+    },
+    {
+     "name": "로라",
+     "text": "미카야씨… 윽!!",
+     "face": "L_LAURA"
+    },
+    {
+     "name": "미카야",
+     "text": "놔 줘.\n그녀는 우리들의 동료가 아니야…",
+     "face": "L_MICAIAH_B"
+    },
+    {
+     "name": "젤드",
+     "text": "그렇게는 안 되지.\n중요한 인질이니까, 너처럼.",
+     "face": "L_JELD"
+    },
+    {
+     "name": "미카야",
+     "text": "!!",
+     "face": "L_MICAIAH_B"
+    },
+    {
+     "name": "젤드",
+     "text": "그래그래.\n그렇게 얌전히 있어야지.\n목숨이 아깝지 않다면 말이야.",
+     "face": "L_JELD"
+    },
+    {
+     "name": "젤드",
+     "text": "…윽!",
+     "face": "L_JELD"
+    },
+    {
+     "name": "미카야",
+     "text": "안 돼!\n도망쳐, 윤느!!",
+     "face": "L_MICAIAH"
+    },
+    {
+     "name": "젤드",
+     "text": "뭐야, 이 새는!?",
+     "face": "L_JELD"
+    },
+    {
+     "name": "젤드",
+     "text": "이게! 저리 꺼져!!\n죽여 버린다!!",
+     "face": "L_JELD"
+    },
+    {
+     "name": "젤드",
+     "text": "칫, 꺼림칙하군.",
+     "face": "L_JELD"
+    },
+    {
+     "name": "젤드",
+     "text": "됐다 됐어!\n얼른 성으로 돌아가자고.",
+     "face": "L_JELD"
+    },
+    {
+     "name": "알더",
+     "text": "괜찮은 겁니까?\n다른 동료들이 아직……",
+     "face": "L_ALDER"
+    },
+    {
+     "name": "젤드",
+     "text": "소녀만 붙잡아 두면\n동료가 있는 곳은 언제든지 알 수 있다.",
+     "face": "L_JELD"
+    },
+    {
+     "name": "알더",
+     "text": "그렇군요.\n확실히 이 이상으로 수고를 들일\n필요는 없겠죠.",
+     "face": "L_ALDER"
+    },
+    {
+     "name": "알더",
+     "text": "전원 철수!",
+     "face": "L_ALDER"
+    },
+    {
+     "name": "젤드",
+     "text": "자, 가자고.",
+     "face": "L_JELD"
+    },
+    {
+     "name": "미카야",
+     "text": "…………",
+     "face": "L_MICAIAH"
+    }
+   ]
+  }
+ ]
+}

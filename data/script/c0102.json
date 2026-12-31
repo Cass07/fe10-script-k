@@ -1,0 +1,954 @@
+{
+ "id": "c0102",
+ "title": "제1부 1장 기적의 소녀",
+ "scenes": [
+  {
+   "id": "MS_0102_OP_01",
+   "group": "도입",
+   "title": "OP_01",
+   "lines": [
+    {
+     "name": "미카야",
+     "text": "……어제 일,\n소더네한테 뭐라고 말하면 좋을까.",
+     "face": "L_MICAIAH_B"
+    },
+    {
+     "name": "레오나르도",
+     "text": "베그니온 주둔병들에게\n모습을 보인 게 안 좋았어……",
+     "face": "L_LEONARDO"
+    },
+    {
+     "name": "에디",
+     "text": "정말이지…\n우리가 사는 나라인데 왜\n숨어 살아야 하는 거야?",
+     "face": "L_EDDIE"
+    },
+    {
+     "name": "레오나르도",
+     "text": "…3년 전의 전쟁에서 졌으니까.\n그 외에 이유는 없어.",
+     "face": "L_LEONARDO"
+    },
+    {
+     "name": "에디",
+     "text": "우리 나라가 싸워서 진 건\n크리미아잖아!\n베그니온이 아니라고?",
+     "face": "L_EDDIE"
+    },
+    {
+     "name": "레오나르도",
+     "text": "그 크리미아가\n데인의 지배권을 포기했으니까…\n어쩔 수 없잖아.",
+     "face": "L_LEONARDO"
+    },
+    {
+     "name": "미카야",
+     "text": "크리미아는…… 어째서\n그런 짓을 한 걸까?",
+     "face": "L_MICAIAH_B"
+    },
+    {
+     "name": "???",
+     "text": "…싸움에서 이기긴 했지만,",
+     "face": "L_DUMMY1"
+    },
+    {
+     "name": "???",
+     "text": "크리미아군도\n한 나라를 지배할 정도의\n여유가 있지는 않았어.",
+     "face": "L_DUMMY1"
+    },
+    {
+     "name": "미카야",
+     "text": "소더…! 노이스도.\n어서 와,\n꽤 늦었네?",
+     "face": "L_MICAIAH_B"
+    },
+    {
+     "name": "소더",
+     "text": "슬슬 우리 단이\n유명해지기 시작해서 그런지……\n주둔군의 경계가 삼엄해서 시간이 걸렸어.",
+     "face": "L_SOTHE"
+    },
+    {
+     "name": "노이스",
+     "text": "여기도 위험할지 모른다.\n나가기 전보다\n경비의 수가 배로 늘었어.",
+     "face": "L_NOYCE"
+    },
+    {
+     "name": "레오나르도",
+     "text": "아, 그건…",
+     "face": "L_LEONARDO"
+    },
+    {
+     "name": "노이스",
+     "text": "뭐야?\n또 무슨 실수를 저지른 건\n아니겠지, 꼬마들?",
+     "face": "L_NOYCE"
+    },
+    {
+     "name": "에디",
+     "text": "어린애 취급하지 마!\n우리들도\n이제 제대로 한 사람 몫을 한다고.",
+     "face": "L_EDDIE"
+    },
+    {
+     "name": "에디",
+     "text": "세 명만으로 불량배들의 손에서\n거리의 사람들을 지켰으니까.",
+     "face": "L_EDDIE"
+    },
+    {
+     "name": "소더",
+     "text": "불량배라니… 어떻게 된 거야?",
+     "face": "L_SOTHE"
+    },
+    {
+     "name": "레오나르도",
+     "text": "어제 일 말인데……",
+     "face": "L_LEONARDO"
+    },
+    {
+     "name": "노이스",
+     "text": "……그렇군.\n우리들이 부재중인 사이에\n그런 일이 있었던 건가.",
+     "face": "L_NOYCE"
+    },
+    {
+     "name": "노이스",
+     "text": "…참으로\n대단한 일을 했어.",
+     "face": "L_NOYCE"
+    },
+    {
+     "name": "에디",
+     "text": "뭐 그럴 것까진 없어.\n우리들도\n【새벽단】의 일원이니까.",
+     "face": "L_EDDIE"
+    },
+    {
+     "name": "레오나르도",
+     "text": "바보…\n칭찬한 게 아니야.",
+     "face": "L_LEONARDO"
+    },
+    {
+     "name": "에디",
+     "text": "응?",
+     "face": "L_EDDIE"
+    },
+    {
+     "name": "미카야",
+     "text": "베그니온 주둔병에게\n우리들의 존재가 알려졌으니까…\n미안해. 경솔했어.",
+     "face": "L_MICAIAH_B"
+    },
+    {
+     "name": "노이스",
+     "text": "…지나간 일은 어쩔 수 없지.",
+     "face": "L_NOYCE"
+    },
+    {
+     "name": "소더",
+     "text": "여기도 이제 안전하다곤 할 수 없어.\n짐을 싸자.",
+     "face": "L_SOTHE"
+    },
+    {
+     "name": "노이스",
+     "text": "아니 잠깐, 지금 당장?\n막 돌아온 참이라 밥도 제대로…",
+     "face": "L_NOYCE"
+    },
+    {
+     "name": "미카야",
+     "text": "………소더가 말한 대로야.\n빨리 떠날 준비를 하는 게 좋아.",
+     "face": "L_MICAIAH_B"
+    },
+    {
+     "name": "노이스",
+     "text": "알았다.\n죽어서 영원히 쉬는 건\n멋이 안 나니까.",
+     "face": "L_NOYCE"
+    }
+   ]
+  },
+  {
+   "id": "MS_0102_OP_02",
+   "group": "도입",
+   "title": "OP_02",
+   "lines": [
+    {
+     "name": "노이스",
+     "text": "큰일이군, 이 골목에도 있었나.",
+     "face": "NOYCE"
+    },
+    {
+     "name": "에디",
+     "text": "이쪽도 안 되겠어.\n주둔병들이 깔려 있어서\n고양이 한 마리 다닐 틈도 없다고.",
+     "face": "EDDIE"
+    },
+    {
+     "name": "노이스",
+     "text": "…그렇다면 이곳의 경비는\n아직 허술하겠지.\n자, 어떻게 할까.",
+     "face": "NOYCE"
+    },
+    {
+     "name": "노이스",
+     "text": "응전하면서 돌파하는 방법도 있지만……",
+     "face": "NOYCE"
+    },
+    {
+     "name": "레오나르도",
+     "text": "다른 방향을 알아보러 간\n소더를 기다리는 게 좋지 않아?",
+     "face": "LEONARDO"
+    },
+    {
+     "name": "미카야",
+     "text": "안 돼…!\n뒤에서도 병사가 쫓아오고 있어.",
+     "face": "MICAIAH"
+    },
+    {
+     "name": "미카야",
+     "text": "서두르지 않으면 협공을 당해서\n도망갈 수 없게 될 거야……",
+     "face": "MICAIAH"
+    },
+    {
+     "name": "노이스",
+     "text": "수단을 가릴 여유는 없다…는\n건가.",
+     "face": "NOYCE"
+    }
+   ]
+  },
+  {
+   "id": "MS_0102_OP_02_02",
+   "group": "도입",
+   "title": "OP_02_02",
+   "lines": [
+    {
+     "name": "노이스",
+     "text": "내가 앞장서서 퇴로를 확보하겠다.\n미카야, 레오나르도!\n후방 지원을 부탁한다!",
+     "face": "NOYCE"
+    },
+    {
+     "name": "미카야",
+     "text": "알았어.",
+     "face": "MICAIAH"
+    },
+    {
+     "name": "레오나르도",
+     "text": "…맡겨 줘.",
+     "face": "LEONARDO"
+    },
+    {
+     "name": "노이스",
+     "text": "에디, 너는\n맨 뒤를 맡아라.",
+     "face": "NOYCE"
+    },
+    {
+     "name": "노이스",
+     "text": "무리하게 달려들지 말고\n적의 공격을 방어하는 데 집중하는 거다.\n알겠지?",
+     "face": "NOYCE"
+    },
+    {
+     "name": "에디",
+     "text": "알았어!",
+     "face": "EDDIE"
+    },
+    {
+     "name": "노이스",
+     "text": "좋아, 전투 개시다!",
+     "face": "NOYCE"
+    }
+   ]
+  },
+  {
+   "id": "MS_0102_OP_ESCAPE_POINT",
+   "group": "도입",
+   "title": "OP_ESCAPE_POINT",
+   "lines": [
+    {
+     "name": "노이스",
+     "text": "교회 옆 계단 너머는\n시장으로 이어져 있지…\n저곳을 강행 돌파할 거다.",
+     "face": "NOYCE"
+    }
+   ]
+  },
+  {
+   "id": "MS_0102_EV_01",
+   "group": "이벤트",
+   "title": "EV_01",
+   "lines": [
+    {
+     "name": "용병",
+     "text": "이사이야 대장님!\n【새벽단】으로 추정되는 무리가\n모습을 드러냈습니다!!",
+     "face": "FIGHTER"
+    },
+    {
+     "name": "이사이야",
+     "text": "그런가, 역시…\n내 예상대로였군.",
+     "face": "ISAIYA"
+    },
+    {
+     "name": "용병",
+     "text": "경비를 허술하게 해 두면,\n반드시 여기를 선택해서 온다……\n정말 말하신 대로입니다.",
+     "face": "FIGHTER"
+    },
+    {
+     "name": "이사이야",
+     "text": "여기서 확실하게 처리해서\n제국 놈들에게 우리들의\n실력을 잘 보여 놔야지.",
+     "face": "ISAIYA"
+    },
+    {
+     "name": "이사이야",
+     "text": "…절대로 놓치지 마라!",
+     "face": "ISAIYA"
+    },
+    {
+     "name": "용병",
+     "text": "알고 있습니다!",
+     "face": "FIGHTER"
+    }
+   ]
+  },
+  {
+   "id": "MS_0102_VIL_01",
+   "group": "민가",
+   "title": "VIL_01",
+   "lines": [
+    {
+     "name": "할머니",
+     "text": "너희들…… 혹시……",
+     "face": "L_GRANDMA"
+    },
+    {
+     "name": "할머니",
+     "text": "아아…… 아무 말 안 해도 된단다.\n이걸 들고 빨리 도망가렴.\n우리는 걱정할 필요 없어.",
+     "face": "L_GRANDMA"
+    },
+    {
+     "name": "할머니",
+     "text": "너희들이 데인의 가난한 사람들을\n도와준 걸……\n나는 절대로 잊지 않으마.",
+     "face": "L_GRANDMA"
+    }
+   ]
+  },
+  {
+   "id": "MS_0102_VIL_02",
+   "group": "민가",
+   "title": "VIL_02",
+   "lines": [
+    {
+     "name": "아저씨",
+     "text": "이곳의 사제님은……\n주둔군에게 붙잡혀 수용소로 보내졌어.\n놈들은 우리 나라를 제멋대로 하고 있지.",
+     "face": "L_MISTER1"
+    },
+    {
+     "name": "아저씨",
+     "text": "하지만 전쟁에서 진 우리가 뭘 할 수 있을까?\n베그니온을 거역할 순 없어.\n잠자코 말하는 대로 따를 수밖에 없다고……",
+     "face": "L_MISTER1"
+    },
+    {
+     "name": "아저씨",
+     "text": "이 도끼…… 너희한테 줄게.\n나는 너처럼 될 수 없어.\n용기가 없으니까……",
+     "face": "L_MISTER1"
+    }
+   ]
+  },
+  {
+   "id": "MS_0102_BT",
+   "group": "전투",
+   "title": "BT",
+   "lines": [
+    {
+     "name": "이사이야",
+     "text": "재빠른 쥐새끼 놈들……\n언제까지 도망다닐 셈이냐?",
+     "face": "ISAIYA"
+    }
+   ]
+  },
+  {
+   "id": "MS_0102_BT_MICAIAH",
+   "group": "전투",
+   "title": "BT_MICAIAH",
+   "lines": [
+    {
+     "name": "미카야",
+     "text": "거기서 비켜 줘!",
+     "face": "MICAIAH"
+    },
+    {
+     "name": "이사이야",
+     "text": "네가 수배서의 계집이냐?\n주둔군의 추적을 전부\n따돌렸다고 했었지……",
+     "face": "ISAIYA"
+    },
+    {
+     "name": "이사이야",
+     "text": "하지만 그것도 여기서 끝이다.",
+     "face": "ISAIYA"
+    }
+   ]
+  },
+  {
+   "id": "MS_0102_DIE",
+   "group": "패배",
+   "title": "DIE",
+   "lines": [
+    {
+     "name": "이사이야",
+     "text": "이건… 말도 안 돼……\n이렇게나 쉽게………",
+     "face": "ISAIYA"
+    }
+   ]
+  },
+  {
+   "id": "MS_0102_DIE_MICAIAH",
+   "group": "패배",
+   "title": "DIE_MICAIAH",
+   "lines": [
+    {
+     "name": "미카야",
+     "text": "미안해……\n……나… 더는……\n…소…더…………",
+     "face": "MICAIAH"
+    },
+    {
+     "name": "레오나르도",
+     "text": "미카야……!?\n안 돼, 이런 곳에서 죽다니…!\n제발 눈을 떠 줘…… 미카야…!!",
+     "face": "LEONARDO"
+    }
+   ]
+  },
+  {
+   "id": "MS_0102_ED_01",
+   "group": "엔딩",
+   "title": "ED_01",
+   "lines": [
+    {
+     "name": "소더",
+     "text": "어이, 이쪽이야!",
+     "face": "SOTHE"
+    }
+   ]
+  },
+  {
+   "id": "MS_0102_ED_01_02",
+   "group": "엔딩",
+   "title": "ED_01_02",
+   "lines": [
+    {
+     "name": "제국 장교",
+     "text": "찾았다, 여기 있다!",
+     "face": "BEGNION2"
+    }
+   ]
+  },
+  {
+   "id": "MS_0102_ED_05",
+   "group": "엔딩",
+   "title": "ED_05",
+   "lines": [
+    {
+     "name": "할머니",
+     "text": "아아, 이렇게 끔찍한 짓을……",
+     "face": "GRANDMA"
+    },
+    {
+     "name": "할아버지",
+     "text": "누군가, 누군가 치료를……!",
+     "face": "GRANDPA"
+    },
+    {
+     "name": "아주머니",
+     "text": "빨리!\n아이가 죽어 버릴 거야……!",
+     "face": "LADY2"
+    }
+   ]
+  },
+  {
+   "id": "MS_0102_ED_06_02",
+   "group": "엔딩",
+   "title": "ED_06_02",
+   "lines": [
+    {
+     "name": "제국 장교",
+     "text": "알겠지!\n우리를 방해하면 이렇게 된다.\n잘 기억해 둬!",
+     "face": "BEGNION2"
+    }
+   ]
+  },
+  {
+   "id": "MS_0102_ED_06_03",
+   "group": "엔딩",
+   "title": "ED_06_03",
+   "lines": [
+    {
+     "name": "아저씨",
+     "text": "……",
+     "face": "MISTER1"
+    },
+    {
+     "name": "제국 장교",
+     "text": "뭐, 뭐냐 그 눈은!?\n원망할 거면 【새벽단】을 원망하라고!\n놈들이 도망친 탓에 이 꼬맹이는……",
+     "face": "BEGNION2"
+    },
+    {
+     "name": "제국 장교",
+     "text": "!",
+     "face": "BEGNION2"
+    }
+   ]
+  },
+  {
+   "id": "MS_0102_ED_09",
+   "group": "엔딩",
+   "title": "ED_09",
+   "lines": [
+    {
+     "name": "제국 장교",
+     "text": "수, 수배서의 계집이 돌아왔다!\n증원을 요청해!\n포위해서 일망타진을……",
+     "face": "BEGNION2"
+    }
+   ]
+  },
+  {
+   "id": "MS_0102_ED_10",
+   "group": "엔딩",
+   "title": "ED_10",
+   "lines": [
+    {
+     "name": "제국 장교",
+     "text": "뭐야……!?",
+     "face": "BEGNION2"
+    }
+   ]
+  },
+  {
+   "id": "MS_0102_ED_11",
+   "group": "엔딩",
+   "title": "ED_11",
+   "lines": [
+    {
+     "name": "제국 장교",
+     "text": "이, 이건……!",
+     "face": "BEGNION2"
+    }
+   ]
+  },
+  {
+   "id": "MS_0102_ED_11_02",
+   "group": "엔딩",
+   "title": "ED_11_02",
+   "lines": [
+    {
+     "name": "할아버지",
+     "text": "기적이다……",
+     "face": "GRANDPA"
+    },
+    {
+     "name": "아저씨",
+     "text": "기적이 일어났어……",
+     "face": "MISTER1"
+    },
+    {
+     "name": "할머니",
+     "text": "아아, 여신님……",
+     "face": "GRANDMA"
+    }
+   ]
+  },
+  {
+   "id": "MS_0102_ED_11_03",
+   "group": "엔딩",
+   "title": "ED_11_03",
+   "lines": [
+    {
+     "name": "아저씨",
+     "text": "저게 【치유의 손】……",
+     "face": "MISTER1"
+    },
+    {
+     "name": "할아버지",
+     "text": "저 아이가 【은발의 소녀】……",
+     "face": "GRANDPA"
+    }
+   ]
+  },
+  {
+   "id": "MS_0102_ED_13",
+   "group": "엔딩",
+   "title": "ED_13",
+   "lines": [
+    {
+     "name": "제국 장교",
+     "text": "거, 거기 서!\n쫓아라, 놓치지 마!",
+     "face": "BEGNION2"
+    }
+   ]
+  },
+  {
+   "id": "MS_0102_ED_14",
+   "group": "엔딩",
+   "title": "ED_14",
+   "lines": [
+    {
+     "name": "제국 장교",
+     "text": "뭐, 뭐냐 네놈들!\n무슨 속셈이냐!?",
+     "face": "BEGNION2"
+    },
+    {
+     "name": "아저씨",
+     "text": "……",
+     "face": "MISTER1"
+    }
+   ]
+  },
+  {
+   "id": "MS_0102_ED_14_02",
+   "group": "엔딩",
+   "title": "ED_14_02",
+   "lines": [
+    {
+     "name": "제국 장교",
+     "text": "기, 길을 열어!\n빨리 여는 거다!",
+     "face": "BEGNION2"
+    }
+   ]
+  },
+  {
+   "id": "MS_0102_ED_15",
+   "group": "엔딩",
+   "title": "ED_15",
+   "lines": [
+    {
+     "name": "젤드",
+     "text": "이봐, 네놈들 뭘 가만히 서 있는 거지?\n서둘러 놈들을 쫓지 않고?",
+     "face": "JELD"
+    }
+   ]
+  },
+  {
+   "id": "MS_0102_ED_15_02",
+   "group": "엔딩",
+   "title": "ED_15_02",
+   "lines": [
+    {
+     "name": "제국 장교",
+     "text": "네! 그렇지만…\n앞길을 가로막는 자들이 있어서…",
+     "face": "BEGNION2"
+    }
+   ]
+  },
+  {
+   "id": "MS_0102_ED_16",
+   "group": "엔딩",
+   "title": "ED_16",
+   "lines": [
+    {
+     "name": "젤드",
+     "text": "호오?",
+     "face": "JELD"
+    }
+   ]
+  },
+  {
+   "id": "MS_0102_ED_17",
+   "group": "엔딩",
+   "title": "ED_17",
+   "lines": [
+    {
+     "name": "젤드",
+     "text": "잘 알아 두도록.\n너희들은 고작 말단이긴 하지만\n계속 제국 군인이고 싶다면…",
+     "face": "JELD"
+    },
+    {
+     "name": "젤드",
+     "text": "상관의 명령은 모두\n「신속」하고 「확실」하게 수행해라.",
+     "face": "JELD"
+    },
+    {
+     "name": "젤드",
+     "text": "장애물이 있다면 그걸\n제거할 정도의 머리는 가지라는 거다.\n알겠냐, 이 쓰레기들아!",
+     "face": "JELD"
+    },
+    {
+     "name": "제국 장교",
+     "text": "넵!",
+     "face": "BEGNION2"
+    }
+   ]
+  },
+  {
+   "id": "MS_0102_ED_17_02",
+   "group": "엔딩",
+   "title": "ED_17_02",
+   "lines": [
+    {
+     "name": "젤드",
+     "text": "나 참…\n이놈도 저놈도\n수고를 하게 만드는군.",
+     "face": "JELD"
+    }
+   ]
+  },
+  {
+   "id": "MS_0102_ED_18",
+   "group": "엔딩",
+   "title": "ED_18",
+   "lines": [
+    {
+     "name": "미카야",
+     "text": "……음……",
+     "face": "MICAIAH_B"
+    },
+    {
+     "name": "소더",
+     "text": "정신이 들어?",
+     "face": "SOTHE"
+    },
+    {
+     "name": "미카야",
+     "text": "…소더……",
+     "face": "MICAIAH_B"
+    },
+    {
+     "name": "에디",
+     "text": "잘 도망친 건 좋지만,\n살 곳도 없어졌고…\n우린 이제 어떻게 되는 거야?",
+     "face": "EDDIE"
+    },
+    {
+     "name": "노이스",
+     "text": "당분간은\n새로운 은신처를 찾을 때까지\n이곳저곳을 떠돌아다니게 되겠지.",
+     "face": "NOYCE"
+    },
+    {
+     "name": "레오나르도",
+     "text": "당분간…\n네바사와는 작별이구나.\n이 경치를 눈에 새겨 두자.",
+     "face": "LEONARDO"
+    },
+    {
+     "name": "미카야",
+     "text": "모두와 만나고,\n살아온 곳 네바사……\n다시 돌아올 수 있을까?",
+     "face": "MICAIAH_B"
+    },
+    {
+     "name": "소더",
+     "text": "돌아올 거야. 무슨 일이 있어도…\n언젠가 여기로 돌아오겠다는\n흔들림 없는 마음을 가지고 있으면……",
+     "face": "SOTHE"
+    },
+    {
+     "name": "소더",
+     "text": "분명 이뤄질 테니까.",
+     "face": "SOTHE"
+    },
+    {
+     "name": "미카야",
+     "text": "그래.\n분명………",
+     "face": "MICAIAH_B"
+    }
+   ]
+  },
+  {
+   "id": "MS_0102_ED_N_01",
+   "group": "엔딩",
+   "title": "ED_N_01",
+   "lines": [
+    {
+     "name": "노이스",
+     "text": "좋아, 시장이다.\n인파에 섞이면\n탈출 성공이야.",
+     "face": "NOYCE"
+    }
+   ]
+  },
+  {
+   "id": "MS_0102_ED_N_01_02",
+   "group": "엔딩",
+   "title": "ED_N_01_02",
+   "lines": [
+    {
+     "name": "남자아이",
+     "text": "누나!",
+     "face": "BOY2"
+    }
+   ]
+  },
+  {
+   "id": "MS_0102_ED_N_01_02_02",
+   "group": "엔딩",
+   "title": "ED_N_01_02_02",
+   "lines": [
+    {
+     "name": "미카야",
+     "text": "니코…!",
+     "face": "MICAIAH_B"
+    },
+    {
+     "name": "아주머니",
+     "text": "쫓기고 있는 거지?",
+     "face": "LADY2"
+    }
+   ]
+  },
+  {
+   "id": "MS_0102_ED_N_01_02_03",
+   "group": "엔딩",
+   "title": "ED_N_01_02_03",
+   "lines": [
+    {
+     "name": "미카야",
+     "text": "네…?",
+     "face": "MICAIAH_B"
+    },
+    {
+     "name": "아주머니",
+     "text": "미안해, 너희들에 대해서…\n전부 말해 버렸어.",
+     "face": "LADY2"
+    }
+   ]
+  },
+  {
+   "id": "MS_0102_ED_N_01_02_04",
+   "group": "엔딩",
+   "title": "ED_N_01_02_04",
+   "lines": [
+    {
+     "name": "할아버지",
+     "text": "협박을 당해서 어쩔 수 없이…\n미안하구나.",
+     "face": "GRANDPA"
+    },
+    {
+     "name": "미카야",
+     "text": "괜찮아요.\n신경 쓰지 마세요.",
+     "face": "MICAIAH_B"
+    }
+   ]
+  },
+  {
+   "id": "MS_0102_ED_N_01_03",
+   "group": "엔딩",
+   "title": "ED_N_01_03",
+   "lines": [
+    {
+     "name": "제국 장교",
+     "text": "젠장, 어디로 간 거야!?",
+     "face": "BEGNION2"
+    },
+    {
+     "name": "에디",
+     "text": "위험해, 따라붙었어!",
+     "face": "EDDIE"
+    }
+   ]
+  },
+  {
+   "id": "MS_0102_ED_N_01_03_02",
+   "group": "엔딩",
+   "title": "ED_N_01_03_02",
+   "lines": [
+    {
+     "name": "할아버지",
+     "text": "여기는 우리에게 맡기고\n도망가렴.",
+     "face": "GRANDPA"
+    },
+    {
+     "name": "아주머니",
+     "text": "자 가만히 있지 말고 어서.",
+     "face": "LADY2"
+    },
+    {
+     "name": "미카야",
+     "text": "하지만…",
+     "face": "MICAIAH_B"
+    }
+   ]
+  },
+  {
+   "id": "MS_0102_ED_N_01_04",
+   "group": "엔딩",
+   "title": "ED_N_01_04",
+   "lines": [
+    {
+     "name": "레오나르도",
+     "text": "미카야! 이쪽이야!",
+     "face": "LEONARDO"
+    },
+    {
+     "name": "미카야",
+     "text": "…감사합니다.",
+     "face": "MICAIAH_B"
+    }
+   ]
+  },
+  {
+   "id": "MS_0102_ED_N_02",
+   "group": "엔딩",
+   "title": "ED_N_02",
+   "lines": [
+    {
+     "name": "제국 장교",
+     "text": "놈들이 도망간다!\n당장 돌입해!",
+     "face": "BEGNION2"
+    }
+   ]
+  },
+  {
+   "id": "MS_0102_ED_N_02_02",
+   "group": "엔딩",
+   "title": "ED_N_02_02",
+   "lines": [
+    {
+     "name": "제국 장교",
+     "text": "뭘\n꾸물거리고 있는 거냐!?",
+     "face": "BEGNION2"
+    }
+   ]
+  },
+  {
+   "id": "MS_0102_ED_N_02_02_02",
+   "group": "엔딩",
+   "title": "ED_N_02_02_02",
+   "lines": [
+    {
+     "name": "제국병",
+     "text": "그, 그게…",
+     "face": "BEGNION1"
+    }
+   ]
+  },
+  {
+   "id": "MS_0102_ED_N_02_02_03",
+   "group": "엔딩",
+   "title": "ED_N_02_02_03",
+   "lines": [
+    {
+     "name": "아주머니",
+     "text": "여기는 못 지나가!\n우리들은 새벽단의 편이야.",
+     "face": "LADY2"
+    },
+    {
+     "name": "할아버지",
+     "text": "맞는 말일세!\n포기하고 돌아가게!",
+     "face": "GRANDPA"
+    },
+    {
+     "name": "남자아이",
+     "text": "돌아가! 돌아가!",
+     "face": "BOY2"
+    }
+   ]
+  },
+  {
+   "id": "MS_0102_ED_N_02_03",
+   "group": "엔딩",
+   "title": "ED_N_02_03",
+   "lines": [
+    {
+     "name": "미카야",
+     "text": "!?",
+     "face": "MICAIAH_B"
+    },
+    {
+     "name": "소더",
+     "text": "왜 그래?",
+     "face": "SOTHE"
+    },
+    {
+     "name": "미카야",
+     "text": "……안 돼…!",
+     "face": "MICAIAH_B"
+    }
+   ]
+  },
+  {
+   "id": "MS_0102_ED_N_02_04",
+   "group": "엔딩",
+   "title": "ED_N_02_04",
+   "lines": [
+    {
+     "name": "제국 장교",
+     "text": "에잇!\n상관없다, 저것들도 모두 쏴서 처리해!!",
+     "face": "BEGNION2"
+    }
+   ]
+  }
+ ]
+}

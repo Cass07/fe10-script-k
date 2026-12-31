@@ -1,0 +1,8513 @@
+{
+ "id": "mini",
+ "title": "부록 짧은 지원 회화",
+ "scenes": [
+  {
+   "id": "MMY_EDDIE_RECV_0_A",
+   "group": "에디",
+   "title": "대답 0-A",
+   "lines": [
+    {
+     "name": "에디",
+     "text": "응!\n계속 계~속 함께 있자.",
+     "face": "EDDIE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_EDDIE_RECV_0_B",
+   "group": "에디",
+   "title": "대답 0-B",
+   "lines": [
+    {
+     "name": "에디",
+     "text": "아, 그래.\n그쪽만 좋다면.",
+     "face": "EDDIE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_EDDIE_RECV_0_C",
+   "group": "에디",
+   "title": "대답 0-C",
+   "lines": [
+    {
+     "name": "에디",
+     "text": "물론이지!\n난\n아직 할 수 있어.",
+     "face": "EDDIE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_EDDIE_SEND_0_A",
+   "group": "에디",
+   "title": "말 걸기 0-A",
+   "lines": [
+    {
+     "name": "에디",
+     "text": "○○씨,\n나 두고 가면 안 된다?\n쭉… 같이 있자.",
+     "face": "EDDIE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_EDDIE_SEND_0_B",
+   "group": "에디",
+   "title": "말 걸기 0-B",
+   "lines": [
+    {
+     "name": "에디",
+     "text": "○○씨,\n함께 행동하자!\n나, 열심히 할게.",
+     "face": "EDDIE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_EDDIE_SEND_0_C",
+   "group": "에디",
+   "title": "말 걸기 0-C",
+   "lines": [
+    {
+     "name": "에디",
+     "text": "아, ○○씨!\n괜찮아?",
+     "face": "EDDIE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_EDDIE_SEND_10_A",
+   "group": "에디",
+   "title": "말 걸기 10-A",
+   "lines": [
+    {
+     "name": "에디",
+     "text": "○○,\n나 두고 가면 안 된다?\n쭉… 같이 있자.",
+     "face": "EDDIE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_EDDIE_SEND_10_B",
+   "group": "에디",
+   "title": "말 걸기 10-B",
+   "lines": [
+    {
+     "name": "에디",
+     "text": "○○,\n함께 행동하자!\n나, 열심히 할게.",
+     "face": "EDDIE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_EDDIE_SEND_10_C",
+   "group": "에디",
+   "title": "말 걸기 10-C",
+   "lines": [
+    {
+     "name": "에디",
+     "text": "아, ○○!\n괜찮아?",
+     "face": "EDDIE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_EDDIE_SEND_1_A",
+   "group": "에디",
+   "title": "말 걸기 1-A",
+   "lines": [
+    {
+     "name": "에디",
+     "text": "○○님,\n절 두고 가면 안 돼요.\n계속… 함께 있고 싶어요.",
+     "face": "EDDIE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_EDDIE_SEND_1_B",
+   "group": "에디",
+   "title": "말 걸기 1-B",
+   "lines": [
+    {
+     "name": "에디",
+     "text": "○○님,\n함께 행동하지 않으실래요?\n저, 열심히 할게요.",
+     "face": "EDDIE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_EDDIE_SEND_1_C",
+   "group": "에디",
+   "title": "말 걸기 1-C",
+   "lines": [
+    {
+     "name": "에디",
+     "text": "아, ○○님!\n괜찮으세요?",
+     "face": "EDDIE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_EDDIE_SEND_2_A",
+   "group": "에디",
+   "title": "말 걸기 2-A",
+   "lines": [
+    {
+     "name": "에디",
+     "text": "사자왕님,\n절 두고 가면 안 돼요.\n쭉… 같이 있고 싶어요.",
+     "face": "EDDIE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_EDDIE_SEND_2_B",
+   "group": "에디",
+   "title": "말 걸기 2-B",
+   "lines": [
+    {
+     "name": "에디",
+     "text": "사자왕님,\n함께 행동하지 않으실래요?\n저, 열심히 할게요.",
+     "face": "EDDIE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_EDDIE_SEND_2_C",
+   "group": "에디",
+   "title": "말 걸기 2-C",
+   "lines": [
+    {
+     "name": "에디",
+     "text": "아, 사자왕님!\n괜찮으세요?",
+     "face": "EDDIE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_EDDIE_SEND_3_A",
+   "group": "에디",
+   "title": "말 걸기 3-A",
+   "lines": [
+    {
+     "name": "에디",
+     "text": "쿠르트,\n나 두고 가면 안 된다?\n계속… 함께니까.",
+     "face": "EDDIE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_EDDIE_SEND_3_B",
+   "group": "에디",
+   "title": "말 걸기 3-B",
+   "lines": [
+    {
+     "name": "에디",
+     "text": "쿠르트,\n같이 행동하자!\n나, 열심히 할게.",
+     "face": "EDDIE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_EDDIE_SEND_3_C",
+   "group": "에디",
+   "title": "말 걸기 3-C",
+   "lines": [
+    {
+     "name": "에디",
+     "text": "아, 쿠르트!\n괜찮아?",
+     "face": "EDDIE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_EDDIE_SEND_4_A",
+   "group": "에디",
+   "title": "말 걸기 4-A",
+   "lines": [
+    {
+     "name": "에디",
+     "text": "○○님,\n절 두고 가지 마세요.\n쭉… 같이 있고 싶어요.",
+     "face": "EDDIE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_EDDIE_SEND_4_B",
+   "group": "에디",
+   "title": "말 걸기 4-B",
+   "lines": [
+    {
+     "name": "에디",
+     "text": "○○님,\n같이 행동하지 않으실래요?\n저, 열심히 할게요.",
+     "face": "EDDIE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_EDDIE_SEND_4_C",
+   "group": "에디",
+   "title": "말 걸기 4-C",
+   "lines": [
+    {
+     "name": "에디",
+     "text": "아, ○○님!\n괜찮으세요?",
+     "face": "EDDIE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_EDDIE_SEND_5_A",
+   "group": "에디",
+   "title": "말 걸기 5-A",
+   "lines": [
+    {
+     "name": "에디",
+     "text": "○○ 장군님,\n절 두고 가지 마세요.\n쭉… 같이 있고 싶어요.",
+     "face": "EDDIE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_EDDIE_SEND_5_B",
+   "group": "에디",
+   "title": "말 걸기 5-B",
+   "lines": [
+    {
+     "name": "에디",
+     "text": "○○ 장군님,\n같이 행동하지 않으실래요?\n저, 열심히 할게요.",
+     "face": "EDDIE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_EDDIE_SEND_5_C",
+   "group": "에디",
+   "title": "말 걸기 5-C",
+   "lines": [
+    {
+     "name": "에디",
+     "text": "아, ○○ 장군님!\n괜찮으세요?",
+     "face": "EDDIE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_EDDIE_SEND_6_A",
+   "group": "에디",
+   "title": "말 걸기 6-A",
+   "lines": [
+    {
+     "name": "에디",
+     "text": "응왕님,\n절 두고 가면 안 돼요.\n쭉… 같이 있고 싶어요.",
+     "face": "EDDIE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_EDDIE_SEND_6_B",
+   "group": "에디",
+   "title": "말 걸기 6-B",
+   "lines": [
+    {
+     "name": "에디",
+     "text": "응왕님,\n함께 행동하지 않으실래요?\n저, 열심히 할게요.",
+     "face": "EDDIE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_EDDIE_SEND_6_C",
+   "group": "에디",
+   "title": "말 걸기 6-C",
+   "lines": [
+    {
+     "name": "에디",
+     "text": "아, 응왕님!\n괜찮으세요?",
+     "face": "EDDIE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_EDDIE_SEND_7_A",
+   "group": "에디",
+   "title": "말 걸기 7-A",
+   "lines": [
+    {
+     "name": "에디",
+     "text": "아왕님,\n절 두고 가면 안 돼요.\n쭉… 같이 있고 싶어요.",
+     "face": "EDDIE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_EDDIE_SEND_7_B",
+   "group": "에디",
+   "title": "말 걸기 7-B",
+   "lines": [
+    {
+     "name": "에디",
+     "text": "아왕님,\n같이 행동하지 않으실래요?\n저, 열심히 할게요.",
+     "face": "EDDIE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_EDDIE_SEND_7_C",
+   "group": "에디",
+   "title": "말 걸기 7-C",
+   "lines": [
+    {
+     "name": "에디",
+     "text": "아, 아왕님!\n괜찮으세요?",
+     "face": "EDDIE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_EDDIE_SEND_8_A",
+   "group": "에디",
+   "title": "말 걸기 8-A",
+   "lines": [
+    {
+     "name": "에디",
+     "text": "○○ 공주님,\n절 두고 가면 안 돼요.\n쭉… 같이 있고 싶어요.",
+     "face": "EDDIE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_EDDIE_SEND_8_B",
+   "group": "에디",
+   "title": "말 걸기 8-B",
+   "lines": [
+    {
+     "name": "에디",
+     "text": "○○ 공주님,\n같이 행동하지 않으실래요?\n저, 열심히 할게요.",
+     "face": "EDDIE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_EDDIE_SEND_8_C",
+   "group": "에디",
+   "title": "말 걸기 8-C",
+   "lines": [
+    {
+     "name": "에디",
+     "text": "아, ○○ 공주님!\n괜찮으세요?",
+     "face": "EDDIE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_EDDIE_SEND_9_A",
+   "group": "에디",
+   "title": "말 걸기 9-A",
+   "lines": [
+    {
+     "name": "에디",
+     "text": "○○ 왕자님,\n절 두고 가면 안 돼요.\n쭉… 같이 있고 싶어요.",
+     "face": "EDDIE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_EDDIE_SEND_9_B",
+   "group": "에디",
+   "title": "말 걸기 9-B",
+   "lines": [
+    {
+     "name": "에디",
+     "text": "○○ 왕자님,\n같이 행동하지 않으실래요?\n저, 열심히 할게요.",
+     "face": "EDDIE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_EDDIE_SEND_9_C",
+   "group": "에디",
+   "title": "말 걸기 9-C",
+   "lines": [
+    {
+     "name": "에디",
+     "text": "아, ○○ 왕자님!\n괜찮으세요?",
+     "face": "EDDIE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ELAICE_RECV_0_A",
+   "group": "이레이스",
+   "title": "대답 0-A",
+   "lines": [
+    {
+     "name": "이레이스",
+     "text": "네…!\n……둘이서 같이\n맛있는 거라도 먹어요.",
+     "face": "ELAICE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ELAICE_RECV_0_B",
+   "group": "이레이스",
+   "title": "대답 0-B",
+   "lines": [
+    {
+     "name": "이레이스",
+     "text": "네…… 함께해요.\n둘이서 있으니……\n무척… 든든하네요………",
+     "face": "ELAICE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ELAICE_RECV_0_C",
+   "group": "이레이스",
+   "title": "대답 0-C",
+   "lines": [
+    {
+     "name": "이레이스",
+     "text": "…더는… 안 되겠어요……\n배가…… 고파서……",
+     "face": "ELAICE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ELAICE_SEND_0_A",
+   "group": "이레이스",
+   "title": "말 걸기 0-A",
+   "lines": [
+    {
+     "name": "이레이스",
+     "text": "○○씨……\n죽지 마세요……\n약속…이에요………",
+     "face": "ELAICE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ELAICE_SEND_0_B",
+   "group": "이레이스",
+   "title": "말 걸기 0-B",
+   "lines": [
+    {
+     "name": "이레이스",
+     "text": "아, ○○씨……\n같이……\n있어도… 될까요……?",
+     "face": "ELAICE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ELAICE_SEND_0_C",
+   "group": "이레이스",
+   "title": "말 걸기 0-C",
+   "lines": [
+    {
+     "name": "이레이스",
+     "text": "……아…\n○○씨……\n무사…하신가요……?",
+     "face": "ELAICE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ELAICE_SEND_1_A",
+   "group": "이레이스",
+   "title": "말 걸기 1-A",
+   "lines": [
+    {
+     "name": "이레이스",
+     "text": "○○님……\n죽지 마세요……\n약속…이에요………",
+     "face": "ELAICE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ELAICE_SEND_1_B",
+   "group": "이레이스",
+   "title": "말 걸기 1-B",
+   "lines": [
+    {
+     "name": "이레이스",
+     "text": "아, ○○님……\n같이……\n있어도… 될까요……?",
+     "face": "ELAICE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ELAICE_SEND_1_C",
+   "group": "이레이스",
+   "title": "말 걸기 1-C",
+   "lines": [
+    {
+     "name": "이레이스",
+     "text": "……아……\n○○님……\n무사…하신가요……?",
+     "face": "ELAICE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ELAICE_SEND_2_A",
+   "group": "이레이스",
+   "title": "말 걸기 2-A",
+   "lines": [
+    {
+     "name": "이레이스",
+     "text": "사자왕님……\n죽지 마세요……\n약속…이에요………",
+     "face": "ELAICE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ELAICE_SEND_2_B",
+   "group": "이레이스",
+   "title": "말 걸기 2-B",
+   "lines": [
+    {
+     "name": "이레이스",
+     "text": "아, 사자왕님……\n같이……\n있어도… 될까요……?",
+     "face": "ELAICE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ELAICE_SEND_2_C",
+   "group": "이레이스",
+   "title": "말 걸기 2-C",
+   "lines": [
+    {
+     "name": "이레이스",
+     "text": "……아……\n사자왕님……\n무사…하신가요……?",
+     "face": "ELAICE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ELAICE_SEND_3_A",
+   "group": "이레이스",
+   "title": "말 걸기 3-A",
+   "lines": [
+    {
+     "name": "이레이스",
+     "text": "쿠르트씨……\n죽지 마세요……\n약속…이에요………",
+     "face": "ELAICE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ELAICE_SEND_3_B",
+   "group": "이레이스",
+   "title": "말 걸기 3-B",
+   "lines": [
+    {
+     "name": "이레이스",
+     "text": "아, 쿠르트씨……\n같이……\n있어도… 될까요……?",
+     "face": "ELAICE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ELAICE_SEND_3_C",
+   "group": "이레이스",
+   "title": "말 걸기 3-C",
+   "lines": [
+    {
+     "name": "이레이스",
+     "text": "……아……\n쿠르트씨……\n무사…하신가요……?",
+     "face": "ELAICE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ELAICE_SEND_4_A",
+   "group": "이레이스",
+   "title": "말 걸기 4-A",
+   "lines": [
+    {
+     "name": "이레이스",
+     "text": "○○님……\n죽지 마세요……\n약속…이에요………",
+     "face": "ELAICE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ELAICE_SEND_4_B",
+   "group": "이레이스",
+   "title": "말 걸기 4-B",
+   "lines": [
+    {
+     "name": "이레이스",
+     "text": "아, ○○님……\n같이……\n있어도… 될까요……?",
+     "face": "ELAICE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ELAICE_SEND_4_C",
+   "group": "이레이스",
+   "title": "말 걸기 4-C",
+   "lines": [
+    {
+     "name": "이레이스",
+     "text": "……아……\n○○님……\n무사…하신가요……?",
+     "face": "ELAICE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ELAICE_SEND_5_A",
+   "group": "이레이스",
+   "title": "말 걸기 5-A",
+   "lines": [
+    {
+     "name": "이레이스",
+     "text": "응왕님……\n죽지 마세요……\n약속…이에요………",
+     "face": "ELAICE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ELAICE_SEND_5_B",
+   "group": "이레이스",
+   "title": "말 걸기 5-B",
+   "lines": [
+    {
+     "name": "이레이스",
+     "text": "아, 응왕님……\n같이……\n있어도… 될까요……?",
+     "face": "ELAICE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ELAICE_SEND_5_C",
+   "group": "이레이스",
+   "title": "말 걸기 5-C",
+   "lines": [
+    {
+     "name": "이레이스",
+     "text": "……아……\n응왕님……\n무사…하신가요……?",
+     "face": "ELAICE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ELAICE_SEND_6_A",
+   "group": "이레이스",
+   "title": "말 걸기 6-A",
+   "lines": [
+    {
+     "name": "이레이스",
+     "text": "아왕님……\n죽지 마세요……\n약속…이에요………",
+     "face": "ELAICE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ELAICE_SEND_6_B",
+   "group": "이레이스",
+   "title": "말 걸기 6-B",
+   "lines": [
+    {
+     "name": "이레이스",
+     "text": "아, 아왕님……\n같이……\n있어도… 될까요……?",
+     "face": "ELAICE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ELAICE_SEND_6_C",
+   "group": "이레이스",
+   "title": "말 걸기 6-C",
+   "lines": [
+    {
+     "name": "이레이스",
+     "text": "……아……\n아왕님……\n무사…하신가요……?",
+     "face": "ELAICE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ELAICE_SEND_7_A",
+   "group": "이레이스",
+   "title": "말 걸기 7-A",
+   "lines": [
+    {
+     "name": "이레이스",
+     "text": "○○……\n죽지 마세요……\n약속…이에요………",
+     "face": "ELAICE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ELAICE_SEND_7_B",
+   "group": "이레이스",
+   "title": "말 걸기 7-B",
+   "lines": [
+    {
+     "name": "이레이스",
+     "text": "아, ○○……\n같이……\n있어도… 될까요……?",
+     "face": "ELAICE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ELAICE_SEND_7_C",
+   "group": "이레이스",
+   "title": "말 걸기 7-C",
+   "lines": [
+    {
+     "name": "이레이스",
+     "text": "……아……\n○○……\n무사…한가요……?",
+     "face": "ELAICE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ENA_RECV_0_A",
+   "group": "이나",
+   "title": "대답 0-A",
+   "lines": [
+    {
+     "name": "이나",
+     "text": "네, 저는 죽지 않을 겁니다.\n당신이 이렇게\n곁에 있어 준다면요.",
+     "face": "ENA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ENA_RECV_0_B",
+   "group": "이나",
+   "title": "대답 0-B",
+   "lines": [
+    {
+     "name": "이나",
+     "text": "알겠습니다.\n이의는 없어요.",
+     "face": "ENA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ENA_RECV_0_C",
+   "group": "이나",
+   "title": "대답 0-C",
+   "lines": [
+    {
+     "name": "이나",
+     "text": "네,\n전투에 지장은 없습니다.",
+     "face": "ENA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ENA_SEND_0_A",
+   "group": "이나",
+   "title": "말 걸기 0-A",
+   "lines": [
+    {
+     "name": "이나",
+     "text": "○○……\n절 남기고 죽지 마세요.\n약속할 수 있죠?",
+     "face": "ENA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ENA_SEND_0_B",
+   "group": "이나",
+   "title": "말 걸기 0-B",
+   "lines": [
+    {
+     "name": "이나",
+     "text": "○○,\n저와 함께 행동하지 않으실래요?\n그러는 게 서로 유리할 거예요.",
+     "face": "ENA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ENA_SEND_0_C",
+   "group": "이나",
+   "title": "말 걸기 0-C",
+   "lines": [
+    {
+     "name": "이나",
+     "text": "○○,\n무사하신가요?",
+     "face": "ENA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ENA_SEND_10_A",
+   "group": "이나",
+   "title": "말 걸기 10-A",
+   "lines": [
+    {
+     "name": "이나",
+     "text": "○○ 공주님……\n절 남기고 죽으시면 안 돼요.\n제발… 부탁드릴게요.",
+     "face": "ENA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ENA_SEND_10_B",
+   "group": "이나",
+   "title": "말 걸기 10-B",
+   "lines": [
+    {
+     "name": "이나",
+     "text": "○○ 공주님,\n곁에 있게 해 주세요.\n그러는 게 서로 유리할 거예요.",
+     "face": "ENA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ENA_SEND_10_C",
+   "group": "이나",
+   "title": "말 걸기 10-C",
+   "lines": [
+    {
+     "name": "이나",
+     "text": "○○ 공주님,\n무사하신가요?",
+     "face": "ENA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ENA_SEND_11_A",
+   "group": "이나",
+   "title": "말 걸기 11-A",
+   "lines": [
+    {
+     "name": "이나",
+     "text": "○○ 경……\n절 남기고 죽으시면 안 돼요.\n제발… 부탁드릴게요.",
+     "face": "ENA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ENA_SEND_11_B",
+   "group": "이나",
+   "title": "말 걸기 11-B",
+   "lines": [
+    {
+     "name": "이나",
+     "text": "○○ 경,\n곁에 있게 해 주세요.\n그러는 게 서로 유리할 거예요.",
+     "face": "ENA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ENA_SEND_11_C",
+   "group": "이나",
+   "title": "말 걸기 11-C",
+   "lines": [
+    {
+     "name": "이나",
+     "text": "○○ 경,\n무사하신가요?",
+     "face": "ENA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ENA_SEND_12_A",
+   "group": "이나",
+   "title": "말 걸기 12-A",
+   "lines": [
+    {
+     "name": "이나",
+     "text": "○○님……\n절 남기고 죽으시면 안 돼요.\n제발… 부탁드릴게요.",
+     "face": "ENA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ENA_SEND_12_B",
+   "group": "이나",
+   "title": "말 걸기 12-B",
+   "lines": [
+    {
+     "name": "이나",
+     "text": "○○님,\n곁에 있게 해 주세요.\n그러는 게 서로 유리할 거예요.",
+     "face": "ENA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ENA_SEND_12_C",
+   "group": "이나",
+   "title": "말 걸기 12-C",
+   "lines": [
+    {
+     "name": "이나",
+     "text": "○○님,\n무사하신가요?",
+     "face": "ENA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ENA_SEND_13_A",
+   "group": "이나",
+   "title": "말 걸기 13-A",
+   "lines": [
+    {
+     "name": "이나",
+     "text": "늑대여왕님……\n절 남기고 죽으시면 안 돼요.\n제발… 부탁드릴게요.",
+     "face": "ENA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ENA_SEND_13_B",
+   "group": "이나",
+   "title": "말 걸기 13-B",
+   "lines": [
+    {
+     "name": "이나",
+     "text": "늑대여왕님,\n곁에 있게 해 주세요.\n그러는 게 서로 유리할 거예요.",
+     "face": "ENA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ENA_SEND_13_C",
+   "group": "이나",
+   "title": "말 걸기 13-C",
+   "lines": [
+    {
+     "name": "이나",
+     "text": "늑대여왕님,\n무사하신가요?",
+     "face": "ENA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ENA_SEND_14_A",
+   "group": "이나",
+   "title": "말 걸기 14-A",
+   "lines": [
+    {
+     "name": "이나",
+     "text": "쿠르트님……\n절 남기고 죽으시면 안 돼요.\n제발… 부탁드릴게요.",
+     "face": "ENA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ENA_SEND_14_B",
+   "group": "이나",
+   "title": "말 걸기 14-B",
+   "lines": [
+    {
+     "name": "이나",
+     "text": "쿠르트님,\n곁에 있게 해 주세요.\n그러는 게 서로 유리할 거예요.",
+     "face": "ENA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ENA_SEND_14_C",
+   "group": "이나",
+   "title": "말 걸기 14-C",
+   "lines": [
+    {
+     "name": "이나",
+     "text": "쿠르트님,\n무사하신가요?",
+     "face": "ENA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ENA_SEND_1_A",
+   "group": "이나",
+   "title": "말 걸기 1-A",
+   "lines": [
+    {
+     "name": "이나",
+     "text": "○○ 공……\n절 남기고 죽으시면 안 돼요.\n제발… 부탁드릴게요.",
+     "face": "ENA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ENA_SEND_1_B",
+   "group": "이나",
+   "title": "말 걸기 1-B",
+   "lines": [
+    {
+     "name": "이나",
+     "text": "○○ 공,\n곁에 있게 해 주세요.\n그러는 게 서로 유리할 거예요.",
+     "face": "ENA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ENA_SEND_1_C",
+   "group": "이나",
+   "title": "말 걸기 1-C",
+   "lines": [
+    {
+     "name": "이나",
+     "text": "○○ 공,\n무사하신가요?",
+     "face": "ENA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ENA_SEND_2_A",
+   "group": "이나",
+   "title": "말 걸기 2-A",
+   "lines": [
+    {
+     "name": "이나",
+     "text": "○○님……\n절 남기고 죽으시면 안 돼요.\n제발… 부탁드릴게요.",
+     "face": "ENA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ENA_SEND_2_B",
+   "group": "이나",
+   "title": "말 걸기 2-B",
+   "lines": [
+    {
+     "name": "이나",
+     "text": "○○님,\n곁에 있게 해 주세요.\n그러는 게 서로 유리할 거예요.",
+     "face": "ENA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ENA_SEND_2_C",
+   "group": "이나",
+   "title": "말 걸기 2-C",
+   "lines": [
+    {
+     "name": "이나",
+     "text": "○○님,\n무사하신가요?",
+     "face": "ENA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ENA_SEND_3_A",
+   "group": "이나",
+   "title": "말 걸기 3-A",
+   "lines": [
+    {
+     "name": "이나",
+     "text": "타나스 공……\n절 남기고 죽지 마세요.\n약속할 수 있죠?",
+     "face": "ENA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ENA_SEND_3_B",
+   "group": "이나",
+   "title": "말 걸기 3-B",
+   "lines": [
+    {
+     "name": "이나",
+     "text": "타나스 공,\n저와 함께 행동하지 않으실래요?\n그러는 게 서로 유리할 거예요.",
+     "face": "ENA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ENA_SEND_3_C",
+   "group": "이나",
+   "title": "말 걸기 3-C",
+   "lines": [
+    {
+     "name": "이나",
+     "text": "타나스 공,\n무사하신가요?",
+     "face": "ENA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ENA_SEND_4_A",
+   "group": "이나",
+   "title": "말 걸기 4-A",
+   "lines": [
+    {
+     "name": "이나",
+     "text": "사자왕님……\n절 남기고 죽으시면 안 돼요.\n제발… 부탁드릴게요.",
+     "face": "ENA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ENA_SEND_4_B",
+   "group": "이나",
+   "title": "말 걸기 4-B",
+   "lines": [
+    {
+     "name": "이나",
+     "text": "사자왕님,\n곁에 있게 해 주세요.\n그러는 게 서로 유리할 거예요.",
+     "face": "ENA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ENA_SEND_4_C",
+   "group": "이나",
+   "title": "말 걸기 4-C",
+   "lines": [
+    {
+     "name": "이나",
+     "text": "사자왕님,\n무사하신가요?",
+     "face": "ENA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ENA_SEND_5_A",
+   "group": "이나",
+   "title": "말 걸기 5-A",
+   "lines": [
+    {
+     "name": "이나",
+     "text": "○○ 장군님……\n절 남기고 죽으시면 안 돼요.\n제발… 부탁드릴게요.",
+     "face": "ENA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ENA_SEND_5_B",
+   "group": "이나",
+   "title": "말 걸기 5-B",
+   "lines": [
+    {
+     "name": "이나",
+     "text": "○○ 장군님,\n곁에 있게 해 주세요.\n그러는 게 서로 유리할 거예요.",
+     "face": "ENA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ENA_SEND_5_C",
+   "group": "이나",
+   "title": "말 걸기 5-C",
+   "lines": [
+    {
+     "name": "이나",
+     "text": "○○ 장군님,\n무사하신가요?",
+     "face": "ENA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ENA_SEND_6_A",
+   "group": "이나",
+   "title": "말 걸기 6-A",
+   "lines": [
+    {
+     "name": "이나",
+     "text": "응왕님……\n절 남기고 죽으시면 안 돼요.\n제발… 부탁드릴게요.",
+     "face": "ENA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ENA_SEND_6_B",
+   "group": "이나",
+   "title": "말 걸기 6-B",
+   "lines": [
+    {
+     "name": "이나",
+     "text": "응왕님,\n곁에 있게 해 주세요.\n그러는 게 서로 유리할 거예요.",
+     "face": "ENA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ENA_SEND_6_C",
+   "group": "이나",
+   "title": "말 걸기 6-C",
+   "lines": [
+    {
+     "name": "이나",
+     "text": "응왕님,\n무사하신가요?",
+     "face": "ENA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ENA_SEND_7_A",
+   "group": "이나",
+   "title": "말 걸기 7-A",
+   "lines": [
+    {
+     "name": "이나",
+     "text": "아왕님……\n절 남기고 죽으시면 안 돼요.\n제발… 부탁드릴게요.",
+     "face": "ENA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ENA_SEND_7_B",
+   "group": "이나",
+   "title": "말 걸기 7-B",
+   "lines": [
+    {
+     "name": "이나",
+     "text": "아왕님,\n곁에 있게 해 주세요.\n그러는 게 서로 유리할 거예요.",
+     "face": "ENA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ENA_SEND_7_C",
+   "group": "이나",
+   "title": "말 걸기 7-C",
+   "lines": [
+    {
+     "name": "이나",
+     "text": "아왕님,\n무사하신가요?",
+     "face": "ENA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ENA_SEND_8_A",
+   "group": "이나",
+   "title": "말 걸기 8-A",
+   "lines": [
+    {
+     "name": "이나",
+     "text": "○○ 왕……\n절 남기고 죽으시면 안 돼요.\n제발… 부탁드릴게요.",
+     "face": "ENA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ENA_SEND_8_B",
+   "group": "이나",
+   "title": "말 걸기 8-B",
+   "lines": [
+    {
+     "name": "이나",
+     "text": "○○ 왕,\n곁에 있게 해 주세요.\n그러는 게 서로 유리할 거예요.",
+     "face": "ENA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ENA_SEND_8_C",
+   "group": "이나",
+   "title": "말 걸기 8-C",
+   "lines": [
+    {
+     "name": "이나",
+     "text": "○○ 왕,\n무사하신가요?",
+     "face": "ENA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ENA_SEND_9_A",
+   "group": "이나",
+   "title": "말 걸기 9-A",
+   "lines": [
+    {
+     "name": "이나",
+     "text": "○○ 왕자님……\n절 남기고 죽으시면 안 돼요.\n제발… 부탁드릴게요.",
+     "face": "ENA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ENA_SEND_9_B",
+   "group": "이나",
+   "title": "말 걸기 9-B",
+   "lines": [
+    {
+     "name": "이나",
+     "text": "○○ 왕자님,\n곁에 있게 해 주세요.\n그러는 게 서로 유리할 거예요.",
+     "face": "ENA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ENA_SEND_9_C",
+   "group": "이나",
+   "title": "말 걸기 9-C",
+   "lines": [
+    {
+     "name": "이나",
+     "text": "○○ 왕자님,\n무사하신가요?",
+     "face": "ENA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ERINCIA_RECV_0_A",
+   "group": "엘린시아",
+   "title": "대답 0-A",
+   "lines": [
+    {
+     "name": "엘린시아",
+     "text": "네.\n당신이 곁에 있다면…\n전 강해질 수 있어요.",
+     "face": "ERINCIA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ERINCIA_RECV_0_B",
+   "group": "엘린시아",
+   "title": "대답 0-B",
+   "lines": [
+    {
+     "name": "엘린시아",
+     "text": "네,\n함께 싸워요.",
+     "face": "ERINCIA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ERINCIA_RECV_0_C",
+   "group": "엘린시아",
+   "title": "대답 0-C",
+   "lines": [
+    {
+     "name": "엘린시아",
+     "text": "네,\n걱정해 주셔서 감사합니다.",
+     "face": "ERINCIA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ERINCIA_SEND_0_A",
+   "group": "엘린시아",
+   "title": "말 걸기 0-A",
+   "lines": [
+    {
+     "name": "엘린시아",
+     "text": "○○씨, 저는 이제……\n아무도 잃고 싶지 않아요.\n부디 마지막까지, 함께……",
+     "face": "ERINCIA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ERINCIA_SEND_0_B",
+   "group": "엘린시아",
+   "title": "말 걸기 0-B",
+   "lines": [
+    {
+     "name": "엘린시아",
+     "text": "○○씨,\n저와 함께해\n주실 수 있나요?",
+     "face": "ERINCIA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ERINCIA_SEND_0_C",
+   "group": "엘린시아",
+   "title": "말 걸기 0-C",
+   "lines": [
+    {
+     "name": "엘린시아",
+     "text": "○○씨,\n무사하신가요?",
+     "face": "ERINCIA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ERINCIA_SEND_1_A",
+   "group": "엘린시아",
+   "title": "말 걸기 1-A",
+   "lines": [
+    {
+     "name": "엘린시아",
+     "text": "○○님, 저는 이제……\n아무도 잃고 싶지 않아요.\n부디 마지막까지, 함께……",
+     "face": "ERINCIA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ERINCIA_SEND_1_B",
+   "group": "엘린시아",
+   "title": "말 걸기 1-B",
+   "lines": [
+    {
+     "name": "엘린시아",
+     "text": "○○님,\n저와 함께해\n주실 수 있나요?",
+     "face": "ERINCIA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ERINCIA_SEND_1_C",
+   "group": "엘린시아",
+   "title": "말 걸기 1-C",
+   "lines": [
+    {
+     "name": "엘린시아",
+     "text": "○○님,\n무사하신가요?",
+     "face": "ERINCIA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ERINCIA_SEND_2_A",
+   "group": "엘린시아",
+   "title": "말 걸기 2-A",
+   "lines": [
+    {
+     "name": "엘린시아",
+     "text": "타나스 공, 저는 이제……\n아무도 잃고 싶지 않아요.\n부디 마지막까지, 함께……",
+     "face": "ERINCIA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ERINCIA_SEND_2_B",
+   "group": "엘린시아",
+   "title": "말 걸기 2-B",
+   "lines": [
+    {
+     "name": "엘린시아",
+     "text": "타나스 공,\n저와 함께해\n주실 수 있나요?",
+     "face": "ERINCIA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ERINCIA_SEND_2_C",
+   "group": "엘린시아",
+   "title": "말 걸기 2-C",
+   "lines": [
+    {
+     "name": "엘린시아",
+     "text": "타나스 공,\n무사하신가요?",
+     "face": "ERINCIA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ERINCIA_SEND_3_A",
+   "group": "엘린시아",
+   "title": "말 걸기 3-A",
+   "lines": [
+    {
+     "name": "엘린시아",
+     "text": "○○ 왕자님, 저는 이제……\n아무도 잃고 싶지 않아요.\n부디 마지막까지, 함께……",
+     "face": "ERINCIA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ERINCIA_SEND_3_B",
+   "group": "엘린시아",
+   "title": "말 걸기 3-B",
+   "lines": [
+    {
+     "name": "엘린시아",
+     "text": "○○ 왕자님,\n저와 함께해\n주실 수 있나요?",
+     "face": "ERINCIA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ERINCIA_SEND_3_C",
+   "group": "엘린시아",
+   "title": "말 걸기 3-C",
+   "lines": [
+    {
+     "name": "엘린시아",
+     "text": "○○ 왕자님,\n무사하신가요?",
+     "face": "ERINCIA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ERINCIA_SEND_4_A",
+   "group": "엘린시아",
+   "title": "말 걸기 4-A",
+   "lines": [
+    {
+     "name": "엘린시아",
+     "text": "○○ 장군님, 저는 이제……\n아무도 잃고 싶지 않아요.\n부디 마지막까지, 함께……",
+     "face": "ERINCIA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ERINCIA_SEND_4_B",
+   "group": "엘린시아",
+   "title": "말 걸기 4-B",
+   "lines": [
+    {
+     "name": "엘린시아",
+     "text": "○○ 장군님,\n저와 함께해\n주실 수 있나요?",
+     "face": "ERINCIA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ERINCIA_SEND_4_C",
+   "group": "엘린시아",
+   "title": "말 걸기 4-C",
+   "lines": [
+    {
+     "name": "엘린시아",
+     "text": "○○ 장군님,\n무사하신가요?",
+     "face": "ERINCIA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ERINCIA_SEND_5_A",
+   "group": "엘린시아",
+   "title": "말 걸기 5-A",
+   "lines": [
+    {
+     "name": "엘린시아",
+     "text": "○○ 왕, 저는 이제……\n아무도 잃고 싶지 않아요.\n부디 마지막까지, 함께……",
+     "face": "ERINCIA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ERINCIA_SEND_5_B",
+   "group": "엘린시아",
+   "title": "말 걸기 5-B",
+   "lines": [
+    {
+     "name": "엘린시아",
+     "text": "○○ 왕,\n저와 함께해\n주실 수 있나요?",
+     "face": "ERINCIA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ERINCIA_SEND_5_C",
+   "group": "엘린시아",
+   "title": "말 걸기 5-C",
+   "lines": [
+    {
+     "name": "엘린시아",
+     "text": "○○ 왕,\n무사하신가요?",
+     "face": "ERINCIA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ERINCIA_SEND_6_A",
+   "group": "엘린시아",
+   "title": "말 걸기 6-A",
+   "lines": [
+    {
+     "name": "엘린시아",
+     "text": "숙부님, 저는 이제……\n아무도 잃고 싶지 않아요.\n부디 마지막까지, 함께……",
+     "face": "ERINCIA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ERINCIA_SEND_6_B",
+   "group": "엘린시아",
+   "title": "말 걸기 6-B",
+   "lines": [
+    {
+     "name": "엘린시아",
+     "text": "숙부님,\n저와 함께해\n주실 수 있나요?",
+     "face": "ERINCIA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ERINCIA_SEND_6_C",
+   "group": "엘린시아",
+   "title": "말 걸기 6-C",
+   "lines": [
+    {
+     "name": "엘린시아",
+     "text": "숙부님,\n무사하신가요?",
+     "face": "ERINCIA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ERINCIA_SEND_7_A",
+   "group": "엘린시아",
+   "title": "말 걸기 7-A",
+   "lines": [
+    {
+     "name": "엘린시아",
+     "text": "○○, 저는 이제……\n아무도 잃고 싶지 않아요.\n부디 마지막까지, 함께……",
+     "face": "ERINCIA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ERINCIA_SEND_7_B",
+   "group": "엘린시아",
+   "title": "말 걸기 7-B",
+   "lines": [
+    {
+     "name": "엘린시아",
+     "text": "○○,\n함께해도 될까요?",
+     "face": "ERINCIA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_ERINCIA_SEND_7_C",
+   "group": "엘린시아",
+   "title": "말 걸기 7-C",
+   "lines": [
+    {
+     "name": "엘린시아",
+     "text": "○○,\n무사한가요?",
+     "face": "ERINCIA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_IKE_RECV_0_A",
+   "group": "아이크",
+   "title": "대답 0-A",
+   "lines": [
+    {
+     "name": "아이크",
+     "text": "알고 있어.\n난 약속을 어기지 않을 거야.",
+     "face": "IKE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_IKE_RECV_0_B",
+   "group": "아이크",
+   "title": "대답 0-B",
+   "lines": [
+    {
+     "name": "아이크",
+     "text": "그러자.\n떨어지지 않는 편이 좋겠어.",
+     "face": "IKE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_IKE_RECV_0_C",
+   "group": "아이크",
+   "title": "대답 0-C",
+   "lines": [
+    {
+     "name": "아이크",
+     "text": "그래, 난 아직 할 수 있어.\n넌 아직 괜찮아?",
+     "face": "IKE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_IKE_SEND_0_A",
+   "group": "아이크",
+   "title": "말 걸기 0-A",
+   "lines": [
+    {
+     "name": "아이크",
+     "text": "○○,\n난 네가 죽게 두지 않을 거야.\n떨어지면 안 된다?",
+     "face": "IKE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_IKE_SEND_0_B",
+   "group": "아이크",
+   "title": "말 걸기 0-B",
+   "lines": [
+    {
+     "name": "아이크",
+     "text": "○○,\n내 등을 맡겨도 될까?",
+     "face": "IKE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_IKE_SEND_0_C",
+   "group": "아이크",
+   "title": "말 걸기 0-C",
+   "lines": [
+    {
+     "name": "아이크",
+     "text": "○○, 무사해?",
+     "face": "IKE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_IKE_SEND_10_A",
+   "group": "아이크",
+   "title": "말 걸기 10-A",
+   "lines": [
+    {
+     "name": "아이크",
+     "text": "○○ 경,\n난 네가 죽게 두지 않을 거야.\n떨어지지 말아 줘.",
+     "face": "IKE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_IKE_SEND_10_B",
+   "group": "아이크",
+   "title": "말 걸기 10-B",
+   "lines": [
+    {
+     "name": "아이크",
+     "text": "○○ 경,\n내 등을 맡겨도 될까?",
+     "face": "IKE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_IKE_SEND_10_C",
+   "group": "아이크",
+   "title": "말 걸기 10-C",
+   "lines": [
+    {
+     "name": "아이크",
+     "text": "○○경, 무사해?",
+     "face": "IKE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_IKE_SEND_1_A",
+   "group": "아이크",
+   "title": "말 걸기 1-A",
+   "lines": [
+    {
+     "name": "아이크",
+     "text": "타나스 공,\n난 네가 죽게 두지 않을 거야.\n떨어지면 안 된다?",
+     "face": "IKE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_IKE_SEND_1_B",
+   "group": "아이크",
+   "title": "말 걸기 1-B",
+   "lines": [
+    {
+     "name": "아이크",
+     "text": "타나스 공,\n내 등을 맡겨도 될까?",
+     "face": "IKE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_IKE_SEND_1_C",
+   "group": "아이크",
+   "title": "말 걸기 1-C",
+   "lines": [
+    {
+     "name": "아이크",
+     "text": "타나스 공, 무사해?",
+     "face": "IKE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_IKE_SEND_2_A",
+   "group": "아이크",
+   "title": "말 걸기 2-A",
+   "lines": [
+    {
+     "name": "아이크",
+     "text": "사자왕,\n난 네가 죽게 두지 않을 거야.\n떨어지지 말아 줘.",
+     "face": "IKE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_IKE_SEND_2_B",
+   "group": "아이크",
+   "title": "말 걸기 2-B",
+   "lines": [
+    {
+     "name": "아이크",
+     "text": "사자왕,\n내 등을 맡겨도 될까?",
+     "face": "IKE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_IKE_SEND_2_C",
+   "group": "아이크",
+   "title": "말 걸기 2-C",
+   "lines": [
+    {
+     "name": "아이크",
+     "text": "사자왕,무사해?",
+     "face": "IKE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_IKE_SEND_3_A",
+   "group": "아이크",
+   "title": "말 걸기 3-A",
+   "lines": [
+    {
+     "name": "아이크",
+     "text": "○○ 왕자,\n난 네가 죽게 두지 않을 거야.\n떨어지면 안 된다?",
+     "face": "IKE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_IKE_SEND_3_B",
+   "group": "아이크",
+   "title": "말 걸기 3-B",
+   "lines": [
+    {
+     "name": "아이크",
+     "text": "○○ 왕자,\n내 등을 맡겨도 될까?",
+     "face": "IKE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_IKE_SEND_3_C",
+   "group": "아이크",
+   "title": "말 걸기 3-C",
+   "lines": [
+    {
+     "name": "아이크",
+     "text": "○○ 왕자,무사해?",
+     "face": "IKE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_IKE_SEND_4_A",
+   "group": "아이크",
+   "title": "말 걸기 4-A",
+   "lines": [
+    {
+     "name": "아이크",
+     "text": "○○ 공,\n난 네가 죽게 두지 않을 거야.\n떨어지면 안 된다?",
+     "face": "IKE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_IKE_SEND_4_B",
+   "group": "아이크",
+   "title": "말 걸기 4-B",
+   "lines": [
+    {
+     "name": "아이크",
+     "text": "○○ 공,\n내 등을 맡겨도 될까?",
+     "face": "IKE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_IKE_SEND_4_C",
+   "group": "아이크",
+   "title": "말 걸기 4-C",
+   "lines": [
+    {
+     "name": "아이크",
+     "text": "○○ 공,무사해?",
+     "face": "IKE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_IKE_SEND_5_A",
+   "group": "아이크",
+   "title": "말 걸기 5-A",
+   "lines": [
+    {
+     "name": "아이크",
+     "text": "○○ 장군,\n난 네가 죽게 두지 않을 거야.\n떨어지지 말아 줘.",
+     "face": "IKE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_IKE_SEND_5_B",
+   "group": "아이크",
+   "title": "말 걸기 5-B",
+   "lines": [
+    {
+     "name": "아이크",
+     "text": "○○ 장군,\n내 등을 맡겨도 될까?",
+     "face": "IKE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_IKE_SEND_5_C",
+   "group": "아이크",
+   "title": "말 걸기 5-C",
+   "lines": [
+    {
+     "name": "아이크",
+     "text": "○○ 장군, 무사해?",
+     "face": "IKE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_IKE_SEND_6_A",
+   "group": "아이크",
+   "title": "말 걸기 6-A",
+   "lines": [
+    {
+     "name": "아이크",
+     "text": "응왕,\n난 네가 죽게 두지 않을 거야.\n떨어지지 말아 줘.",
+     "face": "IKE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_IKE_SEND_6_B",
+   "group": "아이크",
+   "title": "말 걸기 6-B",
+   "lines": [
+    {
+     "name": "아이크",
+     "text": "응왕,\n내 등을 맡겨도 될까?",
+     "face": "IKE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_IKE_SEND_6_C",
+   "group": "아이크",
+   "title": "말 걸기 6-C",
+   "lines": [
+    {
+     "name": "아이크",
+     "text": "응왕, 무사해?",
+     "face": "IKE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_IKE_SEND_7_A",
+   "group": "아이크",
+   "title": "말 걸기 7-A",
+   "lines": [
+    {
+     "name": "아이크",
+     "text": "○○ 여왕,\n난 네가 죽게 두지 않을 거야.\n떨어지지 말아 줘.",
+     "face": "IKE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_IKE_SEND_7_B",
+   "group": "아이크",
+   "title": "말 걸기 7-B",
+   "lines": [
+    {
+     "name": "아이크",
+     "text": "○○ 여왕,\n내 등을 맡겨도 될까?",
+     "face": "IKE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_IKE_SEND_7_C",
+   "group": "아이크",
+   "title": "말 걸기 7-C",
+   "lines": [
+    {
+     "name": "아이크",
+     "text": "○○ 여왕, 무사해?",
+     "face": "IKE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_IKE_SEND_8_A",
+   "group": "아이크",
+   "title": "말 걸기 8-A",
+   "lines": [
+    {
+     "name": "아이크",
+     "text": "아왕,\n난 네가 죽게 두지 않을 거야.\n떨어지면 안 된다?",
+     "face": "IKE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_IKE_SEND_8_B",
+   "group": "아이크",
+   "title": "말 걸기 8-B",
+   "lines": [
+    {
+     "name": "아이크",
+     "text": "아왕,\n내 등을 맡겨도 될까?",
+     "face": "IKE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_IKE_SEND_8_C",
+   "group": "아이크",
+   "title": "말 걸기 8-C",
+   "lines": [
+    {
+     "name": "아이크",
+     "text": "아왕, 무사해?",
+     "face": "IKE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_IKE_SEND_9_A",
+   "group": "아이크",
+   "title": "말 걸기 9-A",
+   "lines": [
+    {
+     "name": "아이크",
+     "text": "○○ 왕,\n난 네가 죽게 두지 않을 거야.\n떨어지지 말아 줘.",
+     "face": "IKE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_IKE_SEND_9_B",
+   "group": "아이크",
+   "title": "말 걸기 9-B",
+   "lines": [
+    {
+     "name": "아이크",
+     "text": "○○ 왕,\n내 등을 맡겨도 될까?",
+     "face": "IKE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_IKE_SEND_9_C",
+   "group": "아이크",
+   "title": "말 걸기 9-C",
+   "lines": [
+    {
+     "name": "아이크",
+     "text": "○○ 왕, 무사해?",
+     "face": "IKE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_OLIVER_RECV_0_A",
+   "group": "올리버",
+   "title": "대답 0-A",
+   "lines": [
+    {
+     "name": "올리버",
+     "text": "이 세상에 미와 사랑이 있는 한…\n올리버는 영원토록 불멸하리!",
+     "face": "OLIVER"
+    }
+   ]
+  },
+  {
+   "id": "MMY_OLIVER_RECV_0_B",
+   "group": "올리버",
+   "title": "대답 0-B",
+   "lines": [
+    {
+     "name": "올리버",
+     "text": "그 소원, 이루어 주지.\n그 또한 나의 소원이기도 하니.",
+     "face": "OLIVER"
+    }
+   ]
+  },
+  {
+   "id": "MMY_OLIVER_RECV_0_C",
+   "group": "올리버",
+   "title": "대답 0-C",
+   "lines": [
+    {
+     "name": "올리버",
+     "text": "오오, 걱정 말도록.\n내 훌륭한 미모는\n조금도 손상되지 않았으니 말일세.",
+     "face": "OLIVER"
+    }
+   ]
+  },
+  {
+   "id": "MMY_OLIVER_SEND_0_A",
+   "group": "올리버",
+   "title": "말 걸기 0-A",
+   "lines": [
+    {
+     "name": "올리버",
+     "text": "○○여,\n내 궁극의 찬미자여.\n그대는 나의 보물… 죽지 말게나.",
+     "face": "OLIVER"
+    }
+   ]
+  },
+  {
+   "id": "MMY_OLIVER_SEND_0_B",
+   "group": "올리버",
+   "title": "말 걸기 0-B",
+   "lines": [
+    {
+     "name": "올리버",
+     "text": "오오, ○○!\n미의 공유자여.\n나와 함께 화려하게 싸우세.",
+     "face": "OLIVER"
+    }
+   ]
+  },
+  {
+   "id": "MMY_OLIVER_SEND_0_C",
+   "group": "올리버",
+   "title": "말 걸기 0-C",
+   "lines": [
+    {
+     "name": "올리버",
+     "text": "오오, 미의 동포\n○○여!\n어디 다친 곳은 없는가?",
+     "face": "OLIVER"
+    }
+   ]
+  },
+  {
+   "id": "MMY_OLIVER_SEND_1_A",
+   "group": "올리버",
+   "title": "말 걸기 1-A",
+   "lines": [
+    {
+     "name": "올리버",
+     "text": "○○ 여왕,\n내 궁극의 찬미자여.\n그대는 나의 보물… 죽지 말게나.",
+     "face": "OLIVER"
+    }
+   ]
+  },
+  {
+   "id": "MMY_OLIVER_SEND_1_B",
+   "group": "올리버",
+   "title": "말 걸기 1-B",
+   "lines": [
+    {
+     "name": "올리버",
+     "text": "오오, ○○ 여왕!\n미의 공유자여.\n나와 함께 화려하게 싸우세.",
+     "face": "OLIVER"
+    }
+   ]
+  },
+  {
+   "id": "MMY_OLIVER_SEND_1_C",
+   "group": "올리버",
+   "title": "말 걸기 1-C",
+   "lines": [
+    {
+     "name": "올리버",
+     "text": "오오, 미의 동포\n○○ 여왕이여!\n어디 다친 곳은 없는가?",
+     "face": "OLIVER"
+    }
+   ]
+  },
+  {
+   "id": "MMY_OLIVER_SEND_2_A",
+   "group": "올리버",
+   "title": "말 걸기 2-A",
+   "lines": [
+    {
+     "name": "올리버",
+     "text": "사자왕,\n내 궁극의 찬미자여.\n그대는 나의 보물… 죽지 말게나.",
+     "face": "OLIVER"
+    }
+   ]
+  },
+  {
+   "id": "MMY_OLIVER_SEND_2_B",
+   "group": "올리버",
+   "title": "말 걸기 2-B",
+   "lines": [
+    {
+     "name": "올리버",
+     "text": "오오, 사자왕!\n미의 공유자여.\n나와 함께 화려하게 싸우세.",
+     "face": "OLIVER"
+    }
+   ]
+  },
+  {
+   "id": "MMY_OLIVER_SEND_2_C",
+   "group": "올리버",
+   "title": "말 걸기 2-C",
+   "lines": [
+    {
+     "name": "올리버",
+     "text": "오오, 미의 동포\n사자왕이여!\n어디 다친 곳은 없는가?",
+     "face": "OLIVER"
+    }
+   ]
+  },
+  {
+   "id": "MMY_OLIVER_SEND_3_A",
+   "group": "올리버",
+   "title": "말 걸기 3-A",
+   "lines": [
+    {
+     "name": "올리버",
+     "text": "용왕자,\n내 궁극의 찬미자여.\n그대는 나의 보물… 죽지 말게나.",
+     "face": "OLIVER"
+    }
+   ]
+  },
+  {
+   "id": "MMY_OLIVER_SEND_3_B",
+   "group": "올리버",
+   "title": "말 걸기 3-B",
+   "lines": [
+    {
+     "name": "올리버",
+     "text": "오오, 용왕자!\n미의 공유자여.\n나와 함께 화려하게 싸우세.",
+     "face": "OLIVER"
+    }
+   ]
+  },
+  {
+   "id": "MMY_OLIVER_SEND_3_C",
+   "group": "올리버",
+   "title": "말 걸기 3-C",
+   "lines": [
+    {
+     "name": "올리버",
+     "text": "오오, 미의 동포\n용왕자여!\n어디 다친 곳은 없는가?",
+     "face": "OLIVER"
+    }
+   ]
+  },
+  {
+   "id": "MMY_OLIVER_SEND_4_A",
+   "group": "올리버",
+   "title": "말 걸기 4-A",
+   "lines": [
+    {
+     "name": "올리버",
+     "text": "황제 사나키시여,\n내 궁극의 찬미자.\n당신은 나의 보물… 죽지 마시길.",
+     "face": "OLIVER"
+    }
+   ]
+  },
+  {
+   "id": "MMY_OLIVER_SEND_4_B",
+   "group": "올리버",
+   "title": "말 걸기 4-B",
+   "lines": [
+    {
+     "name": "올리버",
+     "text": "오오, 황제 사나키님!\n미의 공유자시여.\n저와 함께 화려하게 싸웁시다.",
+     "face": "OLIVER"
+    }
+   ]
+  },
+  {
+   "id": "MMY_OLIVER_SEND_4_C",
+   "group": "올리버",
+   "title": "말 걸기 4-C",
+   "lines": [
+    {
+     "name": "올리버",
+     "text": "오오, 미의 동포\n황제 사나키시여!\n무사하신지요?",
+     "face": "OLIVER"
+    }
+   ]
+  },
+  {
+   "id": "MMY_OLIVER_SEND_5_A",
+   "group": "올리버",
+   "title": "말 걸기 5-A",
+   "lines": [
+    {
+     "name": "올리버",
+     "text": "응왕,\n내 궁극의 찬미자여.\n그대는 나의 보물… 죽지 말게나.",
+     "face": "OLIVER"
+    }
+   ]
+  },
+  {
+   "id": "MMY_OLIVER_SEND_5_B",
+   "group": "올리버",
+   "title": "말 걸기 5-B",
+   "lines": [
+    {
+     "name": "올리버",
+     "text": "오오, 응왕!\n미의 공유자여.\n나와 함께 화려하게 싸우세.",
+     "face": "OLIVER"
+    }
+   ]
+  },
+  {
+   "id": "MMY_OLIVER_SEND_5_C",
+   "group": "올리버",
+   "title": "말 걸기 5-C",
+   "lines": [
+    {
+     "name": "올리버",
+     "text": "오오, 미의 동포\n응왕이여!\n어디 다친 곳은 없는가?",
+     "face": "OLIVER"
+    }
+   ]
+  },
+  {
+   "id": "MMY_OLIVER_SEND_6_A",
+   "group": "올리버",
+   "title": "말 걸기 6-A",
+   "lines": [
+    {
+     "name": "올리버",
+     "text": "○○ 왕이여,\n내 궁극의 찬미자여.\n그대는 나의 보물… 죽지 말게나.",
+     "face": "OLIVER"
+    }
+   ]
+  },
+  {
+   "id": "MMY_OLIVER_SEND_6_B",
+   "group": "올리버",
+   "title": "말 걸기 6-B",
+   "lines": [
+    {
+     "name": "올리버",
+     "text": "오오, ○○ 왕!\n미의 공유자여.\n나와 함께 화려하게 싸우세.",
+     "face": "OLIVER"
+    }
+   ]
+  },
+  {
+   "id": "MMY_OLIVER_SEND_6_C",
+   "group": "올리버",
+   "title": "말 걸기 6-C",
+   "lines": [
+    {
+     "name": "올리버",
+     "text": "오오, 미의 동포\n○○ 왕이여!\n어디 다친 곳은 없는가?",
+     "face": "OLIVER"
+    }
+   ]
+  },
+  {
+   "id": "MMY_OLIVER_SEND_7_A",
+   "group": "올리버",
+   "title": "말 걸기 7-A",
+   "lines": [
+    {
+     "name": "올리버",
+     "text": "나의 작은 새,\n궁극의 미모의 체현자여.\n그대는 나의 보물… 죽지 말게나.",
+     "face": "OLIVER"
+    }
+   ]
+  },
+  {
+   "id": "MMY_OLIVER_SEND_7_B",
+   "group": "올리버",
+   "title": "말 걸기 7-B",
+   "lines": [
+    {
+     "name": "올리버",
+     "text": "오오, 나의 작은 새!\n비할 데 없는 미의 화신이여.\n나와 함께 화려하게 싸우세.",
+     "face": "OLIVER"
+    }
+   ]
+  },
+  {
+   "id": "MMY_OLIVER_SEND_7_C",
+   "group": "올리버",
+   "title": "말 걸기 7-C",
+   "lines": [
+    {
+     "name": "올리버",
+     "text": "오오, 가련하고도\n사랑스러운 나의 작은 새여!\n어디 다친 곳은 없는가?",
+     "face": "OLIVER"
+    }
+   ]
+  },
+  {
+   "id": "MMY_OLIVER_SEND_8_A",
+   "group": "올리버",
+   "title": "말 걸기 8-A",
+   "lines": [
+    {
+     "name": "올리버",
+     "text": "○○ 경,\n내 궁극의 찬미자여.\n그대는 나의 보물… 죽지 말게나.",
+     "face": "OLIVER"
+    }
+   ]
+  },
+  {
+   "id": "MMY_OLIVER_SEND_8_B",
+   "group": "올리버",
+   "title": "말 걸기 8-B",
+   "lines": [
+    {
+     "name": "올리버",
+     "text": "오오, ○○ 경!\n미의 공유자여.\n나와 함께 화려하게 싸우세.",
+     "face": "OLIVER"
+    }
+   ]
+  },
+  {
+   "id": "MMY_OLIVER_SEND_8_C",
+   "group": "올리버",
+   "title": "말 걸기 8-C",
+   "lines": [
+    {
+     "name": "올리버",
+     "text": "오오, 미의 동포\n○○ 경!\n어디 다친 곳은 없는가?",
+     "face": "OLIVER"
+    }
+   ]
+  },
+  {
+   "id": "MMY_OLUGH_RECV_0_A",
+   "group": "오르그",
+   "title": "대답 0-A",
+   "lines": [
+    {
+     "name": "오르그",
+     "text": "Aratda. ne tteutdaero haji.",
+     "face": "OLUGH",
+     "ancient": [
+      [
+       0,
+       27
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "MMY_OLUGH_RECV_0_B",
+   "group": "오르그",
+   "title": "대답 0-B",
+   "lines": [
+    {
+     "name": "오르그",
+     "text": "Nan sanggwaneopda.",
+     "face": "OLUGH",
+     "ancient": [
+      [
+       0,
+       18
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "MMY_OLUGH_RECV_0_C",
+   "group": "오르그",
+   "title": "대답 0-C",
+   "lines": [
+    {
+     "name": "오르그",
+     "text": "Nan gwaenchanta...",
+     "face": "OLUGH",
+     "ancient": [
+      [
+       0,
+       18
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "MMY_OLUGH_SEND_0_A",
+   "group": "오르그",
+   "title": "말 걸기 0-A",
+   "lines": [
+    {
+     "name": "오르그",
+     "text": "Neol Jukge duji anketda.",
+     "face": "OLUGH",
+     "ancient": [
+      [
+       0,
+       24
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "MMY_OLUGH_SEND_0_B",
+   "group": "오르그",
+   "title": "말 걸기 0-B",
+   "lines": [
+    {
+     "name": "오르그",
+     "text": "Hamkke ssauji ankenna?",
+     "face": "OLUGH",
+     "ancient": [
+      [
+       0,
+       22
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "MMY_OLUGH_SEND_0_C",
+   "group": "오르그",
+   "title": "말 걸기 0-C",
+   "lines": [
+    {
+     "name": "오르그",
+     "text": "......musahanga?",
+     "face": "OLUGH",
+     "ancient": [
+      [
+       0,
+       16
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "MMY_OSCAR_RECV_0_A",
+   "group": "오스카",
+   "title": "대답 0-A",
+   "lines": [
+    {
+     "name": "오스카",
+     "text": "약속할게.\n언제나 같이 있겠다고……",
+     "face": "OSCAR"
+    }
+   ]
+  },
+  {
+   "id": "MMY_OSCAR_RECV_0_B",
+   "group": "오스카",
+   "title": "대답 0-B",
+   "lines": [
+    {
+     "name": "오스카",
+     "text": "그래, 기꺼이.\n힘을 합치는 편이 유리할 거야.",
+     "face": "OSCAR"
+    }
+   ]
+  },
+  {
+   "id": "MMY_OSCAR_RECV_0_C",
+   "group": "오스카",
+   "title": "대답 0-C",
+   "lines": [
+    {
+     "name": "오스카",
+     "text": "아직은 괜찮아.\n무슨 일이 생기면, 부탁할게.",
+     "face": "OSCAR"
+    }
+   ]
+  },
+  {
+   "id": "MMY_OSCAR_RECV_1_A",
+   "group": "오스카",
+   "title": "대답 1-A",
+   "lines": [
+    {
+     "name": "오스카",
+     "text": "약속드리겠습니다.\n언제나 함께 있겠다고……",
+     "face": "OSCAR"
+    }
+   ]
+  },
+  {
+   "id": "MMY_OSCAR_RECV_1_B",
+   "group": "오스카",
+   "title": "대답 1-B",
+   "lines": [
+    {
+     "name": "오스카",
+     "text": "당연히 좋습니다.\n힘을 합치는 편이 유리할 테니까요.",
+     "face": "OSCAR"
+    }
+   ]
+  },
+  {
+   "id": "MMY_OSCAR_RECV_1_C",
+   "group": "오스카",
+   "title": "대답 1-C",
+   "lines": [
+    {
+     "name": "오스카",
+     "text": "아직은 괜찮습니다.\n무슨 일이 생기면… 부탁드릴게요.",
+     "face": "OSCAR"
+    }
+   ]
+  },
+  {
+   "id": "MMY_OSCAR_SEND_0_A",
+   "group": "오스카",
+   "title": "말 걸기 0-A",
+   "lines": [
+    {
+     "name": "오스카",
+     "text": "○○,\n난 싸움이 두렵지 않아.\n하지만… 널 잃는 건 두려워.",
+     "face": "OSCAR"
+    },
+    {
+     "name": "오스카",
+     "text": "제발……… 다치지 마.",
+     "face": "OSCAR"
+    }
+   ]
+  },
+  {
+   "id": "MMY_OSCAR_SEND_0_B",
+   "group": "오스카",
+   "title": "말 걸기 0-B",
+   "lines": [
+    {
+     "name": "오스카",
+     "text": "○○,\n주제넘을 수도 있지만\n나와 함께 싸워 줄래?",
+     "face": "OSCAR"
+    }
+   ]
+  },
+  {
+   "id": "MMY_OSCAR_SEND_0_C",
+   "group": "오스카",
+   "title": "말 걸기 0-C",
+   "lines": [
+    {
+     "name": "오스카",
+     "text": "예상 이상으로 적이 강한걸……\n○○, 무사해?",
+     "face": "OSCAR"
+    }
+   ]
+  },
+  {
+   "id": "MMY_OSCAR_SEND_10_A",
+   "group": "오스카",
+   "title": "말 걸기 10-A",
+   "lines": [
+    {
+     "name": "오스카",
+     "text": "○○ 공주님,\n저는 싸움이 두렵지 않습니다.\n하지만… 당신을 잃는 건 두려워요.",
+     "face": "OSCAR"
+    },
+    {
+     "name": "오스카",
+     "text": "부디……… 다치지 마시길.",
+     "face": "OSCAR"
+    }
+   ]
+  },
+  {
+   "id": "MMY_OSCAR_SEND_10_B",
+   "group": "오스카",
+   "title": "말 걸기 10-B",
+   "lines": [
+    {
+     "name": "오스카",
+     "text": "○○ 공주님,\n주제넘을 수도 있지만\n저와 함께 싸워 주실 수 있겠습니까?",
+     "face": "OSCAR"
+    }
+   ]
+  },
+  {
+   "id": "MMY_OSCAR_SEND_10_C",
+   "group": "오스카",
+   "title": "말 걸기 10-C",
+   "lines": [
+    {
+     "name": "오스카",
+     "text": "예상 이상으로 적이 강하군요……\n○○ 공주님, 무사하십니까?",
+     "face": "OSCAR"
+    }
+   ]
+  },
+  {
+   "id": "MMY_OSCAR_SEND_1_A",
+   "group": "오스카",
+   "title": "말 걸기 1-A",
+   "lines": [
+    {
+     "name": "오스카",
+     "text": "○○님,\n저는 싸움이 두렵지 않습니다.\n하지만… 당신을 잃는 건 두려워요.",
+     "face": "OSCAR"
+    },
+    {
+     "name": "오스카",
+     "text": "부디……… 다치지 마시길.",
+     "face": "OSCAR"
+    }
+   ]
+  },
+  {
+   "id": "MMY_OSCAR_SEND_1_B",
+   "group": "오스카",
+   "title": "말 걸기 1-B",
+   "lines": [
+    {
+     "name": "오스카",
+     "text": "○○님,\n주제넘을 수도 있지만\n저와 함께 싸워 주실 수 있겠습니까?",
+     "face": "OSCAR"
+    }
+   ]
+  },
+  {
+   "id": "MMY_OSCAR_SEND_1_C",
+   "group": "오스카",
+   "title": "말 걸기 1-C",
+   "lines": [
+    {
+     "name": "오스카",
+     "text": "예상 이상으로 적이 강하군요……\n○○님, 무사하십니까?",
+     "face": "OSCAR"
+    }
+   ]
+  },
+  {
+   "id": "MMY_OSCAR_SEND_2_A",
+   "group": "오스카",
+   "title": "말 걸기 2-A",
+   "lines": [
+    {
+     "name": "오스카",
+     "text": "타나스 공,\n저는 싸움이 두렵지 않습니다.\n하지만… 당신을 잃는 건 두려워요.",
+     "face": "OSCAR"
+    },
+    {
+     "name": "오스카",
+     "text": "부디……… 다치지 마시길.",
+     "face": "OSCAR"
+    }
+   ]
+  },
+  {
+   "id": "MMY_OSCAR_SEND_2_B",
+   "group": "오스카",
+   "title": "말 걸기 2-B",
+   "lines": [
+    {
+     "name": "오스카",
+     "text": "타나스 공,\n주제넘을 수도 있지만\n저와 함께 싸워 주실 수 있겠습니까?",
+     "face": "OSCAR"
+    }
+   ]
+  },
+  {
+   "id": "MMY_OSCAR_SEND_2_C",
+   "group": "오스카",
+   "title": "말 걸기 2-C",
+   "lines": [
+    {
+     "name": "오스카",
+     "text": "예상 이상으로 적이 강하군요……\n타나스 공, 무사하십니까?",
+     "face": "OSCAR"
+    }
+   ]
+  },
+  {
+   "id": "MMY_OSCAR_SEND_3_A",
+   "group": "오스카",
+   "title": "말 걸기 3-A",
+   "lines": [
+    {
+     "name": "오스카",
+     "text": "○○ 왕자님,\n저는 싸움이 두렵지 않습니다.\n하지만… 당신을 잃는 건 두려워요.",
+     "face": "OSCAR"
+    },
+    {
+     "name": "오스카",
+     "text": "부디……… 다치지 마시길.",
+     "face": "OSCAR"
+    }
+   ]
+  },
+  {
+   "id": "MMY_OSCAR_SEND_3_B",
+   "group": "오스카",
+   "title": "말 걸기 3-B",
+   "lines": [
+    {
+     "name": "오스카",
+     "text": "○○ 왕자님,\n주제넘을 수도 있지만\n저와 함께 싸워 주실 수 있겠습니까?",
+     "face": "OSCAR"
+    }
+   ]
+  },
+  {
+   "id": "MMY_OSCAR_SEND_3_C",
+   "group": "오스카",
+   "title": "말 걸기 3-C",
+   "lines": [
+    {
+     "name": "오스카",
+     "text": "예상 이상으로 적이 강하군요……\n○○ 왕자님, 무사하십니까?",
+     "face": "OSCAR"
+    }
+   ]
+  },
+  {
+   "id": "MMY_OSCAR_SEND_4_A",
+   "group": "오스카",
+   "title": "말 걸기 4-A",
+   "lines": [
+    {
+     "name": "오스카",
+     "text": "○○ 공,\n저는 싸움이 두렵지 않습니다.\n하지만… 당신을 잃는 건 두려워요.",
+     "face": "OSCAR"
+    },
+    {
+     "name": "오스카",
+     "text": "부디……… 다치지 마시길.",
+     "face": "OSCAR"
+    }
+   ]
+  },
+  {
+   "id": "MMY_OSCAR_SEND_4_B",
+   "group": "오스카",
+   "title": "말 걸기 4-B",
+   "lines": [
+    {
+     "name": "오스카",
+     "text": "○○ 공,\n주제넘을 수도 있지만\n저와 함께 싸워 주실 수 있겠습니까?",
+     "face": "OSCAR"
+    }
+   ]
+  },
+  {
+   "id": "MMY_OSCAR_SEND_4_C",
+   "group": "오스카",
+   "title": "말 걸기 4-C",
+   "lines": [
+    {
+     "name": "오스카",
+     "text": "예상 이상으로 적이 강하군요……\n○○ 공, 무사하십니까?",
+     "face": "OSCAR"
+    }
+   ]
+  },
+  {
+   "id": "MMY_OSCAR_SEND_5_A",
+   "group": "오스카",
+   "title": "말 걸기 5-A",
+   "lines": [
+    {
+     "name": "오스카",
+     "text": "○○ 장군님,\n저는 싸움이 두렵지 않습니다.\n하지만… 당신을 잃는 건 두려워요.",
+     "face": "OSCAR"
+    },
+    {
+     "name": "오스카",
+     "text": "부디……… 다치지 마시길.",
+     "face": "OSCAR"
+    }
+   ]
+  },
+  {
+   "id": "MMY_OSCAR_SEND_5_B",
+   "group": "오스카",
+   "title": "말 걸기 5-B",
+   "lines": [
+    {
+     "name": "오스카",
+     "text": "○○ 장군님,\n주제넘을 수도 있지만\n저와 함께 싸워 주실 수 있겠습니까?",
+     "face": "OSCAR"
+    }
+   ]
+  },
+  {
+   "id": "MMY_OSCAR_SEND_5_C",
+   "group": "오스카",
+   "title": "말 걸기 5-C",
+   "lines": [
+    {
+     "name": "오스카",
+     "text": "예상 이상으로 적이 강하군요……\n○○ 장군님, 무사하십니까?",
+     "face": "OSCAR"
+    }
+   ]
+  },
+  {
+   "id": "MMY_OSCAR_SEND_6_A",
+   "group": "오스카",
+   "title": "말 걸기 6-A",
+   "lines": [
+    {
+     "name": "오스카",
+     "text": "○○씨,\n저는 싸움이 두렵지 않습니다.\n하지만… 당신을 잃는 건 두려워요.",
+     "face": "OSCAR"
+    },
+    {
+     "name": "오스카",
+     "text": "부디……… 다치지 마시길.",
+     "face": "OSCAR"
+    }
+   ]
+  },
+  {
+   "id": "MMY_OSCAR_SEND_6_B",
+   "group": "오스카",
+   "title": "말 걸기 6-B",
+   "lines": [
+    {
+     "name": "오스카",
+     "text": "○○씨,\n주제넘을 수도 있지만\n저와 함께 싸워 주실 수 있겠습니까?",
+     "face": "OSCAR"
+    }
+   ]
+  },
+  {
+   "id": "MMY_OSCAR_SEND_6_C",
+   "group": "오스카",
+   "title": "말 걸기 6-C",
+   "lines": [
+    {
+     "name": "오스카",
+     "text": "예상 이상으로 적이 강하군요……\n○○씨, 무사하십니까?",
+     "face": "OSCAR"
+    }
+   ]
+  },
+  {
+   "id": "MMY_OSCAR_SEND_7_A",
+   "group": "오스카",
+   "title": "말 걸기 7-A",
+   "lines": [
+    {
+     "name": "오스카",
+     "text": "응왕님,\n저는 싸움이 두렵지 않습니다.\n하지만… 당신을 잃는 건 두려워요.",
+     "face": "OSCAR"
+    },
+    {
+     "name": "오스카",
+     "text": "부디……… 다치지 마시길.",
+     "face": "OSCAR"
+    }
+   ]
+  },
+  {
+   "id": "MMY_OSCAR_SEND_7_B",
+   "group": "오스카",
+   "title": "말 걸기 7-B",
+   "lines": [
+    {
+     "name": "오스카",
+     "text": "응왕님,\n주제넘을 수도 있지만\n저와 함께 싸워 주실 수 있겠습니까?",
+     "face": "OSCAR"
+    }
+   ]
+  },
+  {
+   "id": "MMY_OSCAR_SEND_7_C",
+   "group": "오스카",
+   "title": "말 걸기 7-C",
+   "lines": [
+    {
+     "name": "오스카",
+     "text": "예상 이상으로 적이 강하군요……\n응왕님, 무사하십니까?",
+     "face": "OSCAR"
+    }
+   ]
+  },
+  {
+   "id": "MMY_OSCAR_SEND_8_A",
+   "group": "오스카",
+   "title": "말 걸기 8-A",
+   "lines": [
+    {
+     "name": "오스카",
+     "text": "아왕님,\n저는 싸움이 두렵지 않습니다.\n하지만… 당신을 잃는 건 두려워요.",
+     "face": "OSCAR"
+    },
+    {
+     "name": "오스카",
+     "text": "부디……… 다치지 마시길.",
+     "face": "OSCAR"
+    }
+   ]
+  },
+  {
+   "id": "MMY_OSCAR_SEND_8_B",
+   "group": "오스카",
+   "title": "말 걸기 8-B",
+   "lines": [
+    {
+     "name": "오스카",
+     "text": "아왕님,\n주제넘을 수도 있지만\n저와 함께 싸워 주실 수 있겠습니까?",
+     "face": "OSCAR"
+    }
+   ]
+  },
+  {
+   "id": "MMY_OSCAR_SEND_8_C",
+   "group": "오스카",
+   "title": "말 걸기 8-C",
+   "lines": [
+    {
+     "name": "오스카",
+     "text": "예상 이상으로 적이 강하군요……\n아왕님, 무사하십니까?",
+     "face": "OSCAR"
+    }
+   ]
+  },
+  {
+   "id": "MMY_OSCAR_SEND_9_A",
+   "group": "오스카",
+   "title": "말 걸기 9-A",
+   "lines": [
+    {
+     "name": "오스카",
+     "text": "○○ 왕,\n저는 싸움이 두렵지 않습니다.\n하지만… 당신을 잃는 건 두려워요.",
+     "face": "OSCAR"
+    },
+    {
+     "name": "오스카",
+     "text": "부디……… 다치지 마시길.",
+     "face": "OSCAR"
+    }
+   ]
+  },
+  {
+   "id": "MMY_OSCAR_SEND_9_B",
+   "group": "오스카",
+   "title": "말 걸기 9-B",
+   "lines": [
+    {
+     "name": "오스카",
+     "text": "○○ 왕,\n주제넘을 수도 있지만\n저와 함께 싸워 주실 수 있겠습니까?",
+     "face": "OSCAR"
+    }
+   ]
+  },
+  {
+   "id": "MMY_OSCAR_SEND_9_C",
+   "group": "오스카",
+   "title": "말 걸기 9-C",
+   "lines": [
+    {
+     "name": "오스카",
+     "text": "예상 이상으로 적이 강하군요……\n○○ 왕, 무사하십니까?",
+     "face": "OSCAR"
+    }
+   ]
+  },
+  {
+   "id": "MMY_VULCI_RECV_0_A",
+   "group": "우르키",
+   "title": "대답 0-A",
+   "lines": [
+    {
+     "name": "우르키",
+     "text": "그래… 반드시.",
+     "face": "VULCI"
+    }
+   ]
+  },
+  {
+   "id": "MMY_VULCI_RECV_0_B",
+   "group": "우르키",
+   "title": "대답 0-B",
+   "lines": [
+    {
+     "name": "우르키",
+     "text": "……그래, 알겠다.",
+     "face": "VULCI"
+    }
+   ]
+  },
+  {
+   "id": "MMY_VULCI_RECV_0_C",
+   "group": "우르키",
+   "title": "대답 0-C",
+   "lines": [
+    {
+     "name": "우르키",
+     "text": "……딱히 지장은… 없다……",
+     "face": "VULCI"
+    }
+   ]
+  },
+  {
+   "id": "MMY_VULCI_RECV_1_A",
+   "group": "우르키",
+   "title": "대답 1-A",
+   "lines": [
+    {
+     "name": "우르키",
+     "text": "……반드시.",
+     "face": "VULCI"
+    }
+   ]
+  },
+  {
+   "id": "MMY_VULCI_RECV_1_B",
+   "group": "우르키",
+   "title": "대답 1-B",
+   "lines": [
+    {
+     "name": "우르키",
+     "text": "……알겠습니다.",
+     "face": "VULCI"
+    }
+   ]
+  },
+  {
+   "id": "MMY_VULCI_RECV_1_C",
+   "group": "우르키",
+   "title": "대답 1-C",
+   "lines": [
+    {
+     "name": "우르키",
+     "text": "예……",
+     "face": "VULCI"
+    }
+   ]
+  },
+  {
+   "id": "MMY_VULCI_SEND_0_A",
+   "group": "우르키",
+   "title": "말 걸기 0-A",
+   "lines": [
+    {
+     "name": "우르키",
+     "text": "○○……\n함께 살아남아, 귀환을……",
+     "face": "VULCI"
+    }
+   ]
+  },
+  {
+   "id": "MMY_VULCI_SEND_0_B",
+   "group": "우르키",
+   "title": "말 걸기 0-B",
+   "lines": [
+    {
+     "name": "우르키",
+     "text": "○○……\n나도 함께 가도록 하지……",
+     "face": "VULCI"
+    }
+   ]
+  },
+  {
+   "id": "MMY_VULCI_SEND_0_C",
+   "group": "우르키",
+   "title": "말 걸기 0-C",
+   "lines": [
+    {
+     "name": "우르키",
+     "text": "…………\n○○…… 무사한가?",
+     "face": "VULCI"
+    }
+   ]
+  },
+  {
+   "id": "MMY_VULCI_SEND_10_A",
+   "group": "우르키",
+   "title": "말 걸기 10-A",
+   "lines": [
+    {
+     "name": "우르키",
+     "text": "아왕님……\n함께 살아남아, 귀환을……",
+     "face": "VULCI"
+    }
+   ]
+  },
+  {
+   "id": "MMY_VULCI_SEND_10_B",
+   "group": "우르키",
+   "title": "말 걸기 10-B",
+   "lines": [
+    {
+     "name": "우르키",
+     "text": "아왕님……\n저도 함께…………",
+     "face": "VULCI"
+    }
+   ]
+  },
+  {
+   "id": "MMY_VULCI_SEND_10_C",
+   "group": "우르키",
+   "title": "말 걸기 10-C",
+   "lines": [
+    {
+     "name": "우르키",
+     "text": "…………\n아왕님…… 무사하십니까?",
+     "face": "VULCI"
+    }
+   ]
+  },
+  {
+   "id": "MMY_VULCI_SEND_11_A",
+   "group": "우르키",
+   "title": "말 걸기 11-A",
+   "lines": [
+    {
+     "name": "우르키",
+     "text": "○○ 왕자님……\n부디 함께 살아남아, 귀환을……",
+     "face": "VULCI"
+    }
+   ]
+  },
+  {
+   "id": "MMY_VULCI_SEND_11_B",
+   "group": "우르키",
+   "title": "말 걸기 11-B",
+   "lines": [
+    {
+     "name": "우르키",
+     "text": "○○ 왕자님……\n저도 함께…………",
+     "face": "VULCI"
+    }
+   ]
+  },
+  {
+   "id": "MMY_VULCI_SEND_11_C",
+   "group": "우르키",
+   "title": "말 걸기 11-C",
+   "lines": [
+    {
+     "name": "우르키",
+     "text": "…………\n○○ 왕자님…… 무사하십니까?",
+     "face": "VULCI"
+    }
+   ]
+  },
+  {
+   "id": "MMY_VULCI_SEND_12_A",
+   "group": "우르키",
+   "title": "말 걸기 12-A",
+   "lines": [
+    {
+     "name": "우르키",
+     "text": "○○ 공주님……\n부디 함께 살아남아, 귀환을……",
+     "face": "VULCI"
+    }
+   ]
+  },
+  {
+   "id": "MMY_VULCI_SEND_12_B",
+   "group": "우르키",
+   "title": "말 걸기 12-B",
+   "lines": [
+    {
+     "name": "우르키",
+     "text": "○○ 공주님……\n저도 함께…………",
+     "face": "VULCI"
+    }
+   ]
+  },
+  {
+   "id": "MMY_VULCI_SEND_12_C",
+   "group": "우르키",
+   "title": "말 걸기 12-C",
+   "lines": [
+    {
+     "name": "우르키",
+     "text": "…………\n○○ 공주님…… 무사하십니까?",
+     "face": "VULCI"
+    }
+   ]
+  },
+  {
+   "id": "MMY_VULCI_SEND_13_A",
+   "group": "우르키",
+   "title": "말 걸기 13-A",
+   "lines": [
+    {
+     "name": "우르키",
+     "text": "○○ 경……\n부디 함께 살아남아, 귀환을……",
+     "face": "VULCI"
+    }
+   ]
+  },
+  {
+   "id": "MMY_VULCI_SEND_13_B",
+   "group": "우르키",
+   "title": "말 걸기 13-B",
+   "lines": [
+    {
+     "name": "우르키",
+     "text": "○○ 경……\n저도 함께…………",
+     "face": "VULCI"
+    }
+   ]
+  },
+  {
+   "id": "MMY_VULCI_SEND_13_C",
+   "group": "우르키",
+   "title": "말 걸기 13-C",
+   "lines": [
+    {
+     "name": "우르키",
+     "text": "…………\n○○ 경…… 무사하십니까?",
+     "face": "VULCI"
+    }
+   ]
+  },
+  {
+   "id": "MMY_VULCI_SEND_14_A",
+   "group": "우르키",
+   "title": "말 걸기 14-A",
+   "lines": [
+    {
+     "name": "우르키",
+     "text": "○○ 왕……\n함께 살아남아, 귀환을……",
+     "face": "VULCI"
+    }
+   ]
+  },
+  {
+   "id": "MMY_VULCI_SEND_14_B",
+   "group": "우르키",
+   "title": "말 걸기 14-B",
+   "lines": [
+    {
+     "name": "우르키",
+     "text": "○○ 왕……\n저도 함께…………",
+     "face": "VULCI"
+    }
+   ]
+  },
+  {
+   "id": "MMY_VULCI_SEND_14_C",
+   "group": "우르키",
+   "title": "말 걸기 14-C",
+   "lines": [
+    {
+     "name": "우르키",
+     "text": "…………\n○○ 왕…… 무사하십니까?",
+     "face": "VULCI"
+    }
+   ]
+  },
+  {
+   "id": "MMY_VULCI_SEND_15_A",
+   "group": "우르키",
+   "title": "말 걸기 15-A",
+   "lines": [
+    {
+     "name": "우르키",
+     "text": "니알루치님……\n함께 살아남아, 귀환을……",
+     "face": "VULCI"
+    }
+   ]
+  },
+  {
+   "id": "MMY_VULCI_SEND_15_B",
+   "group": "우르키",
+   "title": "말 걸기 15-B",
+   "lines": [
+    {
+     "name": "우르키",
+     "text": "니알루치님……\n저도 함께 가겠습니다……",
+     "face": "VULCI"
+    }
+   ]
+  },
+  {
+   "id": "MMY_VULCI_SEND_15_C",
+   "group": "우르키",
+   "title": "말 걸기 15-C",
+   "lines": [
+    {
+     "name": "우르키",
+     "text": "…………\n니알루치님…… 무사하십니까?",
+     "face": "VULCI"
+    }
+   ]
+  },
+  {
+   "id": "MMY_VULCI_SEND_1_A",
+   "group": "우르키",
+   "title": "말 걸기 1-A",
+   "lines": [
+    {
+     "name": "우르키",
+     "text": "○○ 장군님……\n함께 살아남아, 귀환을……",
+     "face": "VULCI"
+    }
+   ]
+  },
+  {
+   "id": "MMY_VULCI_SEND_1_B",
+   "group": "우르키",
+   "title": "말 걸기 1-B",
+   "lines": [
+    {
+     "name": "우르키",
+     "text": "○○ 장군님……\n저도 함께 가겠습니다……",
+     "face": "VULCI"
+    }
+   ]
+  },
+  {
+   "id": "MMY_VULCI_SEND_1_C",
+   "group": "우르키",
+   "title": "말 걸기 1-C",
+   "lines": [
+    {
+     "name": "우르키",
+     "text": "…………\n○○ 장군님…… 무사하십니까?",
+     "face": "VULCI"
+    }
+   ]
+  },
+  {
+   "id": "MMY_VULCI_SEND_2_A",
+   "group": "우르키",
+   "title": "말 걸기 2-A",
+   "lines": [
+    {
+     "name": "우르키",
+     "text": "○○ 여왕님……\n부디 함께 살아남아, 귀환을……",
+     "face": "VULCI"
+    }
+   ]
+  },
+  {
+   "id": "MMY_VULCI_SEND_2_B",
+   "group": "우르키",
+   "title": "말 걸기 2-B",
+   "lines": [
+    {
+     "name": "우르키",
+     "text": "○○ 여왕님……\n저도 함께…………",
+     "face": "VULCI"
+    }
+   ]
+  },
+  {
+   "id": "MMY_VULCI_SEND_2_C",
+   "group": "우르키",
+   "title": "말 걸기 2-C",
+   "lines": [
+    {
+     "name": "우르키",
+     "text": "…………\n○○ 여왕님…… 무사하십니까?",
+     "face": "VULCI"
+    }
+   ]
+  },
+  {
+   "id": "MMY_VULCI_SEND_3_A",
+   "group": "우르키",
+   "title": "말 걸기 3-A",
+   "lines": [
+    {
+     "name": "우르키",
+     "text": "타나스 공……\n함께 살아남아, 귀환을……",
+     "face": "VULCI"
+    }
+   ]
+  },
+  {
+   "id": "MMY_VULCI_SEND_3_B",
+   "group": "우르키",
+   "title": "말 걸기 3-B",
+   "lines": [
+    {
+     "name": "우르키",
+     "text": "타나스 공……\n나도 함께 가도록 하지……",
+     "face": "VULCI"
+    }
+   ]
+  },
+  {
+   "id": "MMY_VULCI_SEND_3_C",
+   "group": "우르키",
+   "title": "말 걸기 3-C",
+   "lines": [
+    {
+     "name": "우르키",
+     "text": "…………\n타나스 공…… 무사한가?",
+     "face": "VULCI"
+    }
+   ]
+  },
+  {
+   "id": "MMY_VULCI_SEND_4_A",
+   "group": "우르키",
+   "title": "말 걸기 4-A",
+   "lines": [
+    {
+     "name": "우르키",
+     "text": "사자왕님……\n부디 함께 살아남아, 귀환을……",
+     "face": "VULCI"
+    }
+   ]
+  },
+  {
+   "id": "MMY_VULCI_SEND_4_B",
+   "group": "우르키",
+   "title": "말 걸기 4-B",
+   "lines": [
+    {
+     "name": "우르키",
+     "text": "사자왕님……\n저도 함께…………",
+     "face": "VULCI"
+    }
+   ]
+  },
+  {
+   "id": "MMY_VULCI_SEND_4_C",
+   "group": "우르키",
+   "title": "말 걸기 4-C",
+   "lines": [
+    {
+     "name": "우르키",
+     "text": "…………\n사자왕님…… 무사하십니까?",
+     "face": "VULCI"
+    }
+   ]
+  },
+  {
+   "id": "MMY_VULCI_SEND_5_A",
+   "group": "우르키",
+   "title": "말 걸기 5-A",
+   "lines": [
+    {
+     "name": "우르키",
+     "text": "용왕자님……\n부디 함께 살아남아, 귀환을……",
+     "face": "VULCI"
+    }
+   ]
+  },
+  {
+   "id": "MMY_VULCI_SEND_5_B",
+   "group": "우르키",
+   "title": "말 걸기 5-B",
+   "lines": [
+    {
+     "name": "우르키",
+     "text": "용왕자님……\n저도 함께…………",
+     "face": "VULCI"
+    }
+   ]
+  },
+  {
+   "id": "MMY_VULCI_SEND_5_C",
+   "group": "우르키",
+   "title": "말 걸기 5-C",
+   "lines": [
+    {
+     "name": "우르키",
+     "text": "…………\n용왕자님…… 무사하십니까?",
+     "face": "VULCI"
+    }
+   ]
+  },
+  {
+   "id": "MMY_VULCI_SEND_6_A",
+   "group": "우르키",
+   "title": "말 걸기 6-A",
+   "lines": [
+    {
+     "name": "우르키",
+     "text": "황제 ○○님……\n부디 함께 살아남아, 귀환을……",
+     "face": "VULCI"
+    }
+   ]
+  },
+  {
+   "id": "MMY_VULCI_SEND_6_B",
+   "group": "우르키",
+   "title": "말 걸기 6-B",
+   "lines": [
+    {
+     "name": "우르키",
+     "text": "황제 ○○님……\n저도 함께…………",
+     "face": "VULCI"
+    }
+   ]
+  },
+  {
+   "id": "MMY_VULCI_SEND_6_C",
+   "group": "우르키",
+   "title": "말 걸기 6-C",
+   "lines": [
+    {
+     "name": "우르키",
+     "text": "…………\n황제 ○○님…… 무사하십니까?",
+     "face": "VULCI"
+    }
+   ]
+  },
+  {
+   "id": "MMY_VULCI_SEND_7_A",
+   "group": "우르키",
+   "title": "말 걸기 7-A",
+   "lines": [
+    {
+     "name": "우르키",
+     "text": "○○ 공……\n부디 함께 살아남아, 귀환을……",
+     "face": "VULCI"
+    }
+   ]
+  },
+  {
+   "id": "MMY_VULCI_SEND_7_B",
+   "group": "우르키",
+   "title": "말 걸기 7-B",
+   "lines": [
+    {
+     "name": "우르키",
+     "text": "○○ 공……\n저도 함께…………",
+     "face": "VULCI"
+    }
+   ]
+  },
+  {
+   "id": "MMY_VULCI_SEND_7_C",
+   "group": "우르키",
+   "title": "말 걸기 7-C",
+   "lines": [
+    {
+     "name": "우르키",
+     "text": "…………\n○○ 공…… 무사하십니까?",
+     "face": "VULCI"
+    }
+   ]
+  },
+  {
+   "id": "MMY_VULCI_SEND_8_A",
+   "group": "우르키",
+   "title": "말 걸기 8-A",
+   "lines": [
+    {
+     "name": "우르키",
+     "text": "왕……\n아니, 티반……\n함께 살아남아, 귀환하자……",
+     "face": "VULCI"
+    }
+   ]
+  },
+  {
+   "id": "MMY_VULCI_SEND_8_B",
+   "group": "우르키",
+   "title": "말 걸기 8-B",
+   "lines": [
+    {
+     "name": "우르키",
+     "text": "왕이시여……\n저도 함께…………",
+     "face": "VULCI"
+    }
+   ]
+  },
+  {
+   "id": "MMY_VULCI_SEND_8_C",
+   "group": "우르키",
+   "title": "말 걸기 8-C",
+   "lines": [
+    {
+     "name": "우르키",
+     "text": "…………\n왕이시여…… 무사하십니까?",
+     "face": "VULCI"
+    }
+   ]
+  },
+  {
+   "id": "MMY_VULCI_SEND_9_A",
+   "group": "우르키",
+   "title": "말 걸기 9-A",
+   "lines": [
+    {
+     "name": "우르키",
+     "text": "늑대여왕……\n부디 함께 살아남아, 귀환을……",
+     "face": "VULCI"
+    }
+   ]
+  },
+  {
+   "id": "MMY_VULCI_SEND_9_B",
+   "group": "우르키",
+   "title": "말 걸기 9-B",
+   "lines": [
+    {
+     "name": "우르키",
+     "text": "늑대여왕……\n나도 함께…………",
+     "face": "VULCI"
+    }
+   ]
+  },
+  {
+   "id": "MMY_VULCI_SEND_9_C",
+   "group": "우르키",
+   "title": "말 걸기 9-C",
+   "lines": [
+    {
+     "name": "우르키",
+     "text": "…………\n늑대여왕…… 무사한가?",
+     "face": "VULCI"
+    }
+   ]
+  },
+  {
+   "id": "MMY_WUHALADA_RECV_0_A",
+   "group": "우하라다",
+   "title": "대답 0-A",
+   "lines": [
+    {
+     "name": "우하라다",
+     "text": "그래~.\n우하라다도 ○○도\n계속 웃는 얼굴로 있어야 하니까~.",
+     "face": "WUHALADA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_WUHALADA_RECV_0_B",
+   "group": "우하라다",
+   "title": "대답 0-B",
+   "lines": [
+    {
+     "name": "우하라다",
+     "text": "엄청 좋은 생각인걸~.\n둘이서 함께하면 무적일 거야~.",
+     "face": "WUHALADA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_WUHALADA_RECV_0_C",
+   "group": "우하라다",
+   "title": "대답 0-C",
+   "lines": [
+    {
+     "name": "우하라다",
+     "text": "우하라다\n언제나 건강해~.\n걱정은 필요 없다구~.",
+     "face": "WUHALADA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_WUHALADA_SEND_0_A",
+   "group": "우하라다",
+   "title": "말 걸기 0-A",
+   "lines": [
+    {
+     "name": "우하라다",
+     "text": "○○,\n둘이서 살아남는 거야~.\n합쳐서 100살까지 장수해야지~.",
+     "face": "WUHALADA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_WUHALADA_SEND_0_B",
+   "group": "우하라다",
+   "title": "말 걸기 0-B",
+   "lines": [
+    {
+     "name": "우하라다",
+     "text": "○○의 곁에 있을 거야~.\n1명보단 2명이지,\n둘이서 있으면 무적이라구~.",
+     "face": "WUHALADA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_WUHALADA_SEND_0_C",
+   "group": "우하라다",
+   "title": "말 걸기 0-C",
+   "lines": [
+    {
+     "name": "우하라다",
+     "text": "○○~, 무사해~?\n더 할 수 있겠어~?",
+     "face": "WUHALADA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_CAINEGHIS_RECV_0_A",
+   "group": "카이네기스",
+   "title": "대답 0-A",
+   "lines": [
+    {
+     "name": "카이네기스",
+     "text": "그래.\n나도 진심으로 그러길 바라네.",
+     "face": "CAINEGHIS"
+    }
+   ]
+  },
+  {
+   "id": "MMY_CAINEGHIS_RECV_0_B",
+   "group": "카이네기스",
+   "title": "대답 0-B",
+   "lines": [
+    {
+     "name": "카이네기스",
+     "text": "알겠네,\n내 곁에 있는 게 좋을 걸세.",
+     "face": "CAINEGHIS"
+    }
+   ]
+  },
+  {
+   "id": "MMY_CAINEGHIS_RECV_0_C",
+   "group": "카이네기스",
+   "title": "대답 0-C",
+   "lines": [
+    {
+     "name": "카이네기스",
+     "text": "그래, 이 정도론 쓰러지지 않는다.\n우리 백성들을 위해서라도,\n나아가야만 하니……",
+     "face": "CAINEGHIS"
+    }
+   ]
+  },
+  {
+   "id": "MMY_CAINEGHIS_SEND_0_A",
+   "group": "카이네기스",
+   "title": "말 걸기 0-A",
+   "lines": [
+    {
+     "name": "카이네기스",
+     "text": "○○……\n하나만 말해 두지.\n그대는 살게나. 날 위해서라도.",
+     "face": "CAINEGHIS"
+    }
+   ]
+  },
+  {
+   "id": "MMY_CAINEGHIS_SEND_0_B",
+   "group": "카이네기스",
+   "title": "말 걸기 0-B",
+   "lines": [
+    {
+     "name": "카이네기스",
+     "text": "○○,\n싸움이 갈수록 격해지는군.\n괜찮다면 함께 가지 않겠나?",
+     "face": "CAINEGHIS"
+    }
+   ]
+  },
+  {
+   "id": "MMY_CAINEGHIS_SEND_0_C",
+   "group": "카이네기스",
+   "title": "말 걸기 0-C",
+   "lines": [
+    {
+     "name": "카이네기스",
+     "text": "○○, 무사한가?",
+     "face": "CAINEGHIS"
+    }
+   ]
+  },
+  {
+   "id": "MMY_CAINEGHIS_SEND_1_A",
+   "group": "카이네기스",
+   "title": "말 걸기 1-A",
+   "lines": [
+    {
+     "name": "카이네기스",
+     "text": "○○ 공……\n하나만 말해 두지.\n그대는 살아다오. 날 위해서라도.",
+     "face": "CAINEGHIS"
+    }
+   ]
+  },
+  {
+   "id": "MMY_CAINEGHIS_SEND_1_B",
+   "group": "카이네기스",
+   "title": "말 걸기 1-B",
+   "lines": [
+    {
+     "name": "카이네기스",
+     "text": "엘린시아 공,\n싸움이 갈수록 격해지는군.\n괜찮다면 함께 가지 않겠나?",
+     "face": "CAINEGHIS"
+    }
+   ]
+  },
+  {
+   "id": "MMY_CAINEGHIS_SEND_1_C",
+   "group": "카이네기스",
+   "title": "말 걸기 1-C",
+   "lines": [
+    {
+     "name": "카이네기스",
+     "text": "엘린시아 공, 무사한가?",
+     "face": "CAINEGHIS"
+    }
+   ]
+  },
+  {
+   "id": "MMY_CAINEGHIS_SEND_2_A",
+   "group": "카이네기스",
+   "title": "말 걸기 2-A",
+   "lines": [
+    {
+     "name": "카이네기스",
+     "text": "펠레아스 왕……\n하나만 말해 두지.\n그대는 살아다오. 날 위해서라도.",
+     "face": "CAINEGHIS"
+    }
+   ]
+  },
+  {
+   "id": "MMY_CAINEGHIS_SEND_2_B",
+   "group": "카이네기스",
+   "title": "말 걸기 2-B",
+   "lines": [
+    {
+     "name": "카이네기스",
+     "text": "펠레아스 왕,\n싸움이 갈수록 격해지는군.\n괜찮다면 함께 가지 않겠나?",
+     "face": "CAINEGHIS"
+    }
+   ]
+  },
+  {
+   "id": "MMY_CAINEGHIS_SEND_2_C",
+   "group": "카이네기스",
+   "title": "말 걸기 2-C",
+   "lines": [
+    {
+     "name": "카이네기스",
+     "text": "펠레아스 왕, 무사한가?",
+     "face": "CAINEGHIS"
+    }
+   ]
+  },
+  {
+   "id": "MMY_CALILL_RECV_0_A",
+   "group": "카릴",
+   "title": "대답 0-A",
+   "lines": [
+    {
+     "name": "카릴",
+     "text": "걱정 마, 난 안 죽으니까.\n사랑스러운 남편과 딸과……\n당신을 위해서.",
+     "face": "CALILL"
+    }
+   ]
+  },
+  {
+   "id": "MMY_CALILL_RECV_0_B",
+   "group": "카릴",
+   "title": "대답 0-B",
+   "lines": [
+    {
+     "name": "카릴",
+     "text": "그렇게까지 말하니\n같이 가 줘야겠는걸.\n좋은 여자는 인기가 많아서 곤란하네.",
+     "face": "CALILL"
+    }
+   ]
+  },
+  {
+   "id": "MMY_CALILL_RECV_0_C",
+   "group": "카릴",
+   "title": "대답 0-C",
+   "lines": [
+    {
+     "name": "카릴",
+     "text": "당연하지.\n나처럼 좋은 여자는\n그렇게 간단히 죽지 않거든.",
+     "face": "CALILL"
+    }
+   ]
+  },
+  {
+   "id": "MMY_CALILL_SEND_0_A",
+   "group": "카릴",
+   "title": "말 걸기 0-A",
+   "lines": [
+    {
+     "name": "카릴",
+     "text": "○○,\n갑자기 죽으면 용서 안 할 거야.\n날 위해서라도 살아남아. 알겠지?",
+     "face": "CALILL"
+    }
+   ]
+  },
+  {
+   "id": "MMY_CALILL_SEND_0_B",
+   "group": "카릴",
+   "title": "말 걸기 0-B",
+   "lines": [
+    {
+     "name": "카릴",
+     "text": "○○,\n나랑 같이 행동할래?\n너하고는 잘 맞을 거 같거든.",
+     "face": "CALILL"
+    }
+   ]
+  },
+  {
+   "id": "MMY_CALILL_SEND_0_C",
+   "group": "카릴",
+   "title": "말 걸기 0-C",
+   "lines": [
+    {
+     "name": "카릴",
+     "text": "어머, ○○.\n무사한 거 맞지?",
+     "face": "CALILL"
+    }
+   ]
+  },
+  {
+   "id": "MMY_CALILL_SEND_1_A",
+   "group": "카릴",
+   "title": "말 걸기 1-A",
+   "lines": [
+    {
+     "name": "카릴",
+     "text": "○○ 단장,\n갑자기 죽으면 용서 안 할 거야.\n날 위해서라도 살아남아. 알겠지?",
+     "face": "CALILL"
+    }
+   ]
+  },
+  {
+   "id": "MMY_CALILL_SEND_1_B",
+   "group": "카릴",
+   "title": "말 걸기 1-B",
+   "lines": [
+    {
+     "name": "카릴",
+     "text": "○○ 단장,\n나랑 같이 행동할래?\n너하고는 잘 맞을 거 같거든.",
+     "face": "CALILL"
+    }
+   ]
+  },
+  {
+   "id": "MMY_CALILL_SEND_1_C",
+   "group": "카릴",
+   "title": "말 걸기 1-C",
+   "lines": [
+    {
+     "name": "카릴",
+     "text": "어머, ○○ 단장.\n무사한 거 맞지?",
+     "face": "CALILL"
+    }
+   ]
+  },
+  {
+   "id": "MMY_CALILL_SEND_2_A",
+   "group": "카릴",
+   "title": "말 걸기 2-A",
+   "lines": [
+    {
+     "name": "카릴",
+     "text": "○○님,\n갑자기 죽으면 안 돼요.\n절 위해서 약속해 주실 거죠?",
+     "face": "CALILL"
+    }
+   ]
+  },
+  {
+   "id": "MMY_CALILL_SEND_2_B",
+   "group": "카릴",
+   "title": "말 걸기 2-B",
+   "lines": [
+    {
+     "name": "카릴",
+     "text": "○○님,\n저와 함께하실래요?\n당신과는 잘 맞을 거 같거든요.",
+     "face": "CALILL"
+    }
+   ]
+  },
+  {
+   "id": "MMY_CALILL_SEND_2_C",
+   "group": "카릴",
+   "title": "말 걸기 2-C",
+   "lines": [
+    {
+     "name": "카릴",
+     "text": "어머, ○○님.\n무사하신 거 맞죠?",
+     "face": "CALILL"
+    }
+   ]
+  },
+  {
+   "id": "MMY_CALILL_SEND_3_A",
+   "group": "카릴",
+   "title": "말 걸기 3-A",
+   "lines": [
+    {
+     "name": "카릴",
+     "text": "○○ 왕자님,\n갑자기 죽으면 안 돼요.\n절 위해서 약속해 주실 거죠?",
+     "face": "CALILL"
+    }
+   ]
+  },
+  {
+   "id": "MMY_CALILL_SEND_3_B",
+   "group": "카릴",
+   "title": "말 걸기 3-B",
+   "lines": [
+    {
+     "name": "카릴",
+     "text": "○○ 왕자님,\n저와 함께하실래요?\n당신과는 잘 맞을 거 같거든요.",
+     "face": "CALILL"
+    }
+   ]
+  },
+  {
+   "id": "MMY_CALILL_SEND_3_C",
+   "group": "카릴",
+   "title": "말 걸기 3-C",
+   "lines": [
+    {
+     "name": "카릴",
+     "text": "어머, ○○ 왕자님.\n무사하신 거 맞죠?",
+     "face": "CALILL"
+    }
+   ]
+  },
+  {
+   "id": "MMY_CALILL_SEND_4_A",
+   "group": "카릴",
+   "title": "말 걸기 4-A",
+   "lines": [
+    {
+     "name": "카릴",
+     "text": "○○씨,\n갑자기 죽으면 안 돼요.\n절 위해서 약속해 주실 거죠?",
+     "face": "CALILL"
+    }
+   ]
+  },
+  {
+   "id": "MMY_CALILL_SEND_4_B",
+   "group": "카릴",
+   "title": "말 걸기 4-B",
+   "lines": [
+    {
+     "name": "카릴",
+     "text": "○○씨,\n저랑 같이 행동할래요?\n당신과는 잘 맞을 거 같거든요.",
+     "face": "CALILL"
+    }
+   ]
+  },
+  {
+   "id": "MMY_CALILL_SEND_4_C",
+   "group": "카릴",
+   "title": "말 걸기 4-C",
+   "lines": [
+    {
+     "name": "카릴",
+     "text": "어머, ○○씨.\n무사한 거 맞죠?",
+     "face": "CALILL"
+    }
+   ]
+  },
+  {
+   "id": "MMY_CALILL_SEND_5_A",
+   "group": "카릴",
+   "title": "말 걸기 5-A",
+   "lines": [
+    {
+     "name": "카릴",
+     "text": "○○ 장군님,\n갑자기 죽으면 안 돼요.\n절 위해서 약속해 주실 거죠?",
+     "face": "CALILL"
+    }
+   ]
+  },
+  {
+   "id": "MMY_CALILL_SEND_5_B",
+   "group": "카릴",
+   "title": "말 걸기 5-B",
+   "lines": [
+    {
+     "name": "카릴",
+     "text": "○○ 장군님,\n저랑 같이 행동하실래요?\n당신과는 잘 맞을 거 같거든요.",
+     "face": "CALILL"
+    }
+   ]
+  },
+  {
+   "id": "MMY_CALILL_SEND_5_C",
+   "group": "카릴",
+   "title": "말 걸기 5-C",
+   "lines": [
+    {
+     "name": "카릴",
+     "text": "어머, ○○ 장군님.\n무사한 거 맞죠?",
+     "face": "CALILL"
+    }
+   ]
+  },
+  {
+   "id": "MMY_CALILL_SEND_6_A",
+   "group": "카릴",
+   "title": "말 걸기 6-A",
+   "lines": [
+    {
+     "name": "카릴",
+     "text": "○○ 공주님,\n갑자기 죽으면 안 돼요.\n절 위해서 약속해 주실 거죠?",
+     "face": "CALILL"
+    }
+   ]
+  },
+  {
+   "id": "MMY_CALILL_SEND_6_B",
+   "group": "카릴",
+   "title": "말 걸기 6-B",
+   "lines": [
+    {
+     "name": "카릴",
+     "text": "○○ 공주님,\n저와 함께하실래요?\n당신과는 잘 맞을 거 같거든요.",
+     "face": "CALILL"
+    }
+   ]
+  },
+  {
+   "id": "MMY_CALILL_SEND_6_C",
+   "group": "카릴",
+   "title": "말 걸기 6-C",
+   "lines": [
+    {
+     "name": "카릴",
+     "text": "어머, ○○ 공주님.\n무사하신 거 맞죠?",
+     "face": "CALILL"
+    }
+   ]
+  },
+  {
+   "id": "MMY_CALILL_SEND_7_A",
+   "group": "카릴",
+   "title": "말 걸기 7-A",
+   "lines": [
+    {
+     "name": "카릴",
+     "text": "○○ 왕,\n갑자기 죽으면 안 돼요.\n절 위해서 약속해 주실 거죠?",
+     "face": "CALILL"
+    }
+   ]
+  },
+  {
+   "id": "MMY_CALILL_SEND_7_B",
+   "group": "카릴",
+   "title": "말 걸기 7-B",
+   "lines": [
+    {
+     "name": "카릴",
+     "text": "○○ 왕,\n저와 함께하실래요?\n당신과는 잘 맞을 거 같거든요.",
+     "face": "CALILL"
+    }
+   ]
+  },
+  {
+   "id": "MMY_CALILL_SEND_7_C",
+   "group": "카릴",
+   "title": "말 걸기 7-C",
+   "lines": [
+    {
+     "name": "카릴",
+     "text": "어머, ○○ 왕.\n무사하신 거 맞죠?",
+     "face": "CALILL"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GATRIE_RECV_0_A",
+   "group": "가트리",
+   "title": "대답 0-A",
+   "lines": [
+    {
+     "name": "가트리",
+     "text": "알고 있다니까.\n튼튼한 게 내 유일한 장점이야.\n절대로 슬프게 만들지 않을게.",
+     "face": "GATRIE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GATRIE_RECV_0_B",
+   "group": "가트리",
+   "title": "대답 0-B",
+   "lines": [
+    {
+     "name": "가트리",
+     "text": "오! 그거 좋은데.\n얼마든지 날 의지해 줘!",
+     "face": "GATRIE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GATRIE_RECV_0_C",
+   "group": "가트리",
+   "title": "대답 0-C",
+   "lines": [
+    {
+     "name": "가트리",
+     "text": "보다시피 문제없어!\n내 몸은\n튼튼하니까!",
+     "face": "GATRIE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GATRIE_RECV_1_A",
+   "group": "가트리",
+   "title": "대답 1-A",
+   "lines": [
+    {
+     "name": "가트리",
+     "text": "알고 있다고요.\n튼튼한 게 제 유일한 장점입니다.\n절대로 슬프게 만들지 않을 거예요.",
+     "face": "GATRIE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GATRIE_RECV_1_B",
+   "group": "가트리",
+   "title": "대답 1-B",
+   "lines": [
+    {
+     "name": "가트리",
+     "text": "오! 그거 좋은데요.\n얼마든지 의지해 주시죠!",
+     "face": "GATRIE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GATRIE_RECV_1_C",
+   "group": "가트리",
+   "title": "대답 1-C",
+   "lines": [
+    {
+     "name": "가트리",
+     "text": "보다시피 문제없습니다!\n제 몸은\n튼튼하니까요!",
+     "face": "GATRIE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GATRIE_SEND_0_A",
+   "group": "가트리",
+   "title": "말 걸기 0-A",
+   "lines": [
+    {
+     "name": "가트리",
+     "text": "○○,\n어떤 공격도 내가 막을게.\n그러니까… 너는 살아. 알겠지?",
+     "face": "GATRIE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GATRIE_SEND_0_B",
+   "group": "가트리",
+   "title": "말 걸기 0-B",
+   "lines": [
+    {
+     "name": "가트리",
+     "text": "○○!\n내가 호위해 줄게.\n딱히 문제없지?",
+     "face": "GATRIE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GATRIE_SEND_0_C",
+   "group": "가트리",
+   "title": "말 걸기 0-C",
+   "lines": [
+    {
+     "name": "가트리",
+     "text": "오, 기우인걸~\n○○.\n무사해?",
+     "face": "GATRIE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GATRIE_SEND_1_A",
+   "group": "가트리",
+   "title": "말 걸기 1-A",
+   "lines": [
+    {
+     "name": "가트리",
+     "text": "○○님,\n어떤 공격도 제가 막겠습니다.\n…살아 주세요. 알겠죠?",
+     "face": "GATRIE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GATRIE_SEND_1_B",
+   "group": "가트리",
+   "title": "말 걸기 1-B",
+   "lines": [
+    {
+     "name": "가트리",
+     "text": "○○님!\n제가 호위하겠습니다.\n딱히 문제없죠?",
+     "face": "GATRIE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GATRIE_SEND_1_C",
+   "group": "가트리",
+   "title": "말 걸기 1-C",
+   "lines": [
+    {
+     "name": "가트리",
+     "text": "오, 기우네요~\n○○님.\n무사하십니까?",
+     "face": "GATRIE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GATRIE_SEND_2_A",
+   "group": "가트리",
+   "title": "말 걸기 2-A",
+   "lines": [
+    {
+     "name": "가트리",
+     "text": "○○ 왕자님,\n어떤 공격도 제가 막겠습니다.\n…살아 주세요. 알겠죠?",
+     "face": "GATRIE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GATRIE_SEND_2_B",
+   "group": "가트리",
+   "title": "말 걸기 2-B",
+   "lines": [
+    {
+     "name": "가트리",
+     "text": "○○ 왕자님!\n제가 호위하겠습니다.\n딱히 문제없죠?",
+     "face": "GATRIE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GATRIE_SEND_2_C",
+   "group": "가트리",
+   "title": "말 걸기 2-C",
+   "lines": [
+    {
+     "name": "가트리",
+     "text": "오, 기우네요~\n○○ 왕자님.\n무사하십니까?",
+     "face": "GATRIE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GATRIE_SEND_3_A",
+   "group": "가트리",
+   "title": "말 걸기 3-A",
+   "lines": [
+    {
+     "name": "가트리",
+     "text": "○○,\n어떤 공격이든 내가 막을게.\n그러니까… 살아남아 줘. 부탁한다?",
+     "face": "GATRIE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GATRIE_SEND_3_B",
+   "group": "가트리",
+   "title": "말 걸기 3-B",
+   "lines": [
+    {
+     "name": "가트리",
+     "text": "○○!\n내가 확실히 호위해 줄게.\n그래도 딱히 문제없지?",
+     "face": "GATRIE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GATRIE_SEND_3_C",
+   "group": "가트리",
+   "title": "말 걸기 3-C",
+   "lines": [
+    {
+     "name": "가트리",
+     "text": "기, 기우인걸~!\n○○.\n무사해?",
+     "face": "GATRIE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GATRIE_SEND_4_A",
+   "group": "가트리",
+   "title": "말 걸기 4-A",
+   "lines": [
+    {
+     "name": "가트리",
+     "text": "○○씨,\n어떤 공격이든 제가 막겠습니다.\n…살아남아 주세요. 알겠죠?",
+     "face": "GATRIE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GATRIE_SEND_4_B",
+   "group": "가트리",
+   "title": "말 걸기 4-B",
+   "lines": [
+    {
+     "name": "가트리",
+     "text": "○○씨!\n제가 확실히 호위하겠습니다.\n딱히 문제없죠?",
+     "face": "GATRIE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GATRIE_SEND_4_C",
+   "group": "가트리",
+   "title": "말 걸기 4-C",
+   "lines": [
+    {
+     "name": "가트리",
+     "text": "오, 기우네요~\n○○씨.\n무사한가요?",
+     "face": "GATRIE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GATRIE_SEND_5_A",
+   "group": "가트리",
+   "title": "말 걸기 5-A",
+   "lines": [
+    {
+     "name": "가트리",
+     "text": "○○ 공,\n어떤 공격이든 제가 막겠습니다.\n…살아남아 주세요. 알겠죠?",
+     "face": "GATRIE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GATRIE_SEND_5_B",
+   "group": "가트리",
+   "title": "말 걸기 5-B",
+   "lines": [
+    {
+     "name": "가트리",
+     "text": "○○ 공!\n제가 호위하겠습니다.\n딱히 문제없죠?",
+     "face": "GATRIE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GATRIE_SEND_5_C",
+   "group": "가트리",
+   "title": "말 걸기 5-C",
+   "lines": [
+    {
+     "name": "가트리",
+     "text": "오, 기우네요~\n○○ 공.\n무사하십니까?",
+     "face": "GATRIE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GATRIE_SEND_6_A",
+   "group": "가트리",
+   "title": "말 걸기 6-A",
+   "lines": [
+    {
+     "name": "가트리",
+     "text": "○○ 장군님,\n어떤 공격이든 제가 막겠습니다.\n…살아남아 주세요. 알겠죠?",
+     "face": "GATRIE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GATRIE_SEND_6_B",
+   "group": "가트리",
+   "title": "말 걸기 6-B",
+   "lines": [
+    {
+     "name": "가트리",
+     "text": "○○ 장군님!\n제가 호위하겠습니다.\n딱히 문제없죠?",
+     "face": "GATRIE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GATRIE_SEND_6_C",
+   "group": "가트리",
+   "title": "말 걸기 6-C",
+   "lines": [
+    {
+     "name": "가트리",
+     "text": "오, 기우네요~\n○○ 장군님.\n무사하십니까?",
+     "face": "GATRIE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GATRIE_SEND_7_A",
+   "group": "가트리",
+   "title": "말 걸기 7-A",
+   "lines": [
+    {
+     "name": "가트리",
+     "text": "아왕님,\n어떤 공격이든 제가 막겠습니다.\n…살아남아 주세요. 알겠죠?",
+     "face": "GATRIE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GATRIE_SEND_7_B",
+   "group": "가트리",
+   "title": "말 걸기 7-B",
+   "lines": [
+    {
+     "name": "가트리",
+     "text": "아왕님!\n제가 호위하겠습니다.\n딱히 문제없죠?",
+     "face": "GATRIE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GATRIE_SEND_7_C",
+   "group": "가트리",
+   "title": "말 걸기 7-C",
+   "lines": [
+    {
+     "name": "가트리",
+     "text": "기, 기우네요~\n아왕님.\n무사하십니까?",
+     "face": "GATRIE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GATRIE_SEND_8_A",
+   "group": "가트리",
+   "title": "말 걸기 8-A",
+   "lines": [
+    {
+     "name": "가트리",
+     "text": "○○ 왕,\n어떤 공격이든 제가 막겠습니다.\n…살아남아 주세요. 알겠죠?",
+     "face": "GATRIE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GATRIE_SEND_8_B",
+   "group": "가트리",
+   "title": "말 걸기 8-B",
+   "lines": [
+    {
+     "name": "가트리",
+     "text": "○○ 왕!\n제가 호위하겠습니다.\n딱히 문제없죠?",
+     "face": "GATRIE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GATRIE_SEND_8_C",
+   "group": "가트리",
+   "title": "말 걸기 8-C",
+   "lines": [
+    {
+     "name": "가트리",
+     "text": "기, 기우네요~\n○○ 왕.\n무사하십니까?",
+     "face": "GATRIE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GATRIE_SEND_9_A",
+   "group": "가트리",
+   "title": "말 걸기 9-A",
+   "lines": [
+    {
+     "name": "가트리",
+     "text": "○○ 공주님,\n어떤 공격이든 제가 막겠습니다.\n그러니까… 살아남아 주세요.",
+     "face": "GATRIE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GATRIE_SEND_9_B",
+   "group": "가트리",
+   "title": "말 걸기 9-B",
+   "lines": [
+    {
+     "name": "가트리",
+     "text": "○○ 공주님!\n제가 확실히 호위하겠습니다.\n그래도 딱히 문제없죠?",
+     "face": "GATRIE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GATRIE_SEND_9_C",
+   "group": "가트리",
+   "title": "말 걸기 9-C",
+   "lines": [
+    {
+     "name": "가트리",
+     "text": "기, 기우네요~!\n○○ 공주님.\n무사하십니까?",
+     "face": "GATRIE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GORT_RECV_0_A",
+   "group": "고트",
+   "title": "대답 0-A",
+   "lines": [
+    {
+     "name": "고트",
+     "text": "그래.\n나도 그리 바라고 있다.",
+     "face": "GORT"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GORT_RECV_0_B",
+   "group": "고트",
+   "title": "대답 0-B",
+   "lines": [
+    {
+     "name": "고트",
+     "text": "알겠다.\n서로 도와 가며 싸우자.",
+     "face": "GORT"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GORT_RECV_0_C",
+   "group": "고트",
+   "title": "대답 0-C",
+   "lines": [
+    {
+     "name": "고트",
+     "text": "심하게 아프지도 가렵지도 않다.\n나 또한 용린족이니.",
+     "face": "GORT"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GORT_RECV_1_A",
+   "group": "고트",
+   "title": "대답 1-A",
+   "lines": [
+    {
+     "name": "고트",
+     "text": "예.\n저도 그러길 바라고 있습니다.",
+     "face": "GORT"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GORT_RECV_1_B",
+   "group": "고트",
+   "title": "대답 1-B",
+   "lines": [
+    {
+     "name": "고트",
+     "text": "알겠습니다.\n제 몸을 바쳐 지켜 드리지요.",
+     "face": "GORT"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GORT_RECV_1_C",
+   "group": "고트",
+   "title": "대답 1-C",
+   "lines": [
+    {
+     "name": "고트",
+     "text": "심하게 아프지도 가렵지도 않습니다.\n저 또한 용린족이니까요.",
+     "face": "GORT"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GORT_SEND_0_A",
+   "group": "고트",
+   "title": "말 걸기 0-A",
+   "lines": [
+    {
+     "name": "고트",
+     "text": "여차하면,\n이 몸을 던져서라도………",
+     "face": "GORT"
+    },
+    {
+     "name": "고트",
+     "text": "○○…\n죽지 마라……",
+     "face": "GORT"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GORT_SEND_0_B",
+   "group": "고트",
+   "title": "말 걸기 0-B",
+   "lines": [
+    {
+     "name": "고트",
+     "text": "내가 방패가 되겠다.\n○○,\n옆에서 떨어지지 마라.",
+     "face": "GORT"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GORT_SEND_0_C",
+   "group": "고트",
+   "title": "말 걸기 0-C",
+   "lines": [
+    {
+     "name": "고트",
+     "text": "○○,\n힘들진 않나?",
+     "face": "GORT"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GORT_SEND_10_A",
+   "group": "고트",
+   "title": "말 걸기 10-A",
+   "lines": [
+    {
+     "name": "고트",
+     "text": "여차하면,\n이 몸을 던져서라도………",
+     "face": "GORT"
+    },
+    {
+     "name": "고트",
+     "text": "아왕님…\n죽으시면 안 됩니다……",
+     "face": "GORT"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GORT_SEND_10_B",
+   "group": "고트",
+   "title": "말 걸기 10-B",
+   "lines": [
+    {
+     "name": "고트",
+     "text": "제가 방패가 되겠습니다.\n아왕님,\n옆에서 떨어지지 마십시오.",
+     "face": "GORT"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GORT_SEND_10_C",
+   "group": "고트",
+   "title": "말 걸기 10-C",
+   "lines": [
+    {
+     "name": "고트",
+     "text": "아왕님,\n힘들진 않으십니까?",
+     "face": "GORT"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GORT_SEND_11_A",
+   "group": "고트",
+   "title": "말 걸기 11-A",
+   "lines": [
+    {
+     "name": "고트",
+     "text": "여차하면,\n이 몸을 던져서라도………",
+     "face": "GORT"
+    },
+    {
+     "name": "고트",
+     "text": "○○ 폐하…\n죽으시면 안 됩니다……",
+     "face": "GORT"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GORT_SEND_11_B",
+   "group": "고트",
+   "title": "말 걸기 11-B",
+   "lines": [
+    {
+     "name": "고트",
+     "text": "제가 방패가 되겠습니다.\n○○ 폐하,\n옆에서 떨어지지 마십시오.",
+     "face": "GORT"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GORT_SEND_11_C",
+   "group": "고트",
+   "title": "말 걸기 11-C",
+   "lines": [
+    {
+     "name": "고트",
+     "text": "○○ 폐하,\n힘들진 않으십니까?",
+     "face": "GORT"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GORT_SEND_12_A",
+   "group": "고트",
+   "title": "말 걸기 12-A",
+   "lines": [
+    {
+     "name": "고트",
+     "text": "여차하면,\n이 몸을 던져서라도………",
+     "face": "GORT"
+    },
+    {
+     "name": "고트",
+     "text": "○○ 왕자님…\n죽으시면 안 됩니다……",
+     "face": "GORT"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GORT_SEND_12_B",
+   "group": "고트",
+   "title": "말 걸기 12-B",
+   "lines": [
+    {
+     "name": "고트",
+     "text": "제가 방패가 되겠습니다.\n○○ 왕자님,\n옆에서 떨어지지 마십시오.",
+     "face": "GORT"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GORT_SEND_12_C",
+   "group": "고트",
+   "title": "말 걸기 12-C",
+   "lines": [
+    {
+     "name": "고트",
+     "text": "○○ 왕자님,\n힘들진 않으십니까?",
+     "face": "GORT"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GORT_SEND_13_A",
+   "group": "고트",
+   "title": "말 걸기 13-A",
+   "lines": [
+    {
+     "name": "고트",
+     "text": "여차하면,\n이 몸을 던져서라도………",
+     "face": "GORT"
+    },
+    {
+     "name": "고트",
+     "text": "○○ 공주님…\n죽으시면 안 됩니다……",
+     "face": "GORT"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GORT_SEND_13_B",
+   "group": "고트",
+   "title": "말 걸기 13-B",
+   "lines": [
+    {
+     "name": "고트",
+     "text": "제가 방패가 되겠습니다.\n○○ 공주님,\n옆에서 떨어지지 마십시오.",
+     "face": "GORT"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GORT_SEND_13_C",
+   "group": "고트",
+   "title": "말 걸기 13-C",
+   "lines": [
+    {
+     "name": "고트",
+     "text": "○○ 공주님,\n힘들진 않으십니까?",
+     "face": "GORT"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GORT_SEND_14_A",
+   "group": "고트",
+   "title": "말 걸기 14-A",
+   "lines": [
+    {
+     "name": "고트",
+     "text": "여차하면,\n이 몸을 던져서라도………",
+     "face": "GORT"
+    },
+    {
+     "name": "고트",
+     "text": "○○ 경…\n죽으시면 안 됩니다……",
+     "face": "GORT"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GORT_SEND_14_B",
+   "group": "고트",
+   "title": "말 걸기 14-B",
+   "lines": [
+    {
+     "name": "고트",
+     "text": "제가 방패가 되겠습니다.\n○○ 경,\n옆에서 떨어지지 마십시오.",
+     "face": "GORT"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GORT_SEND_14_C",
+   "group": "고트",
+   "title": "말 걸기 14-C",
+   "lines": [
+    {
+     "name": "고트",
+     "text": "○○ 경,\n힘들진 않으십니까?",
+     "face": "GORT"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GORT_SEND_1_A",
+   "group": "고트",
+   "title": "말 걸기 1-A",
+   "lines": [
+    {
+     "name": "고트",
+     "text": "여차하면,\n이 몸을 던져서라도………",
+     "face": "GORT"
+    },
+    {
+     "name": "고트",
+     "text": "○○ 공…\n죽으시면 안 됩니다……",
+     "face": "GORT"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GORT_SEND_1_B",
+   "group": "고트",
+   "title": "말 걸기 1-B",
+   "lines": [
+    {
+     "name": "고트",
+     "text": "제가 방패가 되겠습니다.\n○○ 공,\n옆에서 떨어지지 마십시오.",
+     "face": "GORT"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GORT_SEND_1_C",
+   "group": "고트",
+   "title": "말 걸기 1-C",
+   "lines": [
+    {
+     "name": "고트",
+     "text": "○○ 공,\n힘들진 않으십니까?",
+     "face": "GORT"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GORT_SEND_2_A",
+   "group": "고트",
+   "title": "말 걸기 2-A",
+   "lines": [
+    {
+     "name": "고트",
+     "text": "여차하면,\n이 몸을 던져서라도………",
+     "face": "GORT"
+    },
+    {
+     "name": "고트",
+     "text": "○○ 여왕님…\n죽으시면 안 됩니다……",
+     "face": "GORT"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GORT_SEND_2_B",
+   "group": "고트",
+   "title": "말 걸기 2-B",
+   "lines": [
+    {
+     "name": "고트",
+     "text": "제가 방패가 되겠습니다.\n○○ 여왕님,\n옆에서 떨어지지 마십시오.",
+     "face": "GORT"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GORT_SEND_2_C",
+   "group": "고트",
+   "title": "말 걸기 2-C",
+   "lines": [
+    {
+     "name": "고트",
+     "text": "○○ 여왕님,\n힘들진 않으십니까?",
+     "face": "GORT"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GORT_SEND_3_A",
+   "group": "고트",
+   "title": "말 걸기 3-A",
+   "lines": [
+    {
+     "name": "고트",
+     "text": "여차하면,\n이 몸을 던져서라도………",
+     "face": "GORT"
+    },
+    {
+     "name": "고트",
+     "text": "타나스 공작…\n죽지 마라……",
+     "face": "GORT"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GORT_SEND_3_B",
+   "group": "고트",
+   "title": "말 걸기 3-B",
+   "lines": [
+    {
+     "name": "고트",
+     "text": "내가 방패가 되겠다.\n타나스 공작,\n옆에서 떨어지지 마라.",
+     "face": "GORT"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GORT_SEND_3_C",
+   "group": "고트",
+   "title": "말 걸기 3-C",
+   "lines": [
+    {
+     "name": "고트",
+     "text": "타나스 공작,\n힘들진 않나?",
+     "face": "GORT"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GORT_SEND_4_A",
+   "group": "고트",
+   "title": "말 걸기 4-A",
+   "lines": [
+    {
+     "name": "고트",
+     "text": "여차하면,\n이 몸을 던져서라도………",
+     "face": "GORT"
+    },
+    {
+     "name": "고트",
+     "text": "사자왕님…\n죽으시면 안 됩니다……",
+     "face": "GORT"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GORT_SEND_4_B",
+   "group": "고트",
+   "title": "말 걸기 4-B",
+   "lines": [
+    {
+     "name": "고트",
+     "text": "제가 방패가 되겠습니다.\n사자왕님,\n옆에서 떨어지지 마십시오.",
+     "face": "GORT"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GORT_SEND_4_C",
+   "group": "고트",
+   "title": "말 걸기 4-C",
+   "lines": [
+    {
+     "name": "고트",
+     "text": "사자왕님,\n힘들진 않으십니까?",
+     "face": "GORT"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GORT_SEND_5_A",
+   "group": "고트",
+   "title": "말 걸기 5-A",
+   "lines": [
+    {
+     "name": "고트",
+     "text": "여차하면,\n이 몸을 던져서라도………",
+     "face": "GORT"
+    },
+    {
+     "name": "고트",
+     "text": "○○님…\n죽으시면 안 됩니다……",
+     "face": "GORT"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GORT_SEND_5_B",
+   "group": "고트",
+   "title": "말 걸기 5-B",
+   "lines": [
+    {
+     "name": "고트",
+     "text": "제가 방패가 되겠습니다.\n○○님,\n옆에서 떨어지지 마십시오.",
+     "face": "GORT"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GORT_SEND_5_C",
+   "group": "고트",
+   "title": "말 걸기 5-C",
+   "lines": [
+    {
+     "name": "고트",
+     "text": "○○님,\n힘들진 않으십니까?",
+     "face": "GORT"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GORT_SEND_6_A",
+   "group": "고트",
+   "title": "말 걸기 6-A",
+   "lines": [
+    {
+     "name": "고트",
+     "text": "여차하면,\n이 몸을 던져서라도………",
+     "face": "GORT"
+    },
+    {
+     "name": "고트",
+     "text": "황제 ○○님…\n죽으시면 안 됩니다……",
+     "face": "GORT"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GORT_SEND_6_B",
+   "group": "고트",
+   "title": "말 걸기 6-B",
+   "lines": [
+    {
+     "name": "고트",
+     "text": "제가 방패가 되겠습니다.\n황제 ○○님,\n옆에서 떨어지지 마십시오.",
+     "face": "GORT"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GORT_SEND_6_C",
+   "group": "고트",
+   "title": "말 걸기 6-C",
+   "lines": [
+    {
+     "name": "고트",
+     "text": "황제 ○○님,\n힘들진 않으십니까?",
+     "face": "GORT"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GORT_SEND_7_A",
+   "group": "고트",
+   "title": "말 걸기 7-A",
+   "lines": [
+    {
+     "name": "고트",
+     "text": "여차하면,\n이 몸을 던져서라도………",
+     "face": "GORT"
+    },
+    {
+     "name": "고트",
+     "text": "○○ 장군님…\n죽으시면 안 됩니다……",
+     "face": "GORT"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GORT_SEND_7_B",
+   "group": "고트",
+   "title": "말 걸기 7-B",
+   "lines": [
+    {
+     "name": "고트",
+     "text": "제가 방패가 되겠습니다.\n○○ 장군님,\n옆에서 떨어지지 마십시오.",
+     "face": "GORT"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GORT_SEND_7_C",
+   "group": "고트",
+   "title": "말 걸기 7-C",
+   "lines": [
+    {
+     "name": "고트",
+     "text": "○○ 장군님,\n힘들진 않으십니까?",
+     "face": "GORT"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GORT_SEND_8_A",
+   "group": "고트",
+   "title": "말 걸기 8-A",
+   "lines": [
+    {
+     "name": "고트",
+     "text": "여차하면,\n이 몸을 던져서라도………",
+     "face": "GORT"
+    },
+    {
+     "name": "고트",
+     "text": "응왕님…\n죽으시면 안 됩니다……",
+     "face": "GORT"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GORT_SEND_8_B",
+   "group": "고트",
+   "title": "말 걸기 8-B",
+   "lines": [
+    {
+     "name": "고트",
+     "text": "제가 방패가 되겠습니다.\n응왕님,\n옆에서 떨어지지 마십시오.",
+     "face": "GORT"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GORT_SEND_8_C",
+   "group": "고트",
+   "title": "말 걸기 8-C",
+   "lines": [
+    {
+     "name": "고트",
+     "text": "응왕님,\n힘들진 않으십니까?",
+     "face": "GORT"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GORT_SEND_9_A",
+   "group": "고트",
+   "title": "말 걸기 9-A",
+   "lines": [
+    {
+     "name": "고트",
+     "text": "여차하면,\n이 몸을 던져서라도………",
+     "face": "GORT"
+    },
+    {
+     "name": "고트",
+     "text": "늑대여왕님…\n죽으시면 안 됩니다……",
+     "face": "GORT"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GORT_SEND_9_B",
+   "group": "고트",
+   "title": "말 걸기 9-B",
+   "lines": [
+    {
+     "name": "고트",
+     "text": "제가 방패가 되겠습니다.\n늑대여왕님,\n옆에서 떨어지지 마십시오.",
+     "face": "GORT"
+    }
+   ]
+  },
+  {
+   "id": "MMY_GORT_SEND_9_C",
+   "group": "고트",
+   "title": "말 걸기 9-C",
+   "lines": [
+    {
+     "name": "고트",
+     "text": "늑대여왕님,\n힘들진 않으십니까?",
+     "face": "GORT"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KEVIN_RECV_0_A",
+   "group": "케빈",
+   "title": "대답 0-A",
+   "lines": [
+    {
+     "name": "케빈",
+     "text": "쓸데없는 걱정은 필요 없다!\n난 죽여도 죽지 않는다는 소릴\n자주 듣곤 하지.",
+     "face": "KEVIN"
+    },
+    {
+     "name": "케빈",
+     "text": "기대엔 응해야 하는 법!",
+     "face": "KEVIN"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KEVIN_RECV_0_B",
+   "group": "케빈",
+   "title": "대답 0-B",
+   "lines": [
+    {
+     "name": "케빈",
+     "text": "그래 알았다!\n둘이서 적진에 돌격하자는 말이군!?",
+     "face": "KEVIN"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KEVIN_RECV_0_C",
+   "group": "케빈",
+   "title": "대답 0-C",
+   "lines": [
+    {
+     "name": "케빈",
+     "text": "나는 크리미아 왕궁 기사!\n언제 어디서나 꺾이지 않는다!!",
+     "face": "KEVIN"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KEVIN_RECV_1_A",
+   "group": "케빈",
+   "title": "대답 1-A",
+   "lines": [
+    {
+     "name": "케빈",
+     "text": "걱정 마시길!\n전 죽여도 죽지 않는다는 소릴\n자주 듣곤 합니다.",
+     "face": "KEVIN"
+    },
+    {
+     "name": "케빈",
+     "text": "기대엔 응해야 하는 법이죠.",
+     "face": "KEVIN"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KEVIN_RECV_1_B",
+   "group": "케빈",
+   "title": "대답 1-B",
+   "lines": [
+    {
+     "name": "케빈",
+     "text": "알겠습니다!\n둘이서 적진에 돌격하자는 뜻이시군요!?",
+     "face": "KEVIN"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KEVIN_RECV_1_C",
+   "group": "케빈",
+   "title": "대답 1-C",
+   "lines": [
+    {
+     "name": "케빈",
+     "text": "저는 크리미아 왕궁 기사!\n언제 어디서나 꺾이지 않습니다!!",
+     "face": "KEVIN"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KEVIN_SEND_0_A",
+   "group": "케빈",
+   "title": "말 걸기 0-A",
+   "lines": [
+    {
+     "name": "케빈",
+     "text": "○○,\n난 정말로 기쁘다네!\n이렇게 함께할 수 있으니 말이야.",
+     "face": "KEVIN"
+    },
+    {
+     "name": "케빈",
+     "text": "앞으로도 함께 있고 싶군,\n……달리 바라는 건 없네.",
+     "face": "KEVIN"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KEVIN_SEND_0_B",
+   "group": "케빈",
+   "title": "말 걸기 0-B",
+   "lines": [
+    {
+     "name": "케빈",
+     "text": "○○!\n자, 적진으로 돌격이다!\n나와 함께 가는 거야!",
+     "face": "KEVIN"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KEVIN_SEND_0_C",
+   "group": "케빈",
+   "title": "말 걸기 0-C",
+   "lines": [
+    {
+     "name": "케빈",
+     "text": "오오!\n○○!!\n무사해서 다행이군!",
+     "face": "KEVIN"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KEVIN_SEND_10_A",
+   "group": "케빈",
+   "title": "말 걸기 10-A",
+   "lines": [
+    {
+     "name": "케빈",
+     "text": "○○ 왕,\n전 기쁩니다!\n이렇게 함께할 수 있어서 말입니다.",
+     "face": "KEVIN"
+    },
+    {
+     "name": "케빈",
+     "text": "앞으로도 함께 있고 싶군요,\n……달리 바라는 건 없습니다.",
+     "face": "KEVIN"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KEVIN_SEND_10_B",
+   "group": "케빈",
+   "title": "말 걸기 10-B",
+   "lines": [
+    {
+     "name": "케빈",
+     "text": "○○ 왕!\n자, 적진으로 돌격합시다!\n저와 함께 가시죠!",
+     "face": "KEVIN"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KEVIN_SEND_10_C",
+   "group": "케빈",
+   "title": "말 걸기 10-C",
+   "lines": [
+    {
+     "name": "케빈",
+     "text": "오오!\n○○ 왕!!\n무사하신 것 같군요!",
+     "face": "KEVIN"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KEVIN_SEND_11_A",
+   "group": "케빈",
+   "title": "말 걸기 11-A",
+   "lines": [
+    {
+     "name": "케빈",
+     "text": "○○ 공주님,\n전 기쁩니다!\n이렇게 함께할 수 있어서 말입니다.",
+     "face": "KEVIN"
+    },
+    {
+     "name": "케빈",
+     "text": "앞으로도 함께 있고 싶군요,\n……달리 바라는 건 없습니다.",
+     "face": "KEVIN"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KEVIN_SEND_11_B",
+   "group": "케빈",
+   "title": "말 걸기 11-B",
+   "lines": [
+    {
+     "name": "케빈",
+     "text": "○○ 공주님!\n자, 적진으로 돌격합시다!\n저와 함께 가시죠!",
+     "face": "KEVIN"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KEVIN_SEND_11_C",
+   "group": "케빈",
+   "title": "말 걸기 11-C",
+   "lines": [
+    {
+     "name": "케빈",
+     "text": "오오!\n○○ 공주님!!\n무사하셔서 다행입니다!",
+     "face": "KEVIN"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KEVIN_SEND_1_A",
+   "group": "케빈",
+   "title": "말 걸기 1-A",
+   "lines": [
+    {
+     "name": "케빈",
+     "text": "○○ 장군님,\n전 기쁩니다!\n이렇게 함께할 수 있어서 말입니다.",
+     "face": "KEVIN"
+    },
+    {
+     "name": "케빈",
+     "text": "앞으로도 함께 있고 싶군요,\n……달리 바라는 건 없습니다.",
+     "face": "KEVIN"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KEVIN_SEND_1_B",
+   "group": "케빈",
+   "title": "말 걸기 1-B",
+   "lines": [
+    {
+     "name": "케빈",
+     "text": "○○ 장군님!\n자, 적진으로 돌격합시다!\n저와 함께 가시죠!",
+     "face": "KEVIN"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KEVIN_SEND_1_C",
+   "group": "케빈",
+   "title": "말 걸기 1-C",
+   "lines": [
+    {
+     "name": "케빈",
+     "text": "오오!\n○○ 장군님!!\n무사하셔서 다행입니다!",
+     "face": "KEVIN"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KEVIN_SEND_2_A",
+   "group": "케빈",
+   "title": "말 걸기 2-A",
+   "lines": [
+    {
+     "name": "케빈",
+     "text": "○○님,\n전 기쁩니다!\n이렇게 함께할 수 있어서 말입니다.",
+     "face": "KEVIN"
+    },
+    {
+     "name": "케빈",
+     "text": "앞으로도 함께 있고 싶군요,\n……달리 바라는 건 없습니다.",
+     "face": "KEVIN"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KEVIN_SEND_2_B",
+   "group": "케빈",
+   "title": "말 걸기 2-B",
+   "lines": [
+    {
+     "name": "케빈",
+     "text": "○○님!\n자, 적진으로 돌격합시다!\n저와 함께 가시죠!",
+     "face": "KEVIN"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KEVIN_SEND_2_C",
+   "group": "케빈",
+   "title": "말 걸기 2-C",
+   "lines": [
+    {
+     "name": "케빈",
+     "text": "오오!\n○○님!!\n무사하셔서 다행입니다!",
+     "face": "KEVIN"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KEVIN_SEND_3_A",
+   "group": "케빈",
+   "title": "말 걸기 3-A",
+   "lines": [
+    {
+     "name": "케빈",
+     "text": "타나스 공,\n난 기쁘다네!\n이렇게 함께할 수 있는 게 말이야.",
+     "face": "KEVIN"
+    },
+    {
+     "name": "케빈",
+     "text": "앞으로도 함께 있고 싶군,\n……달리 바라는 건 없네.",
+     "face": "KEVIN"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KEVIN_SEND_3_B",
+   "group": "케빈",
+   "title": "말 걸기 3-B",
+   "lines": [
+    {
+     "name": "케빈",
+     "text": "타나스 공!\n자, 적진으로 돌격이다!\n나와 함께 가는 거야!",
+     "face": "KEVIN"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KEVIN_SEND_3_C",
+   "group": "케빈",
+   "title": "말 걸기 3-C",
+   "lines": [
+    {
+     "name": "케빈",
+     "text": "오오!\n타나스 공!!\n보아하니 무사한 모양이군!",
+     "face": "KEVIN"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KEVIN_SEND_4_A",
+   "group": "케빈",
+   "title": "말 걸기 4-A",
+   "lines": [
+    {
+     "name": "케빈",
+     "text": "사자왕님,\n전 기쁩니다!\n이렇게 함께할 수 있어서 말입니다.",
+     "face": "KEVIN"
+    },
+    {
+     "name": "케빈",
+     "text": "앞으로도 함께 있고 싶군요,\n……달리 바라는 건 없습니다.",
+     "face": "KEVIN"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KEVIN_SEND_4_B",
+   "group": "케빈",
+   "title": "말 걸기 4-B",
+   "lines": [
+    {
+     "name": "케빈",
+     "text": "사자왕님!\n자, 적진으로 돌격합시다!\n저와 함께 가시죠!",
+     "face": "KEVIN"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KEVIN_SEND_4_C",
+   "group": "케빈",
+   "title": "말 걸기 4-C",
+   "lines": [
+    {
+     "name": "케빈",
+     "text": "오오!\n역시 사자왕님!!\n무사하셔서 다행입니다!",
+     "face": "KEVIN"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KEVIN_SEND_5_A",
+   "group": "케빈",
+   "title": "말 걸기 5-A",
+   "lines": [
+    {
+     "name": "케빈",
+     "text": "○○ 왕자님,\n전 기쁩니다!\n이렇게 함께할 수 있어서 말입니다.",
+     "face": "KEVIN"
+    },
+    {
+     "name": "케빈",
+     "text": "앞으로도 함께 있고 싶군요,\n……달리 바라는 건 없습니다.",
+     "face": "KEVIN"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KEVIN_SEND_5_B",
+   "group": "케빈",
+   "title": "말 걸기 5-B",
+   "lines": [
+    {
+     "name": "케빈",
+     "text": "○○ 왕자님!\n자, 적진으로 돌격합시다!\n저와 함께 가시죠!",
+     "face": "KEVIN"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KEVIN_SEND_5_C",
+   "group": "케빈",
+   "title": "말 걸기 5-C",
+   "lines": [
+    {
+     "name": "케빈",
+     "text": "오오!\n○○ 왕자님!!\n무사하셔서 다행입니다!",
+     "face": "KEVIN"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KEVIN_SEND_6_A",
+   "group": "케빈",
+   "title": "말 걸기 6-A",
+   "lines": [
+    {
+     "name": "케빈",
+     "text": "○○ 공,\n전 기쁩니다!\n이렇게 함께할 수 있어서 말입니다.",
+     "face": "KEVIN"
+    },
+    {
+     "name": "케빈",
+     "text": "앞으로도 함께 있고 싶군요,\n……달리 바라는 건 없습니다.",
+     "face": "KEVIN"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KEVIN_SEND_6_B",
+   "group": "케빈",
+   "title": "말 걸기 6-B",
+   "lines": [
+    {
+     "name": "케빈",
+     "text": "○○ 공!\n자, 적진으로 돌격합시다!\n저와 함께 가시죠!",
+     "face": "KEVIN"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KEVIN_SEND_6_C",
+   "group": "케빈",
+   "title": "말 걸기 6-C",
+   "lines": [
+    {
+     "name": "케빈",
+     "text": "오오!\n○○ 공!!\n무사하셔서 다행입니다!",
+     "face": "KEVIN"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KEVIN_SEND_7_A",
+   "group": "케빈",
+   "title": "말 걸기 7-A",
+   "lines": [
+    {
+     "name": "케빈",
+     "text": "응왕님,\n전 기쁩니다!\n이렇게 함께할 수 있어서 말입니다.",
+     "face": "KEVIN"
+    },
+    {
+     "name": "케빈",
+     "text": "앞으로도 함께 있고 싶군요,\n……달리 바라는 건 없습니다.",
+     "face": "KEVIN"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KEVIN_SEND_7_B",
+   "group": "케빈",
+   "title": "말 걸기 7-B",
+   "lines": [
+    {
+     "name": "케빈",
+     "text": "응왕님!\n자, 적진으로 돌격합시다!\n저와 함께 가시죠!",
+     "face": "KEVIN"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KEVIN_SEND_7_C",
+   "group": "케빈",
+   "title": "말 걸기 7-C",
+   "lines": [
+    {
+     "name": "케빈",
+     "text": "오오!\n역시 응왕님!!\n무사하셔서 다행입니다!",
+     "face": "KEVIN"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KEVIN_SEND_8_A",
+   "group": "케빈",
+   "title": "말 걸기 8-A",
+   "lines": [
+    {
+     "name": "케빈",
+     "text": "니케 여왕님,\n전 기쁩니다!\n이렇게 함께할 수 있어서 말입니다.",
+     "face": "KEVIN"
+    },
+    {
+     "name": "케빈",
+     "text": "앞으로도 함께 있고 싶군요,\n……달리 바라는 건 없습니다.",
+     "face": "KEVIN"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KEVIN_SEND_8_B",
+   "group": "케빈",
+   "title": "말 걸기 8-B",
+   "lines": [
+    {
+     "name": "케빈",
+     "text": "니케 여왕님!\n자, 적진으로 돌격합시다!\n저와 함께 가시죠!",
+     "face": "KEVIN"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KEVIN_SEND_8_C",
+   "group": "케빈",
+   "title": "말 걸기 8-C",
+   "lines": [
+    {
+     "name": "케빈",
+     "text": "오오!\n역시 니케 여왕님!!\n무사하셔서 다행입니다!",
+     "face": "KEVIN"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KEVIN_SEND_9_A",
+   "group": "케빈",
+   "title": "말 걸기 9-A",
+   "lines": [
+    {
+     "name": "케빈",
+     "text": "아왕,\n난 기쁘다네!\n이렇게 함께할 수 있는 게 말이야.",
+     "face": "KEVIN"
+    },
+    {
+     "name": "케빈",
+     "text": "앞으로도 함께 있고 싶군,\n……달리 바라는 건 없네.",
+     "face": "KEVIN"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KEVIN_SEND_9_B",
+   "group": "케빈",
+   "title": "말 걸기 9-B",
+   "lines": [
+    {
+     "name": "케빈",
+     "text": "아왕!\n자, 적진으로 돌격이다!\n나와 함께 가는 거야!",
+     "face": "KEVIN"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KEVIN_SEND_9_C",
+   "group": "케빈",
+   "title": "말 걸기 9-C",
+   "lines": [
+    {
+     "name": "케빈",
+     "text": "오오!\n아왕!!\n무사한 모양이군!",
+     "face": "KEVIN"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KILROY_RECV_0_A",
+   "group": "킬로이",
+   "title": "대답 0-A",
+   "lines": [
+    {
+     "name": "킬로이",
+     "text": "네…!\n언제까지고 함께 무사히 있죠.\n그러길 진심으로 빌겠습니다………",
+     "face": "KILROY"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KILROY_RECV_0_B",
+   "group": "킬로이",
+   "title": "대답 0-B",
+   "lines": [
+    {
+     "name": "킬로이",
+     "text": "네, 네에!\n제가 도움이 될 수 있다면……\n기꺼이 그럴게요.",
+     "face": "KILROY"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KILROY_RECV_0_C",
+   "group": "킬로이",
+   "title": "대답 0-C",
+   "lines": [
+    {
+     "name": "킬로이",
+     "text": "감사합니다.\n저는 다행히도 무사해요.",
+     "face": "KILROY"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KILROY_RECV_1_A",
+   "group": "킬로이",
+   "title": "대답 1-A",
+   "lines": [
+    {
+     "name": "킬로이",
+     "text": "응…!\n언제까지고 함께 무사히 있자.\n그러길 진심으로 빌게………",
+     "face": "KILROY"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KILROY_RECV_1_B",
+   "group": "킬로이",
+   "title": "대답 1-B",
+   "lines": [
+    {
+     "name": "킬로이",
+     "text": "그, 그래!\n내가 도움이 될 수 있다면……\n기꺼이 그럴게.",
+     "face": "KILROY"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KILROY_RECV_1_C",
+   "group": "킬로이",
+   "title": "대답 1-C",
+   "lines": [
+    {
+     "name": "킬로이",
+     "text": "고마워.\n난 다행히도 무사해.",
+     "face": "KILROY"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KILROY_SEND_0_A",
+   "group": "킬로이",
+   "title": "말 걸기 0-A",
+   "lines": [
+    {
+     "name": "킬로이",
+     "text": "저기… ○○씨,\n약속해 주시면 안 될까요?\n저보다 먼저 죽지 않겠다고……요………",
+     "face": "KILROY"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KILROY_SEND_0_B",
+   "group": "킬로이",
+   "title": "말 걸기 0-B",
+   "lines": [
+    {
+     "name": "킬로이",
+     "text": "○○씨, 제가\n곁에 있어도 될까요?\n상처를 바로 치료할 수 있도록……",
+     "face": "KILROY"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KILROY_SEND_0_C",
+   "group": "킬로이",
+   "title": "말 걸기 0-C",
+   "lines": [
+    {
+     "name": "킬로이",
+     "text": "다행이에요,\n○○씨.\n무사하신 거 맞죠?",
+     "face": "KILROY"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KILROY_SEND_1_A",
+   "group": "킬로이",
+   "title": "말 걸기 1-A",
+   "lines": [
+    {
+     "name": "킬로이",
+     "text": "저기… ○○,\n약속해 주면 안 될까?\n나보다 먼저 죽지 않겠다……고………",
+     "face": "KILROY"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KILROY_SEND_1_B",
+   "group": "킬로이",
+   "title": "말 걸기 1-B",
+   "lines": [
+    {
+     "name": "킬로이",
+     "text": "○○, 내가\n곁에 있어도 될까?\n상처를 바로 치료할 수 있도록……",
+     "face": "KILROY"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KILROY_SEND_1_C",
+   "group": "킬로이",
+   "title": "말 걸기 1-C",
+   "lines": [
+    {
+     "name": "킬로이",
+     "text": "다행이다,\n○○.\n무사한 거 맞지?",
+     "face": "KILROY"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KILROY_SEND_2_A",
+   "group": "킬로이",
+   "title": "말 걸기 2-A",
+   "lines": [
+    {
+     "name": "킬로이",
+     "text": "저기… ○○님,\n약속해 주시면 안 될까요?\n저보다 먼저 죽지 않겠다고……요………",
+     "face": "KILROY"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KILROY_SEND_2_B",
+   "group": "킬로이",
+   "title": "말 걸기 2-B",
+   "lines": [
+    {
+     "name": "킬로이",
+     "text": "○○님, 제가\n곁에 있어도 될까요?\n상처를 바로 치료할 수 있도록……",
+     "face": "KILROY"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KILROY_SEND_2_C",
+   "group": "킬로이",
+   "title": "말 걸기 2-C",
+   "lines": [
+    {
+     "name": "킬로이",
+     "text": "다행이에요,\n○○님.\n무사하신 거 맞죠?",
+     "face": "KILROY"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KILROY_SEND_3_A",
+   "group": "킬로이",
+   "title": "말 걸기 3-A",
+   "lines": [
+    {
+     "name": "킬로이",
+     "text": "저기… ○○ 왕자님,\n약속해 주시면 안 될까요?\n저보다 먼저 죽지 않겠다고……요………",
+     "face": "KILROY"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KILROY_SEND_3_B",
+   "group": "킬로이",
+   "title": "말 걸기 3-B",
+   "lines": [
+    {
+     "name": "킬로이",
+     "text": "○○ 왕자님, 제가\n곁에 있어도 될까요?\n상처를 바로 치료할 수 있도록……",
+     "face": "KILROY"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KILROY_SEND_3_C",
+   "group": "킬로이",
+   "title": "말 걸기 3-C",
+   "lines": [
+    {
+     "name": "킬로이",
+     "text": "다행이에요,\n○○ 왕자님.\n무사하신 거 맞죠?",
+     "face": "KILROY"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KILROY_SEND_4_A",
+   "group": "킬로이",
+   "title": "말 걸기 4-A",
+   "lines": [
+    {
+     "name": "킬로이",
+     "text": "저기… ○○ 공,\n약속해 주시면 안 될까요?\n저보다 먼저 죽지 않겠다고……요………",
+     "face": "KILROY"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KILROY_SEND_4_B",
+   "group": "킬로이",
+   "title": "말 걸기 4-B",
+   "lines": [
+    {
+     "name": "킬로이",
+     "text": "○○ 공, 제가\n곁에 있어도 될까요?\n상처를 바로 치료할 수 있도록……",
+     "face": "KILROY"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KILROY_SEND_4_C",
+   "group": "킬로이",
+   "title": "말 걸기 4-C",
+   "lines": [
+    {
+     "name": "킬로이",
+     "text": "다행이에요,\n○○ 공.\n무사하신 거 맞죠?",
+     "face": "KILROY"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KILROY_SEND_5_A",
+   "group": "킬로이",
+   "title": "말 걸기 5-A",
+   "lines": [
+    {
+     "name": "킬로이",
+     "text": "저기… ○○ 장군님,\n약속해 주시면 안 될까요?\n저보다 먼저 죽지 않겠다고……요………",
+     "face": "KILROY"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KILROY_SEND_5_B",
+   "group": "킬로이",
+   "title": "말 걸기 5-B",
+   "lines": [
+    {
+     "name": "킬로이",
+     "text": "○○ 장군님, 제가\n곁에 있어도 될까요?\n상처를 바로 치료할 수 있도록……",
+     "face": "KILROY"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KILROY_SEND_5_C",
+   "group": "킬로이",
+   "title": "말 걸기 5-C",
+   "lines": [
+    {
+     "name": "킬로이",
+     "text": "다행이에요,\n○○ 장군님.\n무사하신 거 맞죠?",
+     "face": "KILROY"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KILROY_SEND_6_A",
+   "group": "킬로이",
+   "title": "말 걸기 6-A",
+   "lines": [
+    {
+     "name": "킬로이",
+     "text": "저기… ○○ 왕,\n약속해 주시면 안 될까요?\n저보다 먼저 죽지 않겠다고……요………",
+     "face": "KILROY"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KILROY_SEND_6_B",
+   "group": "킬로이",
+   "title": "말 걸기 6-B",
+   "lines": [
+    {
+     "name": "킬로이",
+     "text": "○○ 왕, 제가\n곁에 있어도 될까요?\n상처를 바로 치료할 수 있도록……",
+     "face": "KILROY"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KILROY_SEND_6_C",
+   "group": "킬로이",
+   "title": "말 걸기 6-C",
+   "lines": [
+    {
+     "name": "킬로이",
+     "text": "다행이에요,\n○○ 왕.\n무사하신 거 맞죠?",
+     "face": "KILROY"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KILROY_SEND_7_A",
+   "group": "킬로이",
+   "title": "말 걸기 7-A",
+   "lines": [
+    {
+     "name": "킬로이",
+     "text": "저기… ○○ 공주님,\n약속해 주시면 안 될까요?\n저보다 먼저 죽지 않겠다고……요………",
+     "face": "KILROY"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KILROY_SEND_7_B",
+   "group": "킬로이",
+   "title": "말 걸기 7-B",
+   "lines": [
+    {
+     "name": "킬로이",
+     "text": "○○ 공주님, 제가\n곁에 있어도 될까요?\n상처를 바로 치료할 수 있도록……",
+     "face": "KILROY"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KILROY_SEND_7_C",
+   "group": "킬로이",
+   "title": "말 걸기 7-C",
+   "lines": [
+    {
+     "name": "킬로이",
+     "text": "다행이에요,\n○○ 공주님.\n무사하신 거 맞죠?",
+     "face": "KILROY"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KISA_RECV_0_A",
+   "group": "키사",
+   "title": "대답 0-A",
+   "lines": [
+    {
+     "name": "키사",
+     "text": "네가 원한다면……\n그렇게 해 줄게.",
+     "face": "KISA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KISA_RECV_0_B",
+   "group": "키사",
+   "title": "대답 0-B",
+   "lines": [
+    {
+     "name": "키사",
+     "text": "알았어.\n나도 가능한 만큼 지원할게.",
+     "face": "KISA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KISA_RECV_0_C",
+   "group": "키사",
+   "title": "대답 0-C",
+   "lines": [
+    {
+     "name": "키사",
+     "text": "괜찮아.\n싸우는 데 지장은 없어.",
+     "face": "KISA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KISA_RECV_1_A",
+   "group": "키사",
+   "title": "대답 1-A",
+   "lines": [
+    {
+     "name": "키사",
+     "text": "당신이 원한다면……\n그렇게 하겠습니다.",
+     "face": "KISA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KISA_RECV_1_B",
+   "group": "키사",
+   "title": "대답 1-B",
+   "lines": [
+    {
+     "name": "키사",
+     "text": "알겠습니다.\n저도 가능한 만큼 지원할게요.",
+     "face": "KISA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KISA_RECV_1_C",
+   "group": "키사",
+   "title": "대답 1-C",
+   "lines": [
+    {
+     "name": "키사",
+     "text": "네.\n싸우는 데 지장은 없습니다.",
+     "face": "KISA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KISA_SEND_0_A",
+   "group": "키사",
+   "title": "말 걸기 0-A",
+   "lines": [
+    {
+     "name": "키사",
+     "text": "난 살아서 임무를 완수할 거야.\n동료도 죽게 두지 않겠어.",
+     "face": "KISA"
+    },
+    {
+     "name": "키사",
+     "text": "○○,\n물론 너도.",
+     "face": "KISA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KISA_SEND_0_B",
+   "group": "키사",
+   "title": "말 걸기 0-B",
+   "lines": [
+    {
+     "name": "키사",
+     "text": "○○, 엄호할게.\n나한테서 떨어지지 마.",
+     "face": "KISA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KISA_SEND_0_C",
+   "group": "키사",
+   "title": "말 걸기 0-C",
+   "lines": [
+    {
+     "name": "키사",
+     "text": "……○○,\n무사해?",
+     "face": "KISA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KISA_SEND_10_A",
+   "group": "키사",
+   "title": "말 걸기 10-A",
+   "lines": [
+    {
+     "name": "키사",
+     "text": "저는 살아서 임무를 완수할 겁니다.\n동료도 죽게 두지 않을 거예요.",
+     "face": "KISA"
+    },
+    {
+     "name": "키사",
+     "text": "○○님,\n물론 당신도요.",
+     "face": "KISA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KISA_SEND_10_B",
+   "group": "키사",
+   "title": "말 걸기 10-B",
+   "lines": [
+    {
+     "name": "키사",
+     "text": "○○님, 엄호하겠습니다.\n저를… 곁에 두어 주세요.",
+     "face": "KISA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KISA_SEND_10_C",
+   "group": "키사",
+   "title": "말 걸기 10-C",
+   "lines": [
+    {
+     "name": "키사",
+     "text": "……○○님 아니십니까,\n무사하신가요?",
+     "face": "KISA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KISA_SEND_11_A",
+   "group": "키사",
+   "title": "말 걸기 11-A",
+   "lines": [
+    {
+     "name": "키사",
+     "text": "저는 살아서 임무를 완수할 겁니다.\n동료도 죽게 두지 않을 거예요.",
+     "face": "KISA"
+    },
+    {
+     "name": "키사",
+     "text": "아왕,\n뭐… 당신이라도요.",
+     "face": "KISA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KISA_SEND_11_B",
+   "group": "키사",
+   "title": "말 걸기 11-B",
+   "lines": [
+    {
+     "name": "키사",
+     "text": "아왕, 엄호하겠습니다.\n저를 곁에 두시죠.",
+     "face": "KISA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KISA_SEND_11_C",
+   "group": "키사",
+   "title": "말 걸기 11-C",
+   "lines": [
+    {
+     "name": "키사",
+     "text": "……아왕 아닙니까,\n무사한가요?",
+     "face": "KISA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KISA_SEND_12_A",
+   "group": "키사",
+   "title": "말 걸기 12-A",
+   "lines": [
+    {
+     "name": "키사",
+     "text": "저는 살아서 임무를 완수할 겁니다.\n동료도 죽게 두지 않을 거예요.",
+     "face": "KISA"
+    },
+    {
+     "name": "키사",
+     "text": "○○ 왕,\n물론 당신도요.",
+     "face": "KISA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KISA_SEND_12_B",
+   "group": "키사",
+   "title": "말 걸기 12-B",
+   "lines": [
+    {
+     "name": "키사",
+     "text": "○○ 왕, 엄호하겠습니다.\n저를… 곁에 두어 주세요.",
+     "face": "KISA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KISA_SEND_12_C",
+   "group": "키사",
+   "title": "말 걸기 12-C",
+   "lines": [
+    {
+     "name": "키사",
+     "text": "……○○ 왕 아니십니까,\n무사하신가요?",
+     "face": "KISA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KISA_SEND_13_A",
+   "group": "키사",
+   "title": "말 걸기 13-A",
+   "lines": [
+    {
+     "name": "키사",
+     "text": "저는 살아서 임무를 완수할 겁니다.\n동료도 죽게 두지 않을 거예요.",
+     "face": "KISA"
+    },
+    {
+     "name": "키사",
+     "text": "○○ 왕자님,\n물론 당신도요.",
+     "face": "KISA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KISA_SEND_13_B",
+   "group": "키사",
+   "title": "말 걸기 13-B",
+   "lines": [
+    {
+     "name": "키사",
+     "text": "○○ 왕자님, 엄호하겠습니다.\n저를… 곁에 두어 주세요.",
+     "face": "KISA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KISA_SEND_13_C",
+   "group": "키사",
+   "title": "말 걸기 13-C",
+   "lines": [
+    {
+     "name": "키사",
+     "text": "……○○ 왕자님 아니십니까,\n무사하신가요?",
+     "face": "KISA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KISA_SEND_14_A",
+   "group": "키사",
+   "title": "말 걸기 14-A",
+   "lines": [
+    {
+     "name": "키사",
+     "text": "저는 살아서 임무를 완수할 겁니다.\n동료도 죽게 두지 않을 거예요.",
+     "face": "KISA"
+    },
+    {
+     "name": "키사",
+     "text": "○○ 공주님,\n물론 당신도요.",
+     "face": "KISA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KISA_SEND_14_B",
+   "group": "키사",
+   "title": "말 걸기 14-B",
+   "lines": [
+    {
+     "name": "키사",
+     "text": "○○ 공주님, 엄호하겠습니다.\n저를… 곁에 두어 주세요.",
+     "face": "KISA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KISA_SEND_14_C",
+   "group": "키사",
+   "title": "말 걸기 14-C",
+   "lines": [
+    {
+     "name": "키사",
+     "text": "……○○ 공주님 아니십니까,\n무사하신가요?",
+     "face": "KISA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KISA_SEND_15_A",
+   "group": "키사",
+   "title": "말 걸기 15-A",
+   "lines": [
+    {
+     "name": "키사",
+     "text": "저는 살아서 임무를 완수할 겁니다.\n동료도 죽게 두지 않을 거예요.",
+     "face": "KISA"
+    },
+    {
+     "name": "키사",
+     "text": "○○ 경,\n물론 당신도요.",
+     "face": "KISA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KISA_SEND_15_B",
+   "group": "키사",
+   "title": "말 걸기 15-B",
+   "lines": [
+    {
+     "name": "키사",
+     "text": "○○ 경, 엄호하겠습니다.\n저를… 곁에 두어 주세요.",
+     "face": "KISA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KISA_SEND_15_C",
+   "group": "키사",
+   "title": "말 걸기 15-C",
+   "lines": [
+    {
+     "name": "키사",
+     "text": "……○○ 경 아니십니까,\n무사하신가요?",
+     "face": "KISA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KISA_SEND_16_A",
+   "group": "키사",
+   "title": "말 걸기 16-A",
+   "lines": [
+    {
+     "name": "키사",
+     "text": "저는 살아서 임무를 완수할 겁니다.\n동료도 죽게 두지 않을 거예요.",
+     "face": "KISA"
+    },
+    {
+     "name": "키사",
+     "text": "참모 공,\n뭐… 당신이라도요.",
+     "face": "KISA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KISA_SEND_16_B",
+   "group": "키사",
+   "title": "말 걸기 16-B",
+   "lines": [
+    {
+     "name": "키사",
+     "text": "참모 공, 엄호해 드리죠.\n저한테서 떨어지지 마요.",
+     "face": "KISA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KISA_SEND_16_C",
+   "group": "키사",
+   "title": "말 걸기 16-C",
+   "lines": [
+    {
+     "name": "키사",
+     "text": "……참모 공,\n무사한 모양이네요?",
+     "face": "KISA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KISA_SEND_17_A",
+   "group": "키사",
+   "title": "말 걸기 17-A",
+   "lines": [
+    {
+     "name": "키사",
+     "text": "저는 살아서 임무를 완수할 겁니다.\n동료도 죽게 두지 않을 거예요.",
+     "face": "KISA"
+    },
+    {
+     "name": "키사",
+     "text": "○○ 대장님,\n물론 당신도요……",
+     "face": "KISA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KISA_SEND_17_B",
+   "group": "키사",
+   "title": "말 걸기 17-B",
+   "lines": [
+    {
+     "name": "키사",
+     "text": "○○ 대장님, 엄호하겠습니다!\n저를… 곁에 두어 주세요.",
+     "face": "KISA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KISA_SEND_17_C",
+   "group": "키사",
+   "title": "말 걸기 17-C",
+   "lines": [
+    {
+     "name": "키사",
+     "text": "○○ 대장님 아니십니까!\n무사하신가요!?",
+     "face": "KISA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KISA_SEND_1_A",
+   "group": "키사",
+   "title": "말 걸기 1-A",
+   "lines": [
+    {
+     "name": "키사",
+     "text": "저는 살아서 임무를 완수할 겁니다.\n동료도 죽게 두지 않을 거예요.",
+     "face": "KISA"
+    },
+    {
+     "name": "키사",
+     "text": "○○ 공,\n물론 당신도요.",
+     "face": "KISA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KISA_SEND_1_B",
+   "group": "키사",
+   "title": "말 걸기 1-B",
+   "lines": [
+    {
+     "name": "키사",
+     "text": "○○ 공, 엄호하겠습니다.\n저를… 곁에 두어 주세요.",
+     "face": "KISA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KISA_SEND_1_C",
+   "group": "키사",
+   "title": "말 걸기 1-C",
+   "lines": [
+    {
+     "name": "키사",
+     "text": "……○○ 공 아니십니까,\n무사하신가요?",
+     "face": "KISA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KISA_SEND_2_A",
+   "group": "키사",
+   "title": "말 걸기 2-A",
+   "lines": [
+    {
+     "name": "키사",
+     "text": "저는 살아서 임무를 완수할 겁니다.\n동료도 죽게 두지 않을 거예요.",
+     "face": "KISA"
+    },
+    {
+     "name": "키사",
+     "text": "○○ 여왕님,\n물론 당신도요.",
+     "face": "KISA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KISA_SEND_2_B",
+   "group": "키사",
+   "title": "말 걸기 2-B",
+   "lines": [
+    {
+     "name": "키사",
+     "text": "○○ 여왕님, 엄호하겠습니다.\n저를… 곁에 두어 주세요.",
+     "face": "KISA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KISA_SEND_2_C",
+   "group": "키사",
+   "title": "말 걸기 2-C",
+   "lines": [
+    {
+     "name": "키사",
+     "text": "……○○ 여왕님 아니십니까,\n무사하신가요?",
+     "face": "KISA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KISA_SEND_3_A",
+   "group": "키사",
+   "title": "말 걸기 3-A",
+   "lines": [
+    {
+     "name": "키사",
+     "text": "난 살아서 임무를 완수할 거야.\n동료도 죽게 두지 않겠어.",
+     "face": "KISA"
+    },
+    {
+     "name": "키사",
+     "text": "타나스 공,\n뭐… 너라도.",
+     "face": "KISA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KISA_SEND_3_B",
+   "group": "키사",
+   "title": "말 걸기 3-B",
+   "lines": [
+    {
+     "name": "키사",
+     "text": "타나스 공, 엄호할게.\n나한테서 떨어지지 마.",
+     "face": "KISA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KISA_SEND_3_C",
+   "group": "키사",
+   "title": "말 걸기 3-C",
+   "lines": [
+    {
+     "name": "키사",
+     "text": "……타나스 공,\n무사한가 봐?",
+     "face": "KISA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KISA_SEND_4_A",
+   "group": "키사",
+   "title": "말 걸기 4-A",
+   "lines": [
+    {
+     "name": "키사",
+     "text": "저는 살아서 임무를 완수할 겁니다.\n동료도 죽게 두지 않을 거예요.",
+     "face": "KISA"
+    },
+    {
+     "name": "키사",
+     "text": "당연히\n폐하도 지켜 드릴 겁니다.",
+     "face": "KISA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KISA_SEND_4_B",
+   "group": "키사",
+   "title": "말 걸기 4-B",
+   "lines": [
+    {
+     "name": "키사",
+     "text": "폐하, 엄호하겠습니다.\n저를… 곁에 두어 주세요.",
+     "face": "KISA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KISA_SEND_4_C",
+   "group": "키사",
+   "title": "말 걸기 4-C",
+   "lines": [
+    {
+     "name": "키사",
+     "text": "……사자왕님,\n무사하십니까?",
+     "face": "KISA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KISA_SEND_5_A",
+   "group": "키사",
+   "title": "말 걸기 5-A",
+   "lines": [
+    {
+     "name": "키사",
+     "text": "저는 살아서 임무를 완수할 겁니다.\n동료도 죽게 두지 않을 거예요.",
+     "face": "KISA"
+    },
+    {
+     "name": "키사",
+     "text": "용왕자님,\n물론 당신도요.",
+     "face": "KISA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KISA_SEND_5_B",
+   "group": "키사",
+   "title": "말 걸기 5-B",
+   "lines": [
+    {
+     "name": "키사",
+     "text": "용왕자님, 엄호하겠습니다.\n저를… 곁에 두어 주세요.",
+     "face": "KISA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KISA_SEND_5_C",
+   "group": "키사",
+   "title": "말 걸기 5-C",
+   "lines": [
+    {
+     "name": "키사",
+     "text": "……용왕자님 아니십니까,\n무사하신가요?",
+     "face": "KISA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KISA_SEND_6_A",
+   "group": "키사",
+   "title": "말 걸기 6-A",
+   "lines": [
+    {
+     "name": "키사",
+     "text": "저는 살아서 임무를 완수할 겁니다.\n동료도 죽게 두지 않을 거예요.",
+     "face": "KISA"
+    },
+    {
+     "name": "키사",
+     "text": "황제 ○○,\n물론 당신도요.",
+     "face": "KISA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KISA_SEND_6_B",
+   "group": "키사",
+   "title": "말 걸기 6-B",
+   "lines": [
+    {
+     "name": "키사",
+     "text": "황제 ○○, 엄호하겠습니다.\n저를… 곁에 두어 주세요.",
+     "face": "KISA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KISA_SEND_6_C",
+   "group": "키사",
+   "title": "말 걸기 6-C",
+   "lines": [
+    {
+     "name": "키사",
+     "text": "……황제 ○○ 아니십니까,\n무사하신가요?",
+     "face": "KISA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KISA_SEND_7_A",
+   "group": "키사",
+   "title": "말 걸기 7-A",
+   "lines": [
+    {
+     "name": "키사",
+     "text": "저는 살아서 임무를 완수할 겁니다.\n동료도 죽게 두지 않을 거예요.",
+     "face": "KISA"
+    },
+    {
+     "name": "키사",
+     "text": "○○님,\n물론 당신도요.",
+     "face": "KISA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KISA_SEND_7_B",
+   "group": "키사",
+   "title": "말 걸기 7-B",
+   "lines": [
+    {
+     "name": "키사",
+     "text": "○○님, 엄호하겠습니다.\n저를… 곁에 두어 주세요.",
+     "face": "KISA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KISA_SEND_7_C",
+   "group": "키사",
+   "title": "말 걸기 7-C",
+   "lines": [
+    {
+     "name": "키사",
+     "text": "……○○님 아니십니까,\n무사하신가요?",
+     "face": "KISA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KISA_SEND_8_A",
+   "group": "키사",
+   "title": "말 걸기 8-A",
+   "lines": [
+    {
+     "name": "키사",
+     "text": "저는 살아서 임무를 완수할 겁니다.\n동료도 죽게 두지 않을 거예요.",
+     "face": "KISA"
+    },
+    {
+     "name": "키사",
+     "text": "○○ 장군님,\n물론 당신도요.",
+     "face": "KISA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KISA_SEND_8_B",
+   "group": "키사",
+   "title": "말 걸기 8-B",
+   "lines": [
+    {
+     "name": "키사",
+     "text": "○○ 장군님, 엄호하겠습니다.\n저를… 곁에 두어 주세요.",
+     "face": "KISA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KISA_SEND_8_C",
+   "group": "키사",
+   "title": "말 걸기 8-C",
+   "lines": [
+    {
+     "name": "키사",
+     "text": "……○○ 장군님 아니십니까,\n무사하신가요?",
+     "face": "KISA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KISA_SEND_9_A",
+   "group": "키사",
+   "title": "말 걸기 9-A",
+   "lines": [
+    {
+     "name": "키사",
+     "text": "저는 살아서 임무를 완수할 겁니다.\n동료도 죽게 두지 않을 거예요.",
+     "face": "KISA"
+    },
+    {
+     "name": "키사",
+     "text": "응왕님,\n물론 당신도요.",
+     "face": "KISA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KISA_SEND_9_B",
+   "group": "키사",
+   "title": "말 걸기 9-B",
+   "lines": [
+    {
+     "name": "키사",
+     "text": "응왕님, 엄호하겠습니다.\n저를… 곁에 두어 주세요.",
+     "face": "KISA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KISA_SEND_9_C",
+   "group": "키사",
+   "title": "말 걸기 9-C",
+   "lines": [
+    {
+     "name": "키사",
+     "text": "……응왕님 아니십니까,\n무사하신가요?",
+     "face": "KISA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KURTHNAGA_RECV_0_A",
+   "group": "쿠르트나가",
+   "title": "대답 0-A",
+   "lines": [
+    {
+     "name": "쿠르트나가",
+     "text": "……네. 전 죽지 않을 겁니다.\n내일이라는 시간을…\n당신과 살아가야 하니까요.",
+     "face": "KURTHNAGA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KURTHNAGA_RECV_0_B",
+   "group": "쿠르트나가",
+   "title": "대답 0-B",
+   "lines": [
+    {
+     "name": "쿠르트나가",
+     "text": "네.\n제가… 힘이 될 수 있다면요.",
+     "face": "KURTHNAGA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KURTHNAGA_RECV_0_C",
+   "group": "쿠르트나가",
+   "title": "대답 0-C",
+   "lines": [
+    {
+     "name": "쿠르트나가",
+     "text": "감사합니다.\n……저는 괜찮아요.",
+     "face": "KURTHNAGA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KURTHNAGA_RECV_1_A",
+   "group": "쿠르트나가",
+   "title": "대답 1-A",
+   "lines": [
+    {
+     "name": "쿠르트나가",
+     "text": "……응. 난 죽지 않을 거야.\n내일이라는 시간을…\n너와 함께 살아가야 하니까.",
+     "face": "KURTHNAGA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KURTHNAGA_RECV_1_B",
+   "group": "쿠르트나가",
+   "title": "대답 1-B",
+   "lines": [
+    {
+     "name": "쿠르트나가",
+     "text": "응.\n내가… 힘이 될 수 있다면.",
+     "face": "KURTHNAGA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KURTHNAGA_RECV_1_C",
+   "group": "쿠르트나가",
+   "title": "대답 1-C",
+   "lines": [
+    {
+     "name": "쿠르트나가",
+     "text": "고마워.\n……난 괜찮아.",
+     "face": "KURTHNAGA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KURTHNAGA_SEND_0_A",
+   "group": "쿠르트나가",
+   "title": "말 걸기 0-A",
+   "lines": [
+    {
+     "name": "쿠르트나가",
+     "text": "○○ 공,\n당신이 함께 계셔 주시기에\n저는… 서 있을 수 있는 겁니다.",
+     "face": "KURTHNAGA"
+    },
+    {
+     "name": "쿠르트나가",
+     "text": "부디…… 죽지 마세요………",
+     "face": "KURTHNAGA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KURTHNAGA_SEND_0_B",
+   "group": "쿠르트나가",
+   "title": "말 걸기 0-B",
+   "lines": [
+    {
+     "name": "쿠르트나가",
+     "text": "죄송합니다,\n○○ 공……\n곁에 있어도… 괜찮을까요?",
+     "face": "KURTHNAGA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KURTHNAGA_SEND_0_C",
+   "group": "쿠르트나가",
+   "title": "말 걸기 0-C",
+   "lines": [
+    {
+     "name": "쿠르트나가",
+     "text": "아… ○○ 공.\n무사하십니까?",
+     "face": "KURTHNAGA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KURTHNAGA_SEND_1_A",
+   "group": "쿠르트나가",
+   "title": "말 걸기 1-A",
+   "lines": [
+    {
+     "name": "쿠르트나가",
+     "text": "○○,\n네가 곁에 있기에\n나는… 서 있을 수 있는 거야.",
+     "face": "KURTHNAGA"
+    },
+    {
+     "name": "쿠르트나가",
+     "text": "부디…… 죽지 말아 줘………",
+     "face": "KURTHNAGA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KURTHNAGA_SEND_1_B",
+   "group": "쿠르트나가",
+   "title": "말 걸기 1-B",
+   "lines": [
+    {
+     "name": "쿠르트나가",
+     "text": "미안해,\n○○……\n곁에 있어도… 될까?",
+     "face": "KURTHNAGA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KURTHNAGA_SEND_1_C",
+   "group": "쿠르트나가",
+   "title": "말 걸기 1-C",
+   "lines": [
+    {
+     "name": "쿠르트나가",
+     "text": "아… ○○.\n무사해?",
+     "face": "KURTHNAGA"
+    }
+   ]
+  },
+  {
+   "id": "MMY_KURTHNAGA_SEND_2_A",
+   "group": "쿠르트나가",
+   "title": "말 걸기 2-A",
+   "lines": [
+    {
+     "name": "쿠르트나가",
+     "text": "○○老、\nあなたがいてくださるから\n私は…立っていられるのです。",
+     "face": "KURTHNAGA"
+    },
+    {
+     "name": "쿠르트나가",
+     "text": "どうか……死なないで………",
+     "face": "KURTHNAGA"
+    }
+   ],
+   "untranslated": true
+  },
+  {
+   "id": "MMY_KURTHNAGA_SEND_2_B",
+   "group": "쿠르트나가",
+   "title": "말 걸기 2-B",
+   "lines": [
+    {
+     "name": "쿠르트나가",
+     "text": "すみません、\n○○老……\n傍にいて…構わないでしょうか？",
+     "face": "KURTHNAGA"
+    }
+   ],
+   "untranslated": true
+  },
+  {
+   "id": "MMY_KURTHNAGA_SEND_2_C",
+   "group": "쿠르트나가",
+   "title": "말 걸기 2-C",
+   "lines": [
+    {
+     "name": "쿠르트나가",
+     "text": "あ…　○○老。\n무사하십니까?",
+     "face": "KURTHNAGA"
+    }
+   ],
+   "untranslated": true
+  },
+  {
+   "id": "MMY_KURTHNAGA_SEND_3_A",
+   "group": "쿠르트나가",
+   "title": "말 걸기 3-A",
+   "lines": [
+    {
+     "name": "쿠르트나가",
+     "text": "○○王子、\nあなたがいてくださるから\n私は…立っていられるのです。",
+     "face": "KURTHNAGA"
+    },
+    {
+     "name": "쿠르트나가",
+     "text": "どうか……死なないで………",
+     "face": "KURTHNAGA"
+    }
+   ],
+   "untranslated": true
+  },
+  {
+   "id": "MMY_KURTHNAGA_SEND_3_B",
+   "group": "쿠르트나가",
+   "title": "말 걸기 3-B",
+   "lines": [
+    {
+     "name": "쿠르트나가",
+     "text": "すみません、\n○○王子……\n傍にいて…構わないでしょうか？",
+     "face": "KURTHNAGA"
+    }
+   ],
+   "untranslated": true
+  },
+  {
+   "id": "MMY_KURTHNAGA_SEND_3_C",
+   "group": "쿠르트나가",
+   "title": "말 걸기 3-C",
+   "lines": [
+    {
+     "name": "쿠르트나가",
+     "text": "あ…　○○王子。\n무사하십니까?",
+     "face": "KURTHNAGA"
+    }
+   ],
+   "untranslated": true
+  },
+  {
+   "id": "MMY_KURTHNAGA_SEND_4_A",
+   "group": "쿠르트나가",
+   "title": "말 걸기 4-A",
+   "lines": [
+    {
+     "name": "쿠르트나가",
+     "text": "○○姫、\nあなたがいてくださるから\n私は…立っていられるのです。",
+     "face": "KURTHNAGA"
+    },
+    {
+     "name": "쿠르트나가",
+     "text": "どうか……死なないで………",
+     "face": "KURTHNAGA"
+    }
+   ],
+   "untranslated": true
+  },
+  {
+   "id": "MMY_KURTHNAGA_SEND_4_B",
+   "group": "쿠르트나가",
+   "title": "말 걸기 4-B",
+   "lines": [
+    {
+     "name": "쿠르트나가",
+     "text": "すみません、\n○○姫……\n傍にいて…構わないでしょうか？",
+     "face": "KURTHNAGA"
+    }
+   ],
+   "untranslated": true
+  },
+  {
+   "id": "MMY_KURTHNAGA_SEND_4_C",
+   "group": "쿠르트나가",
+   "title": "말 걸기 4-C",
+   "lines": [
+    {
+     "name": "쿠르트나가",
+     "text": "あ…　○○姫。\n무사하십니까?",
+     "face": "KURTHNAGA"
+    }
+   ],
+   "untranslated": true
+  },
+  {
+   "id": "MMY_SANAKI_RECV_0_A",
+   "group": "사나키",
+   "title": "대답 0-A",
+   "lines": [
+    {
+     "name": "사나키",
+     "text": "……死なぬ。\nわたしはベグニオン皇帝じゃ。",
+     "face": "SANAKI"
+    },
+    {
+     "name": "사나키",
+     "text": "我が民たちと…そなたのため\nわたしは決して死なぬ。",
+     "face": "SANAKI"
+    }
+   ],
+   "untranslated": true
+  },
+  {
+   "id": "MMY_SANAKI_RECV_0_B",
+   "group": "사나키",
+   "title": "대답 0-B",
+   "lines": [
+    {
+     "name": "사나키",
+     "text": "……うむ、よかろう。\nわたしはそなたを助ける。\n持ちつ持たれつじゃな。",
+     "face": "SANAKI"
+    }
+   ],
+   "untranslated": true
+  },
+  {
+   "id": "MMY_SANAKI_RECV_0_C",
+   "group": "사나키",
+   "title": "대답 0-C",
+   "lines": [
+    {
+     "name": "사나키",
+     "text": "…無論じゃ。\nわたしとて\n戦う術は心得ておる。",
+     "face": "SANAKI"
+    }
+   ],
+   "untranslated": true
+  },
+  {
+   "id": "MMY_SANAKI_SEND_0_A",
+   "group": "사나키",
+   "title": "말 걸기 0-A",
+   "lines": [
+    {
+     "name": "사나키",
+     "text": "○○……\n死んではならぬぞ。",
+     "face": "SANAKI"
+    },
+    {
+     "name": "사나키",
+     "text": "これは命令…ではなく\nお願いごとじゃ。よいな？",
+     "face": "SANAKI"
+    }
+   ],
+   "untranslated": true
+  },
+  {
+   "id": "MMY_SANAKI_SEND_0_B",
+   "group": "사나키",
+   "title": "말 걸기 0-B",
+   "lines": [
+    {
+     "name": "사나키",
+     "text": "待つのじゃ、○○。\nそなたは\nわたしと共に戦うがよいぞ。",
+     "face": "SANAKI"
+    }
+   ],
+   "untranslated": true
+  },
+  {
+   "id": "MMY_SANAKI_SEND_0_C",
+   "group": "사나키",
+   "title": "말 걸기 0-C",
+   "lines": [
+    {
+     "name": "사나키",
+     "text": "○○,\n無理などしておらぬか？",
+     "face": "SANAKI"
+    }
+   ],
+   "untranslated": true
+  },
+  {
+   "id": "MMY_SANAKI_SEND_1_A",
+   "group": "사나키",
+   "title": "말 걸기 1-A",
+   "lines": [
+    {
+     "name": "사나키",
+     "text": "○○殿……\n죽으시면 안 됩니다。",
+     "face": "SANAKI"
+    },
+    {
+     "name": "사나키",
+     "text": "わたしの…\n心からのお願いごとじゃ。",
+     "face": "SANAKI"
+    }
+   ],
+   "untranslated": true
+  },
+  {
+   "id": "MMY_SANAKI_SEND_1_B",
+   "group": "사나키",
+   "title": "말 걸기 1-B",
+   "lines": [
+    {
+     "name": "사나키",
+     "text": "待たれよ、○○殿。\nわたしと共に戦おうぞ。",
+     "face": "SANAKI"
+    }
+   ],
+   "untranslated": true
+  },
+  {
+   "id": "MMY_SANAKI_SEND_1_C",
+   "group": "사나키",
+   "title": "말 걸기 1-C",
+   "lines": [
+    {
+     "name": "사나키",
+     "text": "○○殿、\n無理などしておられぬか？",
+     "face": "SANAKI"
+    }
+   ],
+   "untranslated": true
+  },
+  {
+   "id": "MMY_SANAKI_SEND_2_A",
+   "group": "사나키",
+   "title": "말 걸기 2-A",
+   "lines": [
+    {
+     "name": "사나키",
+     "text": "○○将軍……\n死んではならぬぞ。",
+     "face": "SANAKI"
+    },
+    {
+     "name": "사나키",
+     "text": "これは命令…ではなく\nお願いごとじゃ。よいな？",
+     "face": "SANAKI"
+    }
+   ],
+   "untranslated": true
+  },
+  {
+   "id": "MMY_SANAKI_SEND_2_B",
+   "group": "사나키",
+   "title": "말 걸기 2-B",
+   "lines": [
+    {
+     "name": "사나키",
+     "text": "待たれよ、○○将軍。\nそなたは\nわたしと共に戦うがよいぞ。",
+     "face": "SANAKI"
+    }
+   ],
+   "untranslated": true
+  },
+  {
+   "id": "MMY_SANAKI_SEND_2_C",
+   "group": "사나키",
+   "title": "말 걸기 2-C",
+   "lines": [
+    {
+     "name": "사나키",
+     "text": "○○将軍、\n無理などしておらぬか？",
+     "face": "SANAKI"
+    }
+   ],
+   "untranslated": true
+  },
+  {
+   "id": "MMY_SANAKI_SEND_3_A",
+   "group": "사나키",
+   "title": "말 걸기 3-A",
+   "lines": [
+    {
+     "name": "사나키",
+     "text": "鷹王殿……\n죽으시면 안 됩니다。",
+     "face": "SANAKI"
+    },
+    {
+     "name": "사나키",
+     "text": "わたしの…\n心からのお願いごとじゃ。",
+     "face": "SANAKI"
+    }
+   ],
+   "untranslated": true
+  },
+  {
+   "id": "MMY_SANAKI_SEND_3_B",
+   "group": "사나키",
+   "title": "말 걸기 3-B",
+   "lines": [
+    {
+     "name": "사나키",
+     "text": "待たれよ、鷹王殿。\nわたしと共に戦おうぞ。",
+     "face": "SANAKI"
+    }
+   ],
+   "untranslated": true
+  },
+  {
+   "id": "MMY_SANAKI_SEND_3_C",
+   "group": "사나키",
+   "title": "말 걸기 3-C",
+   "lines": [
+    {
+     "name": "사나키",
+     "text": "鷹王殿、\n無理などしておられぬか？",
+     "face": "SANAKI"
+    }
+   ],
+   "untranslated": true
+  },
+  {
+   "id": "MMY_SANAKI_SEND_4_A",
+   "group": "사나키",
+   "title": "말 걸기 4-A",
+   "lines": [
+    {
+     "name": "사나키",
+     "text": "鴉王……\n死んではならぬぞ。",
+     "face": "SANAKI"
+    },
+    {
+     "name": "사나키",
+     "text": "これは命令…ではなく\nお願いごとじゃ。よいな？",
+     "face": "SANAKI"
+    }
+   ],
+   "untranslated": true
+  },
+  {
+   "id": "MMY_SANAKI_SEND_4_B",
+   "group": "사나키",
+   "title": "말 걸기 4-B",
+   "lines": [
+    {
+     "name": "사나키",
+     "text": "待つのじゃ、鴉王。\nそなたは\nわたしと共に戦うがよいぞ。",
+     "face": "SANAKI"
+    }
+   ],
+   "untranslated": true
+  },
+  {
+   "id": "MMY_SANAKI_SEND_4_C",
+   "group": "사나키",
+   "title": "말 걸기 4-C",
+   "lines": [
+    {
+     "name": "사나키",
+     "text": "鴉王、\n無理などしておらぬか？",
+     "face": "SANAKI"
+    }
+   ],
+   "untranslated": true
+  },
+  {
+   "id": "MMY_SANAKI_SEND_5_A",
+   "group": "사나키",
+   "title": "말 걸기 5-A",
+   "lines": [
+    {
+     "name": "사나키",
+     "text": "○○王……\n죽으시면 안 됩니다。",
+     "face": "SANAKI"
+    },
+    {
+     "name": "사나키",
+     "text": "わたしの…\n心からのお願いごとじゃ。",
+     "face": "SANAKI"
+    }
+   ],
+   "untranslated": true
+  },
+  {
+   "id": "MMY_SANAKI_SEND_5_B",
+   "group": "사나키",
+   "title": "말 걸기 5-B",
+   "lines": [
+    {
+     "name": "사나키",
+     "text": "待たれよ、○○王。\nわたしと共に戦おうぞ。",
+     "face": "SANAKI"
+    }
+   ],
+   "untranslated": true
+  },
+  {
+   "id": "MMY_SANAKI_SEND_5_C",
+   "group": "사나키",
+   "title": "말 걸기 5-C",
+   "lines": [
+    {
+     "name": "사나키",
+     "text": "○○王、\n無理などしておられぬか？",
+     "face": "SANAKI"
+    }
+   ],
+   "untranslated": true
+  },
+  {
+   "id": "MMY_SANAKI_SEND_6_A",
+   "group": "사나키",
+   "title": "말 걸기 6-A",
+   "lines": [
+    {
+     "name": "사나키",
+     "text": "○○卿……\n죽으시면 안 됩니다。",
+     "face": "SANAKI"
+    },
+    {
+     "name": "사나키",
+     "text": "わたしの…\n心からのお願いごとじゃ。",
+     "face": "SANAKI"
+    }
+   ],
+   "untranslated": true
+  },
+  {
+   "id": "MMY_SANAKI_SEND_6_B",
+   "group": "사나키",
+   "title": "말 걸기 6-B",
+   "lines": [
+    {
+     "name": "사나키",
+     "text": "待たれよ、○○卿。\nわたしと共に戦おうぞ。",
+     "face": "SANAKI"
+    }
+   ],
+   "untranslated": true
+  },
+  {
+   "id": "MMY_SANAKI_SEND_6_C",
+   "group": "사나키",
+   "title": "말 걸기 6-C",
+   "lines": [
+    {
+     "name": "사나키",
+     "text": "○○卿、\n無理などしておられぬか？",
+     "face": "SANAKI"
+    }
+   ],
+   "untranslated": true
+  },
+  {
+   "id": "MMY_SOTHE_RECV_0_A",
+   "group": "소더",
+   "title": "대답 0-A",
+   "lines": [
+    {
+     "name": "소더",
+     "text": "절대라고는 장담 못 해.\n하지만…… 노력은 해 볼게.\n그걸로는 안 될까?",
+     "face": "SOTHE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_SOTHE_RECV_0_B",
+   "group": "소더",
+   "title": "대답 0-B",
+   "lines": [
+    {
+     "name": "소더",
+     "text": "………알겠어.\n나도 그게 좋다고 생각해.",
+     "face": "SOTHE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_SOTHE_RECV_0_C",
+   "group": "소더",
+   "title": "대답 0-C",
+   "lines": [
+    {
+     "name": "소더",
+     "text": "……딱히 문제는 없어.\n…그쪽은?",
+     "face": "SOTHE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_SOTHE_SEND_0_A",
+   "group": "소더",
+   "title": "말 걸기 0-A",
+   "lines": [
+    {
+     "name": "소더",
+     "text": "いつも傍にいてくれ\n○○……",
+     "face": "SOTHE"
+    },
+    {
+     "name": "소더",
+     "text": "俺が全力で護るから…\n決して死なないでくれ。",
+     "face": "SOTHE"
+    }
+   ],
+   "untranslated": true
+  },
+  {
+   "id": "MMY_SOTHE_SEND_0_B",
+   "group": "소더",
+   "title": "말 걸기 0-B",
+   "lines": [
+    {
+     "name": "소더",
+     "text": "○○,\nいっしょに行動しないか？\n……無理にとは言わないけど。",
+     "face": "SOTHE"
+    }
+   ],
+   "untranslated": true
+  },
+  {
+   "id": "MMY_SOTHE_SEND_0_C",
+   "group": "소더",
+   "title": "말 걸기 0-C",
+   "lines": [
+    {
+     "name": "소더",
+     "text": "……○○,\nその…無事か？",
+     "face": "SOTHE"
+    }
+   ],
+   "untranslated": true
+  },
+  {
+   "id": "MMY_SOTHE_SEND_10_A",
+   "group": "소더",
+   "title": "말 걸기 10-A",
+   "lines": [
+    {
+     "name": "소더",
+     "text": "いつも傍にいてくれ\n鷹王……",
+     "face": "SOTHE"
+    },
+    {
+     "name": "소더",
+     "text": "俺が全力で護るから…\n決して死なないでほしい。",
+     "face": "SOTHE"
+    }
+   ],
+   "untranslated": true
+  },
+  {
+   "id": "MMY_SOTHE_SEND_10_B",
+   "group": "소더",
+   "title": "말 걸기 10-B",
+   "lines": [
+    {
+     "name": "소더",
+     "text": "응왕,\n같이 행동해 주지 않을래?\n……하기 싫으면 상관없고.",
+     "face": "SOTHE"
+    }
+   ]
+  },
+  {
+   "id": "MMY_SOTHE_SEND_10_C",
+   "group": "소더",
+   "title": "말 걸기 10-C",
+   "lines": [
+    {
+     "name": "소더",
+     "text": "……鷹王。\nその…無事か？",
+     "face": "SOTHE"
+    }
+   ],
+   "untranslated": true
+  },
+  {
+   "id": "MMY_SOTHE_SEND_11_A",
+   "group": "소더",
+   "title": "말 걸기 11-A",
+   "lines": [
+    {
+     "name": "소더",
+     "text": "いつも傍にいてくれ\n○○様……",
+     "face": "SOTHE"
+    },
+    {
+     "name": "소더",
+     "text": "俺が全力で護るから…\n決して死なないでほしい。",
+     "face": "SOTHE"
+    }
+   ],
+   "untranslated": true
+  },
+  {
+   "id": "MMY_SOTHE_SEND_11_B",
+   "group": "소더",
+   "title": "말 걸기 11-B",
+   "lines": [
+    {
+     "name": "소더",
+     "text": "○○様、\nいっしょに行動してくれないか？\n……無理にとは言わないけど。",
+     "face": "SOTHE"
+    }
+   ],
+   "untranslated": true
+  },
+  {
+   "id": "MMY_SOTHE_SEND_11_C",
+   "group": "소더",
+   "title": "말 걸기 11-C",
+   "lines": [
+    {
+     "name": "소더",
+     "text": "……○○様。\nその…無事か？",
+     "face": "SOTHE"
+    }
+   ],
+   "untranslated": true
+  },
+  {
+   "id": "MMY_SOTHE_SEND_12_A",
+   "group": "소더",
+   "title": "말 걸기 12-A",
+   "lines": [
+    {
+     "name": "소더",
+     "text": "いつも傍にいてくれ\n鴉王……",
+     "face": "SOTHE"
+    },
+    {
+     "name": "소더",
+     "text": "俺が全力で護るから…\n決して死なないでほしい。",
+     "face": "SOTHE"
+    }
+   ],
+   "untranslated": true
+  },
+  {
+   "id": "MMY_SOTHE_SEND_12_B",
+   "group": "소더",
+   "title": "말 걸기 12-B",
+   "lines": [
+    {
+     "name": "소더",
+     "text": "鴉王、\nいっしょに行動してくれないか？\n……無理にとは言わないけど。",
+     "face": "SOTHE"
+    }
+   ],
+   "untranslated": true
+  },
+  {
+   "id": "MMY_SOTHE_SEND_12_C",
+   "group": "소더",
+   "title": "말 걸기 12-C",
+   "lines": [
+    {
+     "name": "소더",
+     "text": "……鴉王。\nその…無事か？",
+     "face": "SOTHE"
+    }
+   ],
+   "untranslated": true
+  },
+  {
+   "id": "MMY_SOTHE_SEND_13_A",
+   "group": "소더",
+   "title": "말 걸기 13-A",
+   "lines": [
+    {
+     "name": "소더",
+     "text": "いつも傍にいてくれ\n○○王……",
+     "face": "SOTHE"
+    },
+    {
+     "name": "소더",
+     "text": "俺が全力で護るから…\n決して死なないでほしい。",
+     "face": "SOTHE"
+    }
+   ],
+   "untranslated": true
+  },
+  {
+   "id": "MMY_SOTHE_SEND_13_B",
+   "group": "소더",
+   "title": "말 걸기 13-B",
+   "lines": [
+    {
+     "name": "소더",
+     "text": "○○王、\nいっしょに行動してくれないか？\n……無理にとは言わないけど。",
+     "face": "SOTHE"
+    }
+   ],
+   "untranslated": true
+  },
+  {
+   "id": "MMY_SOTHE_SEND_13_C",
+   "group": "소더",
+   "title": "말 걸기 13-C",
+   "lines": [
+    {
+     "name": "소더",
+     "text": "……○○王。\nその…無事か？",
+     "face": "SOTHE"
+    }
+   ],
+   "untranslated": true
+  },
+  {
+   "id": "MMY_SOTHE_SEND_14_A",
+   "group": "소더",
+   "title": "말 걸기 14-A",
+   "lines": [
+    {
+     "name": "소더",
+     "text": "いつも傍にいてくれ\n○○姫……",
+     "face": "SOTHE"
+    },
+    {
+     "name": "소더",
+     "text": "俺が全力で護るから…\n決して死なないでほしい。",
+     "face": "SOTHE"
+    }
+   ],
+   "untranslated": true
+  },
+  {
+   "id": "MMY_SOTHE_SEND_14_B",
+   "group": "소더",
+   "title": "말 걸기 14-B",
+   "lines": [
+    {
+     "name": "소더",
+     "text": "○○姫、\nいっしょに行動してくれないか？\n……無理にとは言わないけど。",
+     "face": "SOTHE"
+    }
+   ],
+   "untranslated": true
+  },
+  {
+   "id": "MMY_SOTHE_SEND_14_C",
+   "group": "소더",
+   "title": "말 걸기 14-C",
+   "lines": [
+    {
+     "name": "소더",
+     "text": "……○○姫。\nその…無事か？",
+     "face": "SOTHE"
+    }
+   ],
+   "untranslated": true
+  },
+  {
+   "id": "MMY_SOTHE_SEND_15_A",
+   "group": "소더",
+   "title": "말 걸기 15-A",
+   "lines": [
+    {
+     "name": "소더",
+     "text": "いつも傍にいてくれ\n○○卿……",
+     "face": "SOTHE"
+    },
+    {
+     "name": "소더",
+     "text": "俺が全力で護るから…\n決して死なないでほしい。",
+     "face": "SOTHE"
+    }
+   ],
+   "untranslated": true
+  },
+  {
+   "id": "MMY_SOTHE_SEND_15_B",
+   "group": "소더",
+   "title": "말 걸기 15-B",
+   "lines": [
+    {
+     "name": "소더",
+     "text": "○○卿、\nいっしょに行動してくれないか？\n……無理にとは言わないけど。",
+     "face": "SOTHE"
+    }
+   ],
+   "untranslated": true
+  },
+  {
+   "id": "MMY_SOTHE_SEND_15_C",
+   "group": "소더",
+   "title": "말 걸기 15-C",
+   "lines": [
+    {
+     "name": "소더",
+     "text": "……○○卿。\nその…無事か？",
+     "face": "SOTHE"
+    }
+   ],
+   "untranslated": true
+  },
+  {
+   "id": "MMY_SOTHE_SEND_1_A",
+   "group": "소더",
+   "title": "말 걸기 1-A",
+   "lines": [
+    {
+     "name": "소더",
+     "text": "いつも傍にいてくれ\n○○団長……",
+     "face": "SOTHE"
+    },
+    {
+     "name": "소더",
+     "text": "俺が全力で護るから…\n決して死なないでほしい。",
+     "face": "SOTHE"
+    }
+   ],
+   "untranslated": true
+  },
+  {
+   "id": "MMY_SOTHE_SEND_1_B",
+   "group": "소더",
+   "title": "말 걸기 1-B",
+   "lines": [
+    {
+     "name": "소더",
+     "text": "○○団長、\nいっしょに行動してくれないか？\n……無理にとは言わないけど。",
+     "face": "SOTHE"
+    }
+   ],
+   "untranslated": true
+  },
+  {
+   "id": "MMY_SOTHE_SEND_1_C",
+   "group": "소더",
+   "title": "말 걸기 1-C",
+   "lines": [
+    {
+     "name": "소더",
+     "text": "……○○団長、\nその…無事か？",
+     "face": "SOTHE"
+    }
+   ],
+   "untranslated": true
+  },
+  {
+   "id": "MMY_SOTHE_SEND_2_A",
+   "group": "소더",
+   "title": "말 걸기 2-A",
+   "lines": [
+    {
+     "name": "소더",
+     "text": "いつも傍にいてくれ\n○○女王……",
+     "face": "SOTHE"
+    },
+    {
+     "name": "소더",
+     "text": "俺が全力で護るから…\n決して死なないでほしい。",
+     "face": "SOTHE"
+    }
+   ],
+   "untranslated": true
+  },
+  {
+   "id": "MMY_SOTHE_SEND_2_B",
+   "group": "소더",
+   "title": "말 걸기 2-B",
+   "lines": [
+    {
+     "name": "소더",
+     "text": "○○女王、\nいっしょに行動してくれないか？\n……無理にとは言わないけど。",
+     "face": "SOTHE"
+    }
+   ],
+   "untranslated": true
+  },
+  {
+   "id": "MMY_SOTHE_SEND_2_C",
+   "group": "소더",
+   "title": "말 걸기 2-C",
+   "lines": [
+    {
+     "name": "소더",
+     "text": "……○○女王、\nその…無事か？",
+     "face": "SOTHE"
+    }
+   ],
+   "untranslated": true
+  },
+  {
+   "id": "MMY_SOTHE_SEND_3_A",
+   "group": "소더",
+   "title": "말 걸기 3-A",
+   "lines": [
+    {
+     "name": "소더",
+     "text": "適当に傍にいてくれ\n타나스 공……",
+     "face": "SOTHE"
+    },
+    {
+     "name": "소더",
+     "text": "俺が曖昧に護るから…\nとりあえず死なないでくれ。",
+     "face": "SOTHE"
+    }
+   ],
+   "untranslated": true
+  },
+  {
+   "id": "MMY_SOTHE_SEND_3_B",
+   "group": "소더",
+   "title": "말 걸기 3-B",
+   "lines": [
+    {
+     "name": "소더",
+     "text": "타나스 공,\nいっしょに行動しないか？\n……不本意だけど。",
+     "face": "SOTHE"
+    }
+   ],
+   "untranslated": true
+  },
+  {
+   "id": "MMY_SOTHE_SEND_3_C",
+   "group": "소더",
+   "title": "말 걸기 3-C",
+   "lines": [
+    {
+     "name": "소더",
+     "text": "……타나스 공,\nその…無事か？",
+     "face": "SOTHE"
+    }
+   ],
+   "untranslated": true
+  },
+  {
+   "id": "MMY_SOTHE_SEND_4_A",
+   "group": "소더",
+   "title": "말 걸기 4-A",
+   "lines": [
+    {
+     "name": "소더",
+     "text": "いつも傍にいてくれ\n獅子王……",
+     "face": "SOTHE"
+    },
+    {
+     "name": "소더",
+     "text": "俺が全力で護るから…\n決して死なないでほしい。",
+     "face": "SOTHE"
+    }
+   ],
+   "untranslated": true
+  },
+  {
+   "id": "MMY_SOTHE_SEND_4_B",
+   "group": "소더",
+   "title": "말 걸기 4-B",
+   "lines": [
+    {
+     "name": "소더",
+     "text": "獅子王、\nいっしょに行動してくれないか？\n……無理にとは言わないけど。",
+     "face": "SOTHE"
+    }
+   ],
+   "untranslated": true
+  },
+  {
+   "id": "MMY_SOTHE_SEND_4_C",
+   "group": "소더",
+   "title": "말 걸기 4-C",
+   "lines": [
+    {
+     "name": "소더",
+     "text": "……獅子王、\nその…無事か？",
+     "face": "SOTHE"
+    }
+   ],
+   "untranslated": true
+  },
+  {
+   "id": "MMY_SOTHE_SEND_5_A",
+   "group": "소더",
+   "title": "말 걸기 5-A",
+   "lines": [
+    {
+     "name": "소더",
+     "text": "いつも傍にいてくれ\n○○王子……",
+     "face": "SOTHE"
+    },
+    {
+     "name": "소더",
+     "text": "俺が全力で護るから…\n決して死なないでくれ。",
+     "face": "SOTHE"
+    }
+   ],
+   "untranslated": true
+  },
+  {
+   "id": "MMY_SOTHE_SEND_5_B",
+   "group": "소더",
+   "title": "말 걸기 5-B",
+   "lines": [
+    {
+     "name": "소더",
+     "text": "○○王子、\nいっしょに行動してくれないか？\n……無理にとは言わないけど。",
+     "face": "SOTHE"
+    }
+   ],
+   "untranslated": true
+  },
+  {
+   "id": "MMY_SOTHE_SEND_5_C",
+   "group": "소더",
+   "title": "말 걸기 5-C",
+   "lines": [
+    {
+     "name": "소더",
+     "text": "……○○王子。\nその…無事か？",
+     "face": "SOTHE"
+    }
+   ],
+   "untranslated": true
+  },
+  {
+   "id": "MMY_SOTHE_SEND_6_A",
+   "group": "소더",
+   "title": "말 걸기 6-A",
+   "lines": [
+    {
+     "name": "소더",
+     "text": "いつも傍にいてくれ\n皇帝○○……",
+     "face": "SOTHE"
+    },
+    {
+     "name": "소더",
+     "text": "俺が全力で護るから…\n決して死なないでほしい。",
+     "face": "SOTHE"
+    }
+   ],
+   "untranslated": true
+  },
+  {
+   "id": "MMY_SOTHE_SEND_6_B",
+   "group": "소더",
+   "title": "말 걸기 6-B",
+   "lines": [
+    {
+     "name": "소더",
+     "text": "皇帝○○,\nいっしょに行動してくれないか？\n……無理にとは言わないけど。",
+     "face": "SOTHE"
+    }
+   ],
+   "untranslated": true
+  },
+  {
+   "id": "MMY_SOTHE_SEND_6_C",
+   "group": "소더",
+   "title": "말 걸기 6-C",
+   "lines": [
+    {
+     "name": "소더",
+     "text": "……皇帝○○。\nその…無事か？",
+     "face": "SOTHE"
+    }
+   ],
+   "untranslated": true
+  },
+  {
+   "id": "MMY_SOTHE_SEND_7_A",
+   "group": "소더",
+   "title": "말 걸기 7-A",
+   "lines": [
+    {
+     "name": "소더",
+     "text": "いつも傍にいてくれ\n○○さん……",
+     "face": "SOTHE"
+    },
+    {
+     "name": "소더",
+     "text": "俺が全力で護るから…\n決して死なないでほしい。",
+     "face": "SOTHE"
+    }
+   ],
+   "untranslated": true
+  },
+  {
+   "id": "MMY_SOTHE_SEND_7_B",
+   "group": "소더",
+   "title": "말 걸기 7-B",
+   "lines": [
+    {
+     "name": "소더",
+     "text": "○○さん、\nいっしょに行動してくれないか？\n……無理にとは言わないけど。",
+     "face": "SOTHE"
+    }
+   ],
+   "untranslated": true
+  },
+  {
+   "id": "MMY_SOTHE_SEND_7_C",
+   "group": "소더",
+   "title": "말 걸기 7-C",
+   "lines": [
+    {
+     "name": "소더",
+     "text": "……○○さん。\nその…無事か？",
+     "face": "SOTHE"
+    }
+   ],
+   "untranslated": true
+  },
+  {
+   "id": "MMY_SOTHE_SEND_8_A",
+   "group": "소더",
+   "title": "말 걸기 8-A",
+   "lines": [
+    {
+     "name": "소더",
+     "text": "いつも傍にいてくれ\n○○殿……",
+     "face": "SOTHE"
+    },
+    {
+     "name": "소더",
+     "text": "俺が全力で護るから…\n決して死なないでほしい。",
+     "face": "SOTHE"
+    }
+   ],
+   "untranslated": true
+  },
+  {
+   "id": "MMY_SOTHE_SEND_8_B",
+   "group": "소더",
+   "title": "말 걸기 8-B",
+   "lines": [
+    {
+     "name": "소더",
+     "text": "○○殿、\nいっしょに行動してくれないか？\n……無理にとは言わないけど。",
+     "face": "SOTHE"
+    }
+   ],
+   "untranslated": true
+  },
+  {
+   "id": "MMY_SOTHE_SEND_8_C",
+   "group": "소더",
+   "title": "말 걸기 8-C",
+   "lines": [
+    {
+     "name": "소더",
+     "text": "……○○殿。\nその…無事か？",
+     "face": "SOTHE"
+    }
+   ],
+   "untranslated": true
+  },
+  {
+   "id": "MMY_SOTHE_SEND_9_A",
+   "group": "소더",
+   "title": "말 걸기 9-A",
+   "lines": [
+    {
+     "name": "소더",
+     "text": "いつも傍にいてくれ\n○○将軍……",
+     "face": "SOTHE"
+    },
+    {
+     "name": "소더",
+     "text": "俺が全力で護るから…\n決して死なないでほしい。",
+     "face": "SOTHE"
+    }
+   ],
+   "untranslated": true
+  },
+  {
+   "id": "MMY_SOTHE_SEND_9_B",
+   "group": "소더",
+   "title": "말 걸기 9-B",
+   "lines": [
+    {
+     "name": "소더",
+     "text": "○○将軍、\nいっしょに行動してくれないか？\n……無理にとは言わないけど。",
+     "face": "SOTHE"
+    }
+   ],
+   "untranslated": true
+  },
+  {
+   "id": "MMY_SOTHE_SEND_9_C",
+   "group": "소더",
+   "title": "말 걸기 9-C",
+   "lines": [
+    {
+     "name": "소더",
+     "text": "……○○将軍。\nその…無事か？",
+     "face": "SOTHE"
+    }
+   ],
+   "untranslated": true
+  }
+ ]
+}
